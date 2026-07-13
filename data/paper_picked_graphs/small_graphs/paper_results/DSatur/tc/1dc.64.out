@@ -1,0 +1,13 @@
+******************** Computing graph: 1dc.64.txt
+Start time: 2026-05-05 13:12:56
+-------------->Current upperbound is: 12 at d: 0 (lowerbound: 10) at time: 
+Start time: 2026-05-05 13:12:56
+Vertex queue/removed:  0/64 - Edge queue/removed:    0/1473
+Execute time: : 1ms
+-------------->Current upperbound is: 11 at d: 0 (lowerbound: 10) at time: 1ms
+Start time: 2026-05-05 13:12:56
+Vertex queue/removed:  0/64 - Edge queue/removed:    0/1473
+Execute time: : 1ms
+Clique number: 10
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 2ms

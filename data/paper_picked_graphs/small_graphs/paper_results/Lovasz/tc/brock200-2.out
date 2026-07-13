@@ -1,0 +1,14 @@
+******************** Computing graph: brock200-2.txt
+Start time: 2026-05-31 23:28:52
+-------------->Current upperbound is: 14 at d: 0 (lowerbound: 12) at time: 48s 978ms
+Start time: 2026-05-31 23:29:41
+Vertex queue/removed:   0/200 - Edge queue/removed:    0/9876
+Execute time: : 21s 32ms
+-------------->Current upperbound is: 13 at d: 0 (lowerbound: 12) at time: 1m 10s 10ms
+Start time: 2026-05-31 23:30:02
+Vertex queue/removed:   0/200 - Edge queue/removed:    0/9876
+Execute time: : 21s 58ms
+-------------->Current upperbound is: 12 at d: 0 (lowerbound: 12) at time: 1m 31s 69ms
+Clique number: 12
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 1m 31s 69ms

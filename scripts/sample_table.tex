@@ -1,0 +1,24 @@
+\begin{table}[ht]
+    \centering
+    {
+        \fontsize{9pt}{9pt}\selectfont   % very small; try 5pt if you dare
+        %\setlength{\tabcolsep}{3pt}      % tight columns
+        \setlength{\arrayrulewidth}{0.3pt} % thinner hlines (optional)
+
+        \renewcommand{\arraystretch}{0.8} % row height shrink (try 0.45–0.7)
+        \setlength{\extrarowheight}{2pt}
+
+        \begin{adjustbox}{max width=\textwidth}
+            \setlength{\dashlinedash}{0.6pt}  % length of each dash
+            \setlength{\dashlinegap}{1.5pt}   % gap between dashes
+            \setlength{\arrayrulewidth}{0.4pt}% rule thickness
+            \begin{tabular}{l l l : l | l r: l r: l r: l r}
+                \hline
+                Graph       &             &              & Algorithm  & Trivial                                                     &        & Degree                                                      &        & DSatur                                                      &        & Lov\'asz                                                    &        \\ \hline
+                graph\_name & $n:100$     & $m:10000$    & tc         & aa $\Arrow{.15cm}$ bb $\Arrow{.15cm}$ cc $\Arrow{.15cm}$ dd & 52m40s & aa $\Arrow{.15cm}$ bb $\Arrow{.15cm}$ cc $\Arrow{.15cm}$ dd & 52m40s & aa $\Arrow{.15cm}$ bb $\Arrow{.15cm}$ cc $\Arrow{.15cm}$ dd & 52m40s & aa $\Arrow{.15cm}$ bb $\Arrow{.15cm}$ cc $\Arrow{.15cm}$ dd & 52m40s \\
+                            & $\rho:0.45$ & $\omega:250$ & tc + rs    & aa $\Arrow{.15cm}$ bb $\Arrow{.15cm}$ cc $\Arrow{.15cm}$ dd & 52m40s & aa $\Arrow{.15cm}$ bb $\Arrow{.15cm}$ cc $\Arrow{.15cm}$ dd & 52m40s & aa $\Arrow{.15cm}$ bb $\Arrow{.15cm}$ cc $\Arrow{.15cm}$ dd & 52m40s & aa $\Arrow{.15cm}$ bb $\Arrow{.15cm}$ cc $\Arrow{.15cm}$ dd & 52m40s \\ \hline
+            \end{tabular}
+        \end{adjustbox}
+    }
+    \caption{Sample entry}
+\end{table}

@@ -1,0 +1,125 @@
+******************** Computing graph: hamming6-4.txt
+Start time: 2026-05-05 09:36:18
+================== lb: 4 ub: 23 ================== at time: 
+[struction:start] n=64 m=704 clique_reduced=0 lb=4 ub=23
+Start time: 2026-05-05 09:36:18
+[struction:end] n=64 m=704 clique_reduced=0 time_s=0.003
+
+================== lb: 4 ub: 23 ================== at time: 3ms
+Start time: 2026-05-05 09:36:18
+Vertex queue/removed:  0/64 - Edge queue/removed:   0/704
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 4 ub: 22 ================== at time: 3ms
+Start time: 2026-05-05 09:36:18
+Vertex queue/removed:  0/64 - Edge queue/removed:   0/704
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 4 ub: 21 ================== at time: 3ms
+Start time: 2026-05-05 09:36:18
+Vertex queue/removed:  0/64 - Edge queue/removed:   0/704
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 4 ub: 20 ================== at time: 3ms
+Start time: 2026-05-05 09:36:18
+Vertex queue/removed:  0/64 - Edge queue/removed:   0/704
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 4 ub: 19 ================== at time: 3ms
+Start time: 2026-05-05 09:36:18
+Vertex queue/removed:  0/64 - Edge queue/removed:   0/704
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 4 ub: 18 ================== at time: 3ms
+Start time: 2026-05-05 09:36:18
+Vertex queue/removed:  0/64 - Edge queue/removed:   0/704
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 4 ub: 17 ================== at time: 3ms
+Start time: 2026-05-05 09:36:18
+Vertex queue/removed:  0/64 - Edge queue/removed:   0/704
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 4 ub: 16 ================== at time: 3ms
+Start time: 2026-05-05 09:36:18
+Vertex queue/removed:  0/64 - Edge queue/removed:   0/704
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 4 ub: 15 ================== at time: 3ms
+Start time: 2026-05-05 09:36:18
+Vertex queue/removed:  0/64 - Edge queue/removed:   0/704
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 4 ub: 14 ================== at time: 3ms
+Start time: 2026-05-05 09:36:18
+Vertex queue/removed:  0/64 - Edge queue/removed:   0/704
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 4 ub: 13 ================== at time: 4ms
+Start time: 2026-05-05 09:36:18
+Vertex queue/removed:  0/64 - Edge queue/removed:   0/704
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 4 ub: 12 ================== at time: 4ms
+Start time: 2026-05-05 09:36:18
+Vertex queue/removed:  0/64 - Edge queue/removed:   0/704
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 4 ub: 11 ================== at time: 4ms
+Start time: 2026-05-05 09:36:18
+Vertex queue/removed:  0/64 - Edge queue/removed:   0/704
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 4 ub: 10 ================== at time: 4ms
+Start time: 2026-05-05 09:36:18
+Vertex queue/removed:  0/64 - Edge queue/removed:   0/704
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 4 ub: 9 ================== at time: 4ms
+Start time: 2026-05-05 09:36:18
+Vertex queue/removed:  0/64 - Edge queue/removed:   0/704
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 4 ub: 8 ================== at time: 4ms
+Start time: 2026-05-05 09:36:18
+Vertex queue/removed:  0/64 - Edge queue/removed:   0/704
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 4 ub: 7 ================== at time: 4ms
+Start time: 2026-05-05 09:36:18
+Vertex queue/removed:  0/64 - Edge queue/removed:   0/704
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 4 ub: 6 ================== at time: 5ms
+Start time: 2026-05-05 09:36:18
+Vertex queue/removed:  0/64 - Edge queue/removed:   0/704
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 4 ub: 5 ================== at time: 5ms
+Start time: 2026-05-05 09:36:18
+Vertex queue/removed:  0/64 - Edge queue/removed:   0/704
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 4 ub: 4 ================== at time: 6ms
+Clique number: 4
+Clique vertices (starting with 1): [1, 1, 1, 1]
+Execute time: : 6ms

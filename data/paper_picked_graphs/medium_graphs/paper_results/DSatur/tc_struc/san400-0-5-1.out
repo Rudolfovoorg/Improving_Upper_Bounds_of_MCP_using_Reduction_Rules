@@ -1,0 +1,59 @@
+******************** Computing graph: san400-0-5-1.txt
+Start time: 2026-05-31 05:49:07
+================== lb: 13 ub: 21 ================== at time: 1ms
+[struction:start] n=400 m=39900 clique_reduced=0 lb=13 ub=21
+Start time: 2026-05-31 05:49:07
+[struction:end] n=400 m=39900 clique_reduced=0 time_s=0.226
+
+================== lb: 13 ub: 21 ================== at time: 228ms
+Start time: 2026-05-31 05:49:08
+Vertex queue/removed:   0/400 - Edge queue/removed:     0/39900
+Execute time: : 60ms
+[truss] d=0 n=0 m=0
+
+================== lb: 13 ub: 20 ================== at time: 288ms
+Start time: 2026-05-31 05:49:08
+Vertex queue/removed:   0/400 - Edge queue/removed:     0/39900
+Execute time: : 60ms
+[truss] d=0 n=0 m=0
+
+================== lb: 13 ub: 19 ================== at time: 349ms
+Start time: 2026-05-31 05:49:08
+Vertex queue/removed:   0/400 - Edge queue/removed:     0/39900
+Execute time: : 60ms
+[truss] d=0 n=0 m=0
+
+================== lb: 13 ub: 18 ================== at time: 409ms
+Start time: 2026-05-31 05:49:08
+Vertex queue/removed:   0/400 - Edge queue/removed:     0/39900
+Execute time: : 60ms
+[truss] d=0 n=0 m=0
+
+================== lb: 13 ub: 17 ================== at time: 470ms
+Start time: 2026-05-31 05:49:08
+Vertex queue/removed:   0/400 - Edge queue/removed:     0/39900
+Execute time: : 60ms
+[truss] d=0 n=0 m=0
+
+================== lb: 13 ub: 16 ================== at time: 530ms
+Start time: 2026-05-31 05:49:08
+Vertex queue/removed:   0/400 - Edge queue/removed:     0/39900
+Execute time: : 60ms
+[truss] d=0 n=0 m=0
+
+================== lb: 13 ub: 15 ================== at time: 591ms
+Start time: 2026-05-31 05:49:08
+Vertex queue/removed:   0/400 - Edge queue/removed:     0/39900
+Execute time: : 61ms
+[truss] d=0 n=0 m=0
+
+================== lb: 13 ub: 14 ================== at time: 652ms
+Start time: 2026-05-31 05:49:08
+Vertex queue/removed:   0/400 - Edge queue/removed:     0/39900
+Execute time: : 74ms
+[truss] d=0 n=0 m=0
+
+================== lb: 13 ub: 13 ================== at time: 726ms
+Clique number: 13
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 726ms

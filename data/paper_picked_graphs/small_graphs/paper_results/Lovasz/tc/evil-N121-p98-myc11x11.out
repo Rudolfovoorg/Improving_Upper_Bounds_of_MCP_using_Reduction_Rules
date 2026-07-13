@@ -1,0 +1,30 @@
+******************** Computing graph: evil-N121-p98-myc11x11.txt
+Start time: 2026-05-31 21:42:06
+-------------->Current upperbound is: 26 at d: 0 (lowerbound: 22) at time: 60ms
+Start time: 2026-05-31 21:42:06
+Vertex queue/removed:   0/121 - Edge queue/removed:    0/6752
+Execute time: : 1s 365ms
+-------------->Current upperbound is: 25 at d: 0 (lowerbound: 22) at time: 1s 426ms
+Start time: 2026-05-31 21:42:08
+Vertex queue/removed:   0/121 - Edge queue/removed:    0/6752
+Execute time: : 2m 1s 226ms
+-------------->Current upperbound is: 24 at d: 0 (lowerbound: 22) at time: 2m 2s 652ms
+Start time: 2026-05-31 21:44:09
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 3m 51s 101ms
+==============> Incrementing d to 1
+-------------->Current upperbound is: 24 at d: 1 (lowerbound: 22) at time: 5m 53s 807ms
+Start time: 2026-05-31 21:48:00
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 6m 34s 854ms
+==============> Incrementing d to 2
+-------------->Current upperbound is: 24 at d: 2 (lowerbound: 22) at time: 12m 28s 715ms
+Start time: 2026-05-31 21:54:35
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 8m 46s 133ms
+==============> Incrementing d to 3
+-------------->Current upperbound is: 24 at d: 3 (lowerbound: 22) at time: 21m 14s 902ms
+Start time: 2026-05-31 22:03:21
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-05-31 22:07:06

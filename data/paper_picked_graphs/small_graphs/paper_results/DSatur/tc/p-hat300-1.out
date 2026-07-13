@@ -1,0 +1,61 @@
+******************** Computing graph: p-hat300-1.txt
+Start time: 2026-05-05 17:24:29
+-------------->Current upperbound is: 22 at d: 0 (lowerbound: 8) at time: 1ms
+Start time: 2026-05-05 17:24:29
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/10933
+Execute time: : 11ms
+-------------->Current upperbound is: 21 at d: 0 (lowerbound: 8) at time: 12ms
+Start time: 2026-05-05 17:24:29
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/10933
+Execute time: : 11ms
+-------------->Current upperbound is: 20 at d: 0 (lowerbound: 8) at time: 24ms
+Start time: 2026-05-05 17:24:29
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/10933
+Execute time: : 11ms
+-------------->Current upperbound is: 19 at d: 0 (lowerbound: 8) at time: 35ms
+Start time: 2026-05-05 17:24:29
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/10933
+Execute time: : 11ms
+-------------->Current upperbound is: 18 at d: 0 (lowerbound: 8) at time: 47ms
+Start time: 2026-05-05 17:24:29
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/10933
+Execute time: : 11ms
+-------------->Current upperbound is: 17 at d: 0 (lowerbound: 8) at time: 58ms
+Start time: 2026-05-05 17:24:29
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/10933
+Execute time: : 11ms
+-------------->Current upperbound is: 16 at d: 0 (lowerbound: 8) at time: 70ms
+Start time: 2026-05-05 17:24:29
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/10933
+Execute time: : 11ms
+-------------->Current upperbound is: 15 at d: 0 (lowerbound: 8) at time: 81ms
+Start time: 2026-05-05 17:24:29
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/10933
+Execute time: : 11ms
+-------------->Current upperbound is: 14 at d: 0 (lowerbound: 8) at time: 93ms
+Start time: 2026-05-05 17:24:29
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/10933
+Execute time: : 11ms
+-------------->Current upperbound is: 13 at d: 0 (lowerbound: 8) at time: 104ms
+Start time: 2026-05-05 17:24:29
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/10933
+Execute time: : 11ms
+-------------->Current upperbound is: 12 at d: 0 (lowerbound: 8) at time: 116ms
+Start time: 2026-05-05 17:24:29
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/10933
+Execute time: : 11ms
+-------------->Current upperbound is: 11 at d: 0 (lowerbound: 8) at time: 127ms
+Start time: 2026-05-05 17:24:29
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/10933
+Execute time: : 11ms
+-------------->Current upperbound is: 10 at d: 0 (lowerbound: 8) at time: 139ms
+Start time: 2026-05-05 17:24:29
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/10933
+Execute time: : 19ms
+-------------->Current upperbound is: 9 at d: 0 (lowerbound: 8) at time: 158ms
+Start time: 2026-05-05 17:24:29
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/10933
+Execute time: : 79ms
+Clique number: 8
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 238ms

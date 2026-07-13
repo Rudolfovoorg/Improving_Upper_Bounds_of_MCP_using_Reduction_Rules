@@ -1,0 +1,16 @@
+******************** Computing graph: 1dc.128.txt
+Start time: 2026-06-01 01:25:01
+================== lb: 16 ub: 16 ================== at time: 366ms
+[struction:start] n=128 m=6657 clique_reduced=0 lb=16 ub=16
+Start time: 2026-06-01 01:25:02
+Start time: 2026-06-01 01:25:02
+Start time: 2026-06-01 01:25:02
+Start time: 2026-06-01 01:25:02
+Start time: 2026-06-01 01:25:02
+Start time: 2026-06-01 01:25:02
+[struction:end] n=136 m=6396 clique_reduced=5 time_s=0.047
+
+================== lb: 16 ub: 16 ================== at time: 413ms
+Clique number: 16
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 413ms

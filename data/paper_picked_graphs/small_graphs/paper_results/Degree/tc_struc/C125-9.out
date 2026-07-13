@@ -1,0 +1,5738 @@
+******************** Computing graph: C125-9.txt
+Start time: 2026-05-05 09:42:39
+================== lb: 34 ub: 118 ================== at time: 
+[struction:start] n=125 m=6963 clique_reduced=0 lb=34 ub=118
+Start time: 2026-05-05 09:42:39
+[struction:end] n=125 m=6963 clique_reduced=0 time_s=0.005
+
+================== lb: 34 ub: 118 ================== at time: 5ms
+Start time: 2026-05-05 09:42:39
+Vertex queue/removed:   0/125 - Edge queue/removed:    0/6963
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 117 ================== at time: 5ms
+Start time: 2026-05-05 09:42:39
+Vertex queue/removed:   0/125 - Edge queue/removed:    0/6963
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 116 ================== at time: 6ms
+Start time: 2026-05-05 09:42:39
+Vertex queue/removed:   0/125 - Edge queue/removed:    0/6963
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 115 ================== at time: 7ms
+Start time: 2026-05-05 09:42:39
+Vertex queue/removed:   0/125 - Edge queue/removed:    0/6963
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 114 ================== at time: 7ms
+Start time: 2026-05-05 09:42:39
+Vertex queue/removed:   0/125 - Edge queue/removed:    0/6963
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 113 ================== at time: 8ms
+Start time: 2026-05-05 09:42:39
+Vertex queue/removed:   0/125 - Edge queue/removed:    0/6963
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 112 ================== at time: 8ms
+Start time: 2026-05-05 09:42:39
+Vertex queue/removed:   0/125 - Edge queue/removed:    0/6963
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 111 ================== at time: 9ms
+Start time: 2026-05-05 09:42:39
+Vertex queue/removed:   0/125 - Edge queue/removed:    0/6963
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 110 ================== at time: 9ms
+Start time: 2026-05-05 09:42:39
+Vertex queue/removed:   0/125 - Edge queue/removed:    0/6963
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 109 ================== at time: 10ms
+Start time: 2026-05-05 09:42:39
+Vertex queue/removed:   0/125 - Edge queue/removed:    0/6963
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 108 ================== at time: 10ms
+Start time: 2026-05-05 09:42:39
+Vertex queue/removed:   0/125 - Edge queue/removed:    0/6963
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 107 ================== at time: 11ms
+Start time: 2026-05-05 09:42:39
+Vertex queue/removed:   0/125 - Edge queue/removed:    0/6963
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 106 ================== at time: 11ms
+Start time: 2026-05-05 09:42:39
+Vertex queue/removed:   0/125 - Edge queue/removed:    0/6963
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 105 ================== at time: 12ms
+Start time: 2026-05-05 09:42:39
+Vertex queue/removed:   0/125 - Edge queue/removed:    0/6963
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 104 ================== at time: 12ms
+Start time: 2026-05-05 09:42:39
+Vertex queue/removed:   0/125 - Edge queue/removed:    0/6963
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 103 ================== at time: 13ms
+Start time: 2026-05-05 09:42:39
+Vertex queue/removed:   0/125 - Edge queue/removed:    0/6963
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 102 ================== at time: 13ms
+Start time: 2026-05-05 09:42:39
+Vertex queue/removed:   0/125 - Edge queue/removed:    0/6963
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 101 ================== at time: 14ms
+Start time: 2026-05-05 09:42:39
+Vertex queue/removed:   0/125 - Edge queue/removed:    0/6963
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 100 ================== at time: 14ms
+Start time: 2026-05-05 09:42:39
+Vertex queue/removed:   0/125 - Edge queue/removed:    0/6963
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 99 ================== at time: 15ms
+Start time: 2026-05-05 09:42:39
+Vertex queue/removed:   0/125 - Edge queue/removed:    0/6963
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 98 ================== at time: 15ms
+Start time: 2026-05-05 09:42:39
+Vertex queue/removed:   0/125 - Edge queue/removed:    0/6963
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 97 ================== at time: 16ms
+Start time: 2026-05-05 09:42:39
+Vertex queue/removed:   0/125 - Edge queue/removed:    0/6963
+Execute time: : 50ms
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 96 ================== at time: 67ms
+Start time: 2026-05-05 09:42:39
+Vertex queue/removed:   0/125 - Edge queue/removed:    0/6963
+Execute time: : 50ms
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 95 ================== at time: 117ms
+Start time: 2026-05-05 09:42:39
+Vertex queue/removed:   0/125 - Edge queue/removed:    0/6963
+Execute time: : 51ms
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 94 ================== at time: 169ms
+Start time: 2026-05-05 09:42:39
+Vertex queue/removed:   0/125 - Edge queue/removed:    0/6963
+Execute time: : 49ms
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 93 ================== at time: 219ms
+Start time: 2026-05-05 09:42:39
+Vertex queue/removed:   0/125 - Edge queue/removed:    0/6963
+Execute time: : 50ms
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 92 ================== at time: 269ms
+Start time: 2026-05-05 09:42:39
+Vertex queue/removed:   0/125 - Edge queue/removed:    0/6963
+Execute time: : 50ms
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 91 ================== at time: 319ms
+Start time: 2026-05-05 09:42:39
+Vertex queue/removed:   0/125 - Edge queue/removed:    0/6963
+Execute time: : 50ms
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 90 ================== at time: 370ms
+Start time: 2026-05-05 09:42:39
+Vertex queue/removed:   0/125 - Edge queue/removed:    0/6963
+Execute time: : 50ms
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 89 ================== at time: 420ms
+Start time: 2026-05-05 09:42:39
+Vertex queue/removed:   0/125 - Edge queue/removed:    0/6963
+Execute time: : 50ms
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 88 ================== at time: 470ms
+Start time: 2026-05-05 09:42:39
+Vertex queue/removed:   0/125 - Edge queue/removed:    0/6963
+Execute time: : 49ms
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 87 ================== at time: 520ms
+Start time: 2026-05-05 09:42:39
+Vertex queue/removed:   0/125 - Edge queue/removed:    0/6963
+Execute time: : 49ms
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 86 ================== at time: 570ms
+Start time: 2026-05-05 09:42:39
+Vertex queue/removed:   0/125 - Edge queue/removed:    0/6963
+Execute time: : 50ms
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 85 ================== at time: 621ms
+Start time: 2026-05-05 09:42:39
+Vertex queue/removed:   0/125 - Edge queue/removed:    0/6963
+Execute time: : 50ms
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 84 ================== at time: 671ms
+Start time: 2026-05-05 09:42:39
+Vertex queue/removed:   0/125 - Edge queue/removed:    0/6963
+Execute time: : 50ms
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 83 ================== at time: 721ms
+Start time: 2026-05-05 09:42:39
+Vertex queue/removed:   0/125 - Edge queue/removed:    0/6963
+Execute time: : 50ms
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 82 ================== at time: 771ms
+Start time: 2026-05-05 09:42:39
+Vertex queue/removed:   0/125 - Edge queue/removed:    0/6963
+Execute time: : 50ms
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 81 ================== at time: 821ms
+Start time: 2026-05-05 09:42:39
+Vertex queue/removed:   0/  1 - Edge queue/removed:    0/ 102
+Execute time: : 26ms
+[truss] d=0 n=124 m=6861
+
+[struction:start] n=124 m=6861 clique_reduced=0 lb=34 ub=81
+Start time: 2026-05-05 09:42:40
+[struction:end] n=128 m=7157 clique_reduced=1 time_s=0.006
+
+Start time: 2026-05-05 09:42:40
+Vertex queue/removed:   0/128 - Edge queue/removed:    0/7157
+Execute time: : 50ms
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 80 ================== at time: 905ms
+Start time: 2026-05-05 09:42:40
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   1
+Execute time: : 25ms
+[truss] d=0 n=125 m=6962
+
+[struction:start] n=125 m=6962 clique_reduced=0 lb=34 ub=80
+Start time: 2026-05-05 09:42:40
+[struction:end] n=129 m=7257 clique_reduced=1 time_s=0.006
+
+Start time: 2026-05-05 09:42:40
+Vertex queue/removed:   0/129 - Edge queue/removed:    0/7257
+Execute time: : 53ms
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 79 ================== at time: 990ms
+Start time: 2026-05-05 09:42:40
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 25ms
+[truss] d=0 n=125 m=6963
+
+[struction:start] n=125 m=6963 clique_reduced=0 lb=34 ub=79
+Start time: 2026-05-05 09:42:40
+[struction:end] n=129 m=7258 clique_reduced=1 time_s=0.006
+
+Start time: 2026-05-05 09:42:40
+Vertex queue/removed:   0/ 14 - Edge queue/removed:    0/1337
+Execute time: : 35ms
+[truss] d=0 n=115 m=5921
+
+[struction:start] n=115 m=5921 clique_reduced=1 lb=34 ub=79
+Start time: 2026-05-05 09:42:40
+[struction:end] n=116 m=5940 clique_reduced=2 time_s=0.004
+
+Start time: 2026-05-05 09:42:40
+Vertex queue/removed:   0/116 - Edge queue/removed:    0/5940
+Execute time: : 37ms
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 78 ================== at time: 1s 100ms
+Start time: 2026-05-05 09:42:40
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 25ms
+[truss] d=0 n=125 m=6963
+
+[struction:start] n=125 m=6963 clique_reduced=0 lb=34 ub=78
+Start time: 2026-05-05 09:42:40
+[struction:end] n=129 m=7258 clique_reduced=1 time_s=0.006
+
+Start time: 2026-05-05 09:42:40
+Vertex queue/removed:   0/  7 - Edge queue/removed:    0/ 659
+Execute time: : 30ms
+[truss] d=0 n=122 m=6599
+
+[struction:start] n=122 m=6599 clique_reduced=1 lb=34 ub=78
+Start time: 2026-05-05 09:42:40
+[struction:end] n=126 m=6904 clique_reduced=2 time_s=0.006
+
+Start time: 2026-05-05 09:42:40
+Vertex queue/removed:   0/126 - Edge queue/removed:    0/6904
+Execute time: : 51ms
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 77 ================== at time: 1s 219ms
+Start time: 2026-05-05 09:42:40
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 25ms
+[truss] d=0 n=125 m=6963
+
+[struction:start] n=125 m=6963 clique_reduced=0 lb=34 ub=77
+Start time: 2026-05-05 09:42:40
+[struction:end] n=129 m=7258 clique_reduced=1 time_s=0.006
+
+Start time: 2026-05-05 09:42:40
+Vertex queue/removed:   0/  4 - Edge queue/removed:    0/ 369
+Execute time: : 28ms
+[truss] d=0 n=125 m=6889
+
+[struction:start] n=125 m=6889 clique_reduced=1 lb=34 ub=77
+Start time: 2026-05-05 09:42:40
+[struction:end] n=129 m=7197 clique_reduced=2 time_s=0.006
+
+Start time: 2026-05-05 09:42:40
+Vertex queue/removed:   0/  7 - Edge queue/removed:    0/ 653
+Execute time: : 30ms
+[truss] d=0 n=122 m=6544
+
+[struction:start] n=122 m=6544 clique_reduced=2 lb=34 ub=77
+Start time: 2026-05-05 09:42:40
+[struction:end] n=126 m=6852 clique_reduced=3 time_s=0.006
+
+Start time: 2026-05-05 09:42:40
+Vertex queue/removed:   0/126 - Edge queue/removed:    0/6852
+Execute time: : 49ms
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 76 ================== at time: 1s 373ms
+Start time: 2026-05-05 09:42:40
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 25ms
+[truss] d=0 n=125 m=6963
+
+[struction:start] n=125 m=6963 clique_reduced=0 lb=34 ub=76
+Start time: 2026-05-05 09:42:40
+[struction:end] n=129 m=7258 clique_reduced=1 time_s=0.006
+
+Start time: 2026-05-05 09:42:40
+Vertex queue/removed:   0/  4 - Edge queue/removed:    0/ 368
+Execute time: : 28ms
+[truss] d=0 n=125 m=6890
+
+[struction:start] n=125 m=6890 clique_reduced=1 lb=34 ub=76
+Start time: 2026-05-05 09:42:40
+[struction:end] n=129 m=7198 clique_reduced=2 time_s=0.006
+
+Start time: 2026-05-05 09:42:40
+Vertex queue/removed:   0/  5 - Edge queue/removed:    0/ 459
+Execute time: : 28ms
+[truss] d=0 n=124 m=6739
+
+[struction:start] n=124 m=6739 clique_reduced=2 lb=34 ub=76
+Start time: 2026-05-05 09:42:40
+[struction:end] n=128 m=7047 clique_reduced=3 time_s=0.006
+
+Start time: 2026-05-05 09:42:40
+Vertex queue/removed:   0/  8 - Edge queue/removed:    0/ 755
+Execute time: : 28ms
+[truss] d=0 n=120 m=6292
+
+[struction:start] n=120 m=6292 clique_reduced=3 lb=34 ub=76
+Start time: 2026-05-05 09:42:40
+[struction:end] n=121 m=6310 clique_reduced=4 time_s=0.005
+
+Start time: 2026-05-05 09:42:40
+Vertex queue/removed:   0/121 - Edge queue/removed:    0/6310
+Execute time: : 39ms
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 75 ================== at time: 1s 551ms
+Start time: 2026-05-05 09:42:40
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 25ms
+[truss] d=0 n=125 m=6963
+
+[struction:start] n=125 m=6963 clique_reduced=0 lb=34 ub=75
+Start time: 2026-05-05 09:42:40
+[struction:end] n=129 m=7258 clique_reduced=1 time_s=0.006
+
+Start time: 2026-05-05 09:42:40
+Vertex queue/removed:   0/  3 - Edge queue/removed:    0/ 272
+Execute time: : 28ms
+[truss] d=0 n=126 m=6986
+
+[struction:start] n=126 m=6986 clique_reduced=1 lb=34 ub=75
+Start time: 2026-05-05 09:42:40
+[struction:end] n=130 m=7295 clique_reduced=2 time_s=0.006
+
+Start time: 2026-05-05 09:42:40
+Vertex queue/removed:   0/  5 - Edge queue/removed:    0/ 461
+Execute time: : 29ms
+[truss] d=0 n=125 m=6834
+
+[struction:start] n=125 m=6834 clique_reduced=2 lb=34 ub=75
+Start time: 2026-05-05 09:42:40
+[struction:end] n=129 m=7146 clique_reduced=3 time_s=0.006
+
+Start time: 2026-05-05 09:42:40
+Vertex queue/removed:   0/  4 - Edge queue/removed:    0/ 383
+Execute time: : 27ms
+[truss] d=0 n=125 m=6763
+
+[struction:start] n=125 m=6763 clique_reduced=3 lb=34 ub=75
+Start time: 2026-05-05 09:42:40
+[struction:end] n=132 m=7267 clique_reduced=4 time_s=0.007
+
+Start time: 2026-05-05 09:42:40
+Vertex queue/removed:   0/ 26 - Edge queue/removed:    0/2295
+Execute time: : 37ms
+[truss] d=0 n=106 m=4972
+
+[struction:start] n=106 m=4972 clique_reduced=4 lb=34 ub=75
+Start time: 2026-05-05 09:42:40
+Start time: 2026-05-05 09:42:40
+Start time: 2026-05-05 09:42:40
+[struction:end] n=107 m=4940 clique_reduced=6 time_s=0.01
+
+Start time: 2026-05-05 09:42:40
+Vertex queue/removed:   0/107 - Edge queue/removed:    0/4940
+Execute time: : 25ms
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 74 ================== at time: 1s 764ms
+Start time: 2026-05-05 09:42:40
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 25ms
+[truss] d=0 n=125 m=6963
+
+[struction:start] n=125 m=6963 clique_reduced=0 lb=34 ub=74
+Start time: 2026-05-05 09:42:40
+[struction:end] n=129 m=7258 clique_reduced=1 time_s=0.006
+
+Start time: 2026-05-05 09:42:40
+Vertex queue/removed:   0/  3 - Edge queue/removed:    0/ 272
+Execute time: : 28ms
+[truss] d=0 n=126 m=6986
+
+[struction:start] n=126 m=6986 clique_reduced=1 lb=34 ub=74
+Start time: 2026-05-05 09:42:41
+[struction:end] n=130 m=7295 clique_reduced=2 time_s=0.006
+
+Start time: 2026-05-05 09:42:41
+Vertex queue/removed:   0/  3 - Edge queue/removed:    0/ 274
+Execute time: : 28ms
+[truss] d=0 n=127 m=7021
+
+[struction:start] n=127 m=7021 clique_reduced=2 lb=34 ub=74
+Start time: 2026-05-05 09:42:41
+[struction:end] n=131 m=7335 clique_reduced=3 time_s=0.007
+
+Start time: 2026-05-05 09:42:41
+Vertex queue/removed:   0/  6 - Edge queue/removed:    0/ 567
+Execute time: : 29ms
+[truss] d=0 n=125 m=6768
+
+[struction:start] n=125 m=6768 clique_reduced=3 lb=34 ub=74
+Start time: 2026-05-05 09:42:41
+[struction:end] n=132 m=7275 clique_reduced=4 time_s=0.007
+
+Start time: 2026-05-05 09:42:41
+Vertex queue/removed:   0/ 14 - Edge queue/removed:    0/1239
+Execute time: : 32ms
+[truss] d=0 n=118 m=6036
+
+[struction:start] n=118 m=6036 clique_reduced=4 lb=34 ub=74
+Start time: 2026-05-05 09:42:41
+Start time: 2026-05-05 09:42:41
+[struction:end] n=117 m=5888 clique_reduced=5 time_s=0.01
+
+Start time: 2026-05-05 09:42:41
+Vertex queue/removed:   0/117 - Edge queue/removed:    0/5888
+Execute time: : 35ms
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 73 ================== at time: 1s 984ms
+Start time: 2026-05-05 09:42:41
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 25ms
+[truss] d=0 n=125 m=6963
+
+[struction:start] n=125 m=6963 clique_reduced=0 lb=34 ub=73
+Start time: 2026-05-05 09:42:41
+[struction:end] n=129 m=7258 clique_reduced=1 time_s=0.006
+
+Start time: 2026-05-05 09:42:41
+Vertex queue/removed:   0/  1 - Edge queue/removed:    0/  88
+Execute time: : 27ms
+[truss] d=0 n=128 m=7170
+
+[struction:start] n=128 m=7170 clique_reduced=1 lb=34 ub=73
+Start time: 2026-05-05 09:42:41
+[struction:end] n=132 m=7477 clique_reduced=2 time_s=0.007
+
+Start time: 2026-05-05 09:42:41
+Vertex queue/removed:   0/  4 - Edge queue/removed:    0/ 364
+Execute time: : 29ms
+[truss] d=0 n=128 m=7113
+
+[struction:start] n=128 m=7113 clique_reduced=2 lb=34 ub=73
+Start time: 2026-05-05 09:42:41
+[struction:end] n=132 m=7431 clique_reduced=3 time_s=0.007
+
+Start time: 2026-05-05 09:42:41
+Vertex queue/removed:   0/  2 - Edge queue/removed:    0/ 197
+Execute time: : 28ms
+[truss] d=0 n=130 m=7234
+
+[struction:start] n=130 m=7234 clique_reduced=3 lb=34 ub=73
+Start time: 2026-05-05 09:42:41
+[struction:end] n=140 m=8076 clique_reduced=4 time_s=0.008
+
+Start time: 2026-05-05 09:42:41
+Vertex queue/removed:   0/ 13 - Edge queue/removed:    0/1202
+Execute time: : 35ms
+[truss] d=0 n=127 m=6874
+
+[struction:start] n=127 m=6874 clique_reduced=4 lb=34 ub=73
+Start time: 2026-05-05 09:42:41
+[struction:end] n=136 m=7476 clique_reduced=5 time_s=0.008
+
+Start time: 2026-05-05 09:42:41
+Vertex queue/removed:   0/ 23 - Edge queue/removed:    0/1954
+Execute time: : 34ms
+[truss] d=0 n=113 m=5522
+
+[struction:start] n=113 m=5522 clique_reduced=5 lb=34 ub=73
+Start time: 2026-05-05 09:42:41
+[struction:end] n=115 m=5619 clique_reduced=6 time_s=0.005
+
+Start time: 2026-05-05 09:42:41
+Vertex queue/removed:   0/115 - Edge queue/removed:    0/5619
+Execute time: : 31ms
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 72 ================== at time: 2s 240ms
+Start time: 2026-05-05 09:42:41
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 25ms
+[truss] d=0 n=125 m=6963
+
+[struction:start] n=125 m=6963 clique_reduced=0 lb=34 ub=72
+Start time: 2026-05-05 09:42:41
+[struction:end] n=129 m=7258 clique_reduced=1 time_s=0.006
+
+Start time: 2026-05-05 09:42:41
+Vertex queue/removed:   0/  1 - Edge queue/removed:    0/  88
+Execute time: : 27ms
+[truss] d=0 n=128 m=7170
+
+[struction:start] n=128 m=7170 clique_reduced=1 lb=34 ub=72
+Start time: 2026-05-05 09:42:41
+[struction:end] n=132 m=7477 clique_reduced=2 time_s=0.007
+
+Start time: 2026-05-05 09:42:41
+Vertex queue/removed:   0/  3 - Edge queue/removed:    0/ 274
+Execute time: : 29ms
+[truss] d=0 n=129 m=7203
+
+[struction:start] n=129 m=7203 clique_reduced=2 lb=34 ub=72
+Start time: 2026-05-05 09:42:41
+[struction:end] n=133 m=7520 clique_reduced=3 time_s=0.007
+
+Start time: 2026-05-05 09:42:41
+Vertex queue/removed:   0/  1 - Edge queue/removed:    0/ 104
+Execute time: : 28ms
+[truss] d=0 n=132 m=7416
+
+[struction:start] n=132 m=7416 clique_reduced=3 lb=34 ub=72
+Start time: 2026-05-05 09:42:41
+[struction:end] n=142 m=8270 clique_reduced=4 time_s=0.009
+
+Start time: 2026-05-05 09:42:41
+Vertex queue/removed:   0/ 12 - Edge queue/removed:    0/1119
+Execute time: : 36ms
+[truss] d=0 n=130 m=7151
+
+[struction:start] n=130 m=7151 clique_reduced=4 lb=34 ub=72
+Start time: 2026-05-05 09:42:41
+[struction:end] n=139 m=7758 clique_reduced=5 time_s=0.008
+
+Start time: 2026-05-05 09:42:41
+Vertex queue/removed:   0/ 21 - Edge queue/removed:    0/1796
+Execute time: : 35ms
+[truss] d=0 n=118 m=5962
+
+[struction:start] n=118 m=5962 clique_reduced=5 lb=34 ub=72
+Start time: 2026-05-05 09:42:41
+[struction:end] n=123 m=6246 clique_reduced=6 time_s=0.005
+
+Start time: 2026-05-05 09:42:41
+Vertex queue/removed:   0/123 - Edge queue/removed:    0/6246
+Execute time: : 35ms
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 71 ================== at time: 2s 506ms
+Start time: 2026-05-05 09:42:41
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 25ms
+[truss] d=0 n=125 m=6963
+
+[struction:start] n=125 m=6963 clique_reduced=0 lb=34 ub=71
+Start time: 2026-05-05 09:42:41
+[struction:end] n=129 m=7258 clique_reduced=1 time_s=0.006
+
+Start time: 2026-05-05 09:42:41
+Vertex queue/removed:   0/  1 - Edge queue/removed:    0/  88
+Execute time: : 27ms
+[truss] d=0 n=128 m=7170
+
+[struction:start] n=128 m=7170 clique_reduced=1 lb=34 ub=71
+Start time: 2026-05-05 09:42:41
+[struction:end] n=132 m=7477 clique_reduced=2 time_s=0.007
+
+Start time: 2026-05-05 09:42:41
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   7
+Execute time: : 27ms
+[truss] d=0 n=132 m=7470
+
+[struction:start] n=132 m=7470 clique_reduced=2 lb=34 ub=71
+Start time: 2026-05-05 09:42:41
+[struction:end] n=136 m=7793 clique_reduced=3 time_s=0.008
+
+Start time: 2026-05-05 09:42:41
+Vertex queue/removed:   0/  2 - Edge queue/removed:    0/ 197
+Execute time: : 29ms
+[truss] d=0 n=134 m=7596
+
+[struction:start] n=134 m=7596 clique_reduced=3 lb=34 ub=71
+Start time: 2026-05-05 09:42:41
+[struction:end] n=144 m=8456 clique_reduced=4 time_s=0.009
+
+Start time: 2026-05-05 09:42:41
+Vertex queue/removed:   0/ 10 - Edge queue/removed:    0/ 935
+Execute time: : 36ms
+[truss] d=0 n=134 m=7521
+
+[struction:start] n=134 m=7521 clique_reduced=4 lb=34 ub=71
+Start time: 2026-05-05 09:42:41
+[struction:end] n=145 m=8447 clique_reduced=5 time_s=0.01
+
+Start time: 2026-05-05 09:42:41
+Vertex queue/removed:   0/ 15 - Edge queue/removed:    0/1410
+Execute time: : 39ms
+[truss] d=0 n=130 m=7037
+
+[struction:start] n=130 m=7037 clique_reduced=5 lb=34 ub=71
+Start time: 2026-05-05 09:42:41
+[struction:end] n=142 m=7821 clique_reduced=6 time_s=0.008
+
+Start time: 2026-05-05 09:42:41
+Vertex queue/removed:   0/ 33 - Edge queue/removed:    0/2714
+Execute time: : 41ms
+[truss] d=0 n=109 m=5107
+
+[struction:start] n=109 m=5107 clique_reduced=6 lb=34 ub=71
+Start time: 2026-05-05 09:42:41
+[struction:end] n=112 m=5250 clique_reduced=7 time_s=0.004
+
+Start time: 2026-05-05 09:42:41
+Vertex queue/removed:   0/112 - Edge queue/removed:    0/5250
+Execute time: : 26ms
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 70 ================== at time: 2s 817ms
+Start time: 2026-05-05 09:42:41
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 25ms
+[truss] d=0 n=125 m=6963
+
+[struction:start] n=125 m=6963 clique_reduced=0 lb=34 ub=70
+Start time: 2026-05-05 09:42:42
+[struction:end] n=129 m=7258 clique_reduced=1 time_s=0.006
+
+Start time: 2026-05-05 09:42:42
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 26ms
+[truss] d=0 n=129 m=7258
+
+[struction:start] n=129 m=7258 clique_reduced=1 lb=34 ub=70
+Start time: 2026-05-05 09:42:42
+[struction:end] n=133 m=7564 clique_reduced=2 time_s=0.007
+
+Start time: 2026-05-05 09:42:42
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   6
+Execute time: : 27ms
+[truss] d=0 n=133 m=7558
+
+[struction:start] n=133 m=7558 clique_reduced=2 lb=34 ub=70
+Start time: 2026-05-05 09:42:42
+[struction:end] n=137 m=7885 clique_reduced=3 time_s=0.008
+
+Start time: 2026-05-05 09:42:42
+Vertex queue/removed:   0/  1 - Edge queue/removed:    0/ 113
+Execute time: : 29ms
+[truss] d=0 n=136 m=7772
+
+[struction:start] n=136 m=7772 clique_reduced=3 lb=34 ub=70
+Start time: 2026-05-05 09:42:42
+[struction:end] n=146 m=8636 clique_reduced=4 time_s=0.01
+
+Start time: 2026-05-05 09:42:42
+Vertex queue/removed:   0/  7 - Edge queue/removed:    0/ 659
+Execute time: : 35ms
+[truss] d=0 n=139 m=7977
+
+[struction:start] n=139 m=7977 clique_reduced=4 lb=34 ub=70
+Start time: 2026-05-05 09:42:42
+[struction:end] n=150 m=8916 clique_reduced=5 time_s=0.011
+
+Start time: 2026-05-05 09:42:42
+Vertex queue/removed:   0/  9 - Edge queue/removed:    0/ 889
+Execute time: : 37ms
+[truss] d=0 n=141 m=8027
+
+[struction:start] n=141 m=8027 clique_reduced=5 lb=34 ub=70
+Start time: 2026-05-05 09:42:42
+[struction:end] n=153 m=8996 clique_reduced=6 time_s=0.012
+
+Start time: 2026-05-05 09:42:42
+Vertex queue/removed:   0/ 39 - Edge queue/removed:    0/3479
+Execute time: : 50ms
+[truss] d=0 n=114 m=5517
+
+[struction:start] n=114 m=5517 clique_reduced=6 lb=34 ub=70
+Start time: 2026-05-05 09:42:42
+[struction:end] n=116 m=5590 clique_reduced=7 time_s=0.005
+
+Start time: 2026-05-05 09:42:42
+Vertex queue/removed:   0/116 - Edge queue/removed:    0/5590
+Execute time: : 29ms
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 69 ================== at time: 3s 144ms
+Start time: 2026-05-05 09:42:42
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 25ms
+[truss] d=0 n=125 m=6963
+
+[struction:start] n=125 m=6963 clique_reduced=0 lb=34 ub=69
+Start time: 2026-05-05 09:42:42
+[struction:end] n=129 m=7258 clique_reduced=1 time_s=0.006
+
+Start time: 2026-05-05 09:42:42
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 26ms
+[truss] d=0 n=129 m=7258
+
+[struction:start] n=129 m=7258 clique_reduced=1 lb=34 ub=69
+Start time: 2026-05-05 09:42:42
+[struction:end] n=133 m=7564 clique_reduced=2 time_s=0.007
+
+Start time: 2026-05-05 09:42:42
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   1
+Execute time: : 27ms
+[truss] d=0 n=133 m=7563
+
+[struction:start] n=133 m=7563 clique_reduced=2 lb=34 ub=69
+Start time: 2026-05-05 09:42:42
+[struction:end] n=137 m=7890 clique_reduced=3 time_s=0.008
+
+Start time: 2026-05-05 09:42:42
+Vertex queue/removed:   0/  1 - Edge queue/removed:    0/ 105
+Execute time: : 29ms
+[truss] d=0 n=136 m=7785
+
+[struction:start] n=136 m=7785 clique_reduced=3 lb=34 ub=69
+Start time: 2026-05-05 09:42:42
+[struction:end] n=146 m=8653 clique_reduced=4 time_s=0.01
+
+Start time: 2026-05-05 09:42:42
+Vertex queue/removed:   0/  2 - Edge queue/removed:    0/ 233
+Execute time: : 33ms
+[truss] d=0 n=144 m=8420
+
+[struction:start] n=144 m=8420 clique_reduced=4 lb=34 ub=69
+Start time: 2026-05-05 09:42:42
+[struction:end] n=155 m=9373 clique_reduced=5 time_s=0.013
+
+Start time: 2026-05-05 09:42:42
+Vertex queue/removed:   0/  8 - Edge queue/removed:    0/ 759
+Execute time: : 38ms
+[truss] d=0 n=147 m=8614
+
+[struction:start] n=147 m=8614 clique_reduced=5 lb=34 ub=69
+Start time: 2026-05-05 09:42:42
+[struction:end] n=171 m=10521 clique_reduced=6 time_s=0.015
+
+Start time: 2026-05-05 09:42:42
+Vertex queue/removed:   0/ 43 - Edge queue/removed:     0/ 3771
+Execute time: : 65ms
+[truss] d=0 n=128 m=6750
+
+[struction:start] n=128 m=6750 clique_reduced=6 lb=34 ub=69
+Start time: 2026-05-05 09:42:42
+[struction:end] n=135 m=7197 clique_reduced=7 time_s=0.008
+
+Start time: 2026-05-05 09:42:42
+Vertex queue/removed:   0/135 - Edge queue/removed:    0/7197
+Execute time: : 44ms
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 68 ================== at time: 3s 507ms
+Start time: 2026-05-05 09:42:42
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 25ms
+[truss] d=0 n=125 m=6963
+
+[struction:start] n=125 m=6963 clique_reduced=0 lb=34 ub=68
+Start time: 2026-05-05 09:42:42
+[struction:end] n=129 m=7258 clique_reduced=1 time_s=0.006
+
+Start time: 2026-05-05 09:42:42
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 26ms
+[truss] d=0 n=129 m=7258
+
+[struction:start] n=129 m=7258 clique_reduced=1 lb=34 ub=68
+Start time: 2026-05-05 09:42:42
+[struction:end] n=133 m=7564 clique_reduced=2 time_s=0.007
+
+Start time: 2026-05-05 09:42:42
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   1
+Execute time: : 27ms
+[truss] d=0 n=133 m=7563
+
+[struction:start] n=133 m=7563 clique_reduced=2 lb=34 ub=68
+Start time: 2026-05-05 09:42:42
+[struction:end] n=137 m=7890 clique_reduced=3 time_s=0.008
+
+Start time: 2026-05-05 09:42:42
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/  13
+Execute time: : 29ms
+[truss] d=0 n=137 m=7877
+
+[struction:start] n=137 m=7877 clique_reduced=3 lb=34 ub=68
+Start time: 2026-05-05 09:42:42
+[struction:end] n=147 m=8750 clique_reduced=4 time_s=0.01
+
+Start time: 2026-05-05 09:42:42
+Vertex queue/removed:   0/  3 - Edge queue/removed:    0/ 298
+Execute time: : 33ms
+[truss] d=0 n=144 m=8452
+
+[struction:start] n=144 m=8452 clique_reduced=4 lb=34 ub=68
+Start time: 2026-05-05 09:42:42
+[struction:end] n=155 m=9405 clique_reduced=5 time_s=0.012
+
+Start time: 2026-05-05 09:42:42
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/  42
+Execute time: : 35ms
+[truss] d=0 n=155 m=9363
+
+[struction:start] n=155 m=9363 clique_reduced=5 lb=34 ub=68
+Start time: 2026-05-05 09:42:42
+[struction:end] n=179 m=11362 clique_reduced=6 time_s=0.018
+
+Start time: 2026-05-05 09:42:42
+Vertex queue/removed:   0/ 33 - Edge queue/removed:     0/ 2983
+Execute time: : 57ms
+[truss] d=0 n=146 m=8379
+
+[struction:start] n=146 m=8379 clique_reduced=6 lb=34 ub=68
+Start time: 2026-05-05 09:42:42
+[struction:end] n=154 m=8890 clique_reduced=7 time_s=0.013
+
+Start time: 2026-05-05 09:42:42
+Vertex queue/removed:   0/154 - Edge queue/removed:    0/8890
+Execute time: : 67ms
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 67 ================== at time: 3s 890ms
+Start time: 2026-05-05 09:42:43
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 25ms
+[truss] d=0 n=125 m=6963
+
+[struction:start] n=125 m=6963 clique_reduced=0 lb=34 ub=67
+Start time: 2026-05-05 09:42:43
+[struction:end] n=129 m=7258 clique_reduced=1 time_s=0.006
+
+Start time: 2026-05-05 09:42:43
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 26ms
+[truss] d=0 n=129 m=7258
+
+[struction:start] n=129 m=7258 clique_reduced=1 lb=34 ub=67
+Start time: 2026-05-05 09:42:43
+[struction:end] n=133 m=7564 clique_reduced=2 time_s=0.007
+
+Start time: 2026-05-05 09:42:43
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   1
+Execute time: : 27ms
+[truss] d=0 n=133 m=7563
+
+[struction:start] n=133 m=7563 clique_reduced=2 lb=34 ub=67
+Start time: 2026-05-05 09:42:43
+[struction:end] n=137 m=7890 clique_reduced=3 time_s=0.008
+
+Start time: 2026-05-05 09:42:43
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   6
+Execute time: : 28ms
+[truss] d=0 n=137 m=7884
+
+[struction:start] n=137 m=7884 clique_reduced=3 lb=34 ub=67
+Start time: 2026-05-05 09:42:43
+[struction:end] n=147 m=8762 clique_reduced=4 time_s=0.01
+
+Start time: 2026-05-05 09:42:43
+Vertex queue/removed:   0/  2 - Edge queue/removed:    0/ 212
+Execute time: : 33ms
+[truss] d=0 n=145 m=8550
+
+[struction:start] n=145 m=8550 clique_reduced=4 lb=34 ub=67
+Start time: 2026-05-05 09:42:43
+[struction:end] n=156 m=9507 clique_reduced=5 time_s=0.013
+
+Start time: 2026-05-05 09:42:43
+Vertex queue/removed:   0/  1 - Edge queue/removed:    0/ 101
+Execute time: : 35ms
+[truss] d=0 n=155 m=9406
+
+[struction:start] n=155 m=9406 clique_reduced=5 lb=34 ub=67
+Start time: 2026-05-05 09:42:43
+[struction:end] n=179 m=11446 clique_reduced=6 time_s=0.018
+
+Start time: 2026-05-05 09:42:43
+Vertex queue/removed:   0/ 22 - Edge queue/removed:     0/ 2019
+Execute time: : 51ms
+[truss] d=0 n=157 m=9427
+
+[struction:start] n=157 m=9427 clique_reduced=6 lb=34 ub=67
+Start time: 2026-05-05 09:42:43
+[struction:end] n=167 m=10091 clique_reduced=7 time_s=0.017
+
+Start time: 2026-05-05 09:42:43
+Vertex queue/removed:   0/ 30 - Edge queue/removed:     0/ 2669
+Execute time: : 48ms
+[truss] d=0 n=137 m=7422
+
+[struction:start] n=137 m=7422 clique_reduced=7 lb=34 ub=67
+Start time: 2026-05-05 09:42:43
+[struction:end] n=153 m=8642 clique_reduced=8 time_s=0.012
+
+Start time: 2026-05-05 09:42:43
+Vertex queue/removed:   0/153 - Edge queue/removed:    0/8642
+Execute time: : 54ms
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 66 ================== at time: 4s 320ms
+Start time: 2026-05-05 09:42:43
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 25ms
+[truss] d=0 n=125 m=6963
+
+[struction:start] n=125 m=6963 clique_reduced=0 lb=34 ub=66
+Start time: 2026-05-05 09:42:43
+[struction:end] n=129 m=7258 clique_reduced=1 time_s=0.006
+
+Start time: 2026-05-05 09:42:43
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 26ms
+[truss] d=0 n=129 m=7258
+
+[struction:start] n=129 m=7258 clique_reduced=1 lb=34 ub=66
+Start time: 2026-05-05 09:42:43
+[struction:end] n=133 m=7564 clique_reduced=2 time_s=0.007
+
+Start time: 2026-05-05 09:42:43
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   1
+Execute time: : 27ms
+[truss] d=0 n=133 m=7563
+
+[struction:start] n=133 m=7563 clique_reduced=2 lb=34 ub=66
+Start time: 2026-05-05 09:42:43
+[struction:end] n=137 m=7890 clique_reduced=3 time_s=0.008
+
+Start time: 2026-05-05 09:42:43
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   5
+Execute time: : 28ms
+[truss] d=0 n=137 m=7885
+
+[struction:start] n=137 m=7885 clique_reduced=3 lb=34 ub=66
+Start time: 2026-05-05 09:42:43
+[struction:end] n=147 m=8763 clique_reduced=4 time_s=0.01
+
+Start time: 2026-05-05 09:42:43
+Vertex queue/removed:   0/  1 - Edge queue/removed:    0/ 110
+Execute time: : 33ms
+[truss] d=0 n=146 m=8653
+
+[struction:start] n=146 m=8653 clique_reduced=4 lb=34 ub=66
+Start time: 2026-05-05 09:42:43
+[struction:end] n=157 m=9612 clique_reduced=5 time_s=0.013
+
+Start time: 2026-05-05 09:42:43
+Vertex queue/removed:   0/  1 - Edge queue/removed:    0/  93
+Execute time: : 36ms
+[truss] d=0 n=156 m=9519
+
+[struction:start] n=156 m=9519 clique_reduced=5 lb=34 ub=66
+Start time: 2026-05-05 09:42:43
+[struction:end] n=180 m=11593 clique_reduced=6 time_s=0.018
+
+Start time: 2026-05-05 09:42:43
+Vertex queue/removed:   0/ 20 - Edge queue/removed:     0/ 1859
+Execute time: : 50ms
+[truss] d=0 n=160 m=9734
+
+[struction:start] n=160 m=9734 clique_reduced=6 lb=34 ub=66
+Start time: 2026-05-05 09:42:43
+[struction:end] n=175 m=10720 clique_reduced=7 time_s=0.019
+
+Start time: 2026-05-05 09:42:43
+Vertex queue/removed:   0/ 32 - Edge queue/removed:     0/ 2734
+Execute time: : 50ms
+[truss] d=0 n=143 m=7986
+
+[struction:start] n=143 m=7986 clique_reduced=7 lb=34 ub=66
+Start time: 2026-05-05 09:42:43
+[struction:end] n=159 m=9236 clique_reduced=8 time_s=0.013
+
+Start time: 2026-05-05 09:42:43
+Vertex queue/removed:   0/159 - Edge queue/removed:    0/9236
+Execute time: : 66ms
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 65 ================== at time: 4s 767ms
+Start time: 2026-05-05 09:42:43
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 25ms
+[truss] d=0 n=125 m=6963
+
+[struction:start] n=125 m=6963 clique_reduced=0 lb=34 ub=65
+Start time: 2026-05-05 09:42:43
+[struction:end] n=129 m=7258 clique_reduced=1 time_s=0.006
+
+Start time: 2026-05-05 09:42:43
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 26ms
+[truss] d=0 n=129 m=7258
+
+[struction:start] n=129 m=7258 clique_reduced=1 lb=34 ub=65
+Start time: 2026-05-05 09:42:44
+[struction:end] n=133 m=7564 clique_reduced=2 time_s=0.007
+
+Start time: 2026-05-05 09:42:44
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 27ms
+[truss] d=0 n=133 m=7564
+
+[struction:start] n=133 m=7564 clique_reduced=2 lb=34 ub=65
+Start time: 2026-05-05 09:42:44
+[struction:end] n=137 m=7891 clique_reduced=3 time_s=0.008
+
+Start time: 2026-05-05 09:42:44
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   1
+Execute time: : 28ms
+[truss] d=0 n=137 m=7890
+
+[struction:start] n=137 m=7890 clique_reduced=3 lb=34 ub=65
+Start time: 2026-05-05 09:42:44
+[struction:end] n=147 m=8768 clique_reduced=4 time_s=0.01
+
+Start time: 2026-05-05 09:42:44
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/  27
+Execute time: : 32ms
+[truss] d=0 n=147 m=8741
+
+[struction:start] n=147 m=8741 clique_reduced=4 lb=34 ub=65
+Start time: 2026-05-05 09:42:44
+[struction:end] n=158 m=9702 clique_reduced=5 time_s=0.013
+
+Start time: 2026-05-05 09:42:44
+Vertex queue/removed:   0/  2 - Edge queue/removed:    0/ 170
+Execute time: : 36ms
+[truss] d=0 n=156 m=9532
+
+[struction:start] n=156 m=9532 clique_reduced=5 lb=34 ub=65
+Start time: 2026-05-05 09:42:44
+[struction:end] n=180 m=11622 clique_reduced=6 time_s=0.018
+
+Start time: 2026-05-05 09:42:44
+Vertex queue/removed:   0/ 18 - Edge queue/removed:     0/ 1698
+Execute time: : 50ms
+[truss] d=0 n=162 m=9924
+
+[struction:start] n=162 m=9924 clique_reduced=6 lb=34 ub=65
+Start time: 2026-05-05 09:42:44
+[struction:end] n=185 m=11428 clique_reduced=7 time_s=0.02
+
+Start time: 2026-05-05 09:42:44
+Vertex queue/removed:   0/ 29 - Edge queue/removed:     0/ 2240
+Execute time: : 47ms
+[truss] d=0 n=156 m=9188
+
+[struction:start] n=156 m=9188 clique_reduced=7 lb=34 ub=65
+Start time: 2026-05-05 09:42:44
+[struction:end] n=172 m=10472 clique_reduced=8 time_s=0.018
+
+Start time: 2026-05-05 09:42:44
+Vertex queue/removed:   0/ 30 - Edge queue/removed:     0/ 2698
+Execute time: : 50ms
+[truss] d=0 n=142 m=7774
+
+[struction:start] n=142 m=7774 clique_reduced=8 lb=34 ub=65
+Start time: 2026-05-05 09:42:44
+[struction:end] n=164 m=9246 clique_reduced=9 time_s=0.014
+
+Start time: 2026-05-05 09:42:44
+Vertex queue/removed:   0/164 - Edge queue/removed:    0/9246
+Execute time: : 57ms
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 64 ================== at time: 5s 273ms
+Start time: 2026-05-05 09:42:44
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 25ms
+[truss] d=0 n=125 m=6963
+
+[struction:start] n=125 m=6963 clique_reduced=0 lb=34 ub=64
+Start time: 2026-05-05 09:42:44
+[struction:end] n=129 m=7258 clique_reduced=1 time_s=0.006
+
+Start time: 2026-05-05 09:42:44
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 26ms
+[truss] d=0 n=129 m=7258
+
+[struction:start] n=129 m=7258 clique_reduced=1 lb=34 ub=64
+Start time: 2026-05-05 09:42:44
+[struction:end] n=133 m=7564 clique_reduced=2 time_s=0.007
+
+Start time: 2026-05-05 09:42:44
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 27ms
+[truss] d=0 n=133 m=7564
+
+[struction:start] n=133 m=7564 clique_reduced=2 lb=34 ub=64
+Start time: 2026-05-05 09:42:44
+[struction:end] n=137 m=7891 clique_reduced=3 time_s=0.008
+
+Start time: 2026-05-05 09:42:44
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   1
+Execute time: : 29ms
+[truss] d=0 n=137 m=7890
+
+[struction:start] n=137 m=7890 clique_reduced=3 lb=34 ub=64
+Start time: 2026-05-05 09:42:44
+[struction:end] n=147 m=8768 clique_reduced=4 time_s=0.01
+
+Start time: 2026-05-05 09:42:44
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/  16
+Execute time: : 32ms
+[truss] d=0 n=147 m=8752
+
+[struction:start] n=147 m=8752 clique_reduced=4 lb=34 ub=64
+Start time: 2026-05-05 09:42:44
+[struction:end] n=158 m=9713 clique_reduced=5 time_s=0.013
+
+Start time: 2026-05-05 09:42:44
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   8
+Execute time: : 36ms
+[truss] d=0 n=158 m=9705
+
+[struction:start] n=158 m=9705 clique_reduced=5 lb=34 ub=64
+Start time: 2026-05-05 09:42:44
+[struction:end] n=182 m=11807 clique_reduced=6 time_s=0.019
+
+Start time: 2026-05-05 09:42:44
+Vertex queue/removed:   0/ 19 - Edge queue/removed:     0/ 1772
+Execute time: : 51ms
+[truss] d=0 n=163 m=10035
+
+[struction:start] n=163 m=10035 clique_reduced=6 lb=34 ub=64
+Start time: 2026-05-05 09:42:44
+[struction:end] n=187 m=11637 clique_reduced=7 time_s=0.021
+
+Start time: 2026-05-05 09:42:44
+Vertex queue/removed:   0/ 28 - Edge queue/removed:     0/ 2176
+Execute time: : 48ms
+[truss] d=0 n=159 m=9461
+
+[struction:start] n=159 m=9461 clique_reduced=7 lb=34 ub=64
+Start time: 2026-05-05 09:42:44
+[struction:end] n=186 m=11450 clique_reduced=8 time_s=0.021
+
+Start time: 2026-05-05 09:42:44
+Vertex queue/removed:   0/ 27 - Edge queue/removed:     0/ 2113
+Execute time: : 47ms
+[truss] d=0 n=159 m=9337
+
+[struction:start] n=159 m=9337 clique_reduced=8 lb=34 ub=64
+Start time: 2026-05-05 09:42:44
+[struction:end] n=191 m=11911 clique_reduced=9 time_s=0.022
+
+Start time: 2026-05-05 09:42:44
+Vertex queue/removed:   0/ 36 - Edge queue/removed:     0/ 3080
+Execute time: : 54ms
+[truss] d=0 n=155 m=8831
+
+[struction:start] n=155 m=8831 clique_reduced=9 lb=34 ub=64
+Start time: 2026-05-05 09:42:44
+[struction:end] n=193 m=11189 clique_reduced=10 time_s=0.022
+
+Start time: 2026-05-05 09:42:44
+Vertex queue/removed:   0/193 - Edge queue/removed:     0/11189
+Execute time: : 64ms
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 63 ================== at time: 5s 875ms
+Start time: 2026-05-05 09:42:45
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 25ms
+[truss] d=0 n=125 m=6963
+
+[struction:start] n=125 m=6963 clique_reduced=0 lb=34 ub=63
+Start time: 2026-05-05 09:42:45
+[struction:end] n=129 m=7258 clique_reduced=1 time_s=0.006
+
+Start time: 2026-05-05 09:42:45
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 26ms
+[truss] d=0 n=129 m=7258
+
+[struction:start] n=129 m=7258 clique_reduced=1 lb=34 ub=63
+Start time: 2026-05-05 09:42:45
+[struction:end] n=133 m=7564 clique_reduced=2 time_s=0.007
+
+Start time: 2026-05-05 09:42:45
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 27ms
+[truss] d=0 n=133 m=7564
+
+[struction:start] n=133 m=7564 clique_reduced=2 lb=34 ub=63
+Start time: 2026-05-05 09:42:45
+[struction:end] n=137 m=7891 clique_reduced=3 time_s=0.008
+
+Start time: 2026-05-05 09:42:45
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   1
+Execute time: : 28ms
+[truss] d=0 n=137 m=7890
+
+[struction:start] n=137 m=7890 clique_reduced=3 lb=34 ub=63
+Start time: 2026-05-05 09:42:45
+[struction:end] n=147 m=8768 clique_reduced=4 time_s=0.01
+
+Start time: 2026-05-05 09:42:45
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/  10
+Execute time: : 32ms
+[truss] d=0 n=147 m=8758
+
+[struction:start] n=147 m=8758 clique_reduced=4 lb=34 ub=63
+Start time: 2026-05-05 09:42:45
+[struction:end] n=158 m=9719 clique_reduced=5 time_s=0.013
+
+Start time: 2026-05-05 09:42:45
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   4
+Execute time: : 36ms
+[truss] d=0 n=158 m=9715
+
+[struction:start] n=158 m=9715 clique_reduced=5 lb=34 ub=63
+Start time: 2026-05-05 09:42:45
+[struction:end] n=182 m=11820 clique_reduced=6 time_s=0.019
+
+Start time: 2026-05-05 09:42:45
+Vertex queue/removed:   0/ 14 - Edge queue/removed:     0/ 1342
+Execute time: : 50ms
+[truss] d=0 n=168 m=10478
+
+[struction:start] n=168 m=10478 clique_reduced=6 lb=34 ub=63
+Start time: 2026-05-05 09:42:45
+[struction:end] n=197 m=13048 clique_reduced=7 time_s=0.025
+
+Start time: 2026-05-05 09:42:45
+Vertex queue/removed:   0/ 19 - Edge queue/removed:     0/ 1659
+Execute time: : 56ms
+[truss] d=0 n=178 m=11389
+
+[struction:start] n=178 m=11389 clique_reduced=7 lb=34 ub=63
+Start time: 2026-05-05 09:42:45
+[struction:end] n=214 m=13794 clique_reduced=8 time_s=0.03
+
+Start time: 2026-05-05 09:42:45
+Vertex queue/removed:   0/ 44 - Edge queue/removed:     0/ 3324
+Execute time: : 60ms
+[truss] d=0 n=170 m=10470
+
+[struction:start] n=170 m=10470 clique_reduced=8 lb=34 ub=63
+Start time: 2026-05-05 09:42:45
+[struction:end] n=214 m=14495 clique_reduced=9 time_s=0.029
+
+Start time: 2026-05-05 09:42:45
+Vertex queue/removed:   0/ 25 - Edge queue/removed:     0/ 2284
+Execute time: : 64ms
+[truss] d=0 n=189 m=12211
+
+[struction:start] n=189 m=12211 clique_reduced=9 lb=34 ub=63
+Start time: 2026-05-05 09:42:45
+[struction:end] n=249 m=17623 clique_reduced=10 time_s=0.045
+
+Start time: 2026-05-05 09:42:45
+Vertex queue/removed:   0/ 60 - Edge queue/removed:     0/ 5627
+Execute time: : 111ms
+[truss] d=0 n=189 m=11996
+
+[struction:start] n=189 m=11996 clique_reduced=10 lb=34 ub=63
+Start time: 2026-05-05 09:42:45
+[struction:end] n=250 m=16225 clique_reduced=11 time_s=0.043
+
+Start time: 2026-05-05 09:42:45
+Vertex queue/removed:   0/250 - Edge queue/removed:     0/16225
+Execute time: : 117ms
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 62 ================== at time: 6s 759ms
+Start time: 2026-05-05 09:42:45
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 25ms
+[truss] d=0 n=125 m=6963
+
+[struction:start] n=125 m=6963 clique_reduced=0 lb=34 ub=62
+Start time: 2026-05-05 09:42:45
+[struction:end] n=129 m=7258 clique_reduced=1 time_s=0.006
+
+Start time: 2026-05-05 09:42:45
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 26ms
+[truss] d=0 n=129 m=7258
+
+[struction:start] n=129 m=7258 clique_reduced=1 lb=34 ub=62
+Start time: 2026-05-05 09:42:45
+[struction:end] n=133 m=7564 clique_reduced=2 time_s=0.007
+
+Start time: 2026-05-05 09:42:46
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 27ms
+[truss] d=0 n=133 m=7564
+
+[struction:start] n=133 m=7564 clique_reduced=2 lb=34 ub=62
+Start time: 2026-05-05 09:42:46
+[struction:end] n=137 m=7891 clique_reduced=3 time_s=0.008
+
+Start time: 2026-05-05 09:42:46
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 28ms
+[truss] d=0 n=137 m=7891
+
+[struction:start] n=137 m=7891 clique_reduced=3 lb=34 ub=62
+Start time: 2026-05-05 09:42:46
+[struction:end] n=147 m=8769 clique_reduced=4 time_s=0.01
+
+Start time: 2026-05-05 09:42:46
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   4
+Execute time: : 32ms
+[truss] d=0 n=147 m=8765
+
+[struction:start] n=147 m=8765 clique_reduced=4 lb=34 ub=62
+Start time: 2026-05-05 09:42:46
+[struction:end] n=158 m=9726 clique_reduced=5 time_s=0.013
+
+Start time: 2026-05-05 09:42:46
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   1
+Execute time: : 35ms
+[truss] d=0 n=158 m=9725
+
+[struction:start] n=158 m=9725 clique_reduced=5 lb=34 ub=62
+Start time: 2026-05-05 09:42:46
+[struction:end] n=182 m=11835 clique_reduced=6 time_s=0.019
+
+Start time: 2026-05-05 09:42:46
+Vertex queue/removed:   0/  9 - Edge queue/removed:     0/  920
+Execute time: : 48ms
+[truss] d=0 n=173 m=10915
+
+[struction:start] n=173 m=10915 clique_reduced=6 lb=34 ub=62
+Start time: 2026-05-05 09:42:46
+[struction:end] n=202 m=13536 clique_reduced=7 time_s=0.027
+
+Start time: 2026-05-05 09:42:46
+Vertex queue/removed:   0/ 18 - Edge queue/removed:     0/ 1585
+Execute time: : 58ms
+[truss] d=0 n=184 m=11951
+
+[struction:start] n=184 m=11951 clique_reduced=7 lb=34 ub=62
+Start time: 2026-05-05 09:42:46
+[struction:end] n=228 m=15916 clique_reduced=8 time_s=0.037
+
+Start time: 2026-05-05 09:42:46
+Vertex queue/removed:   0/ 31 - Edge queue/removed:     0/ 2815
+Execute time: : 73ms
+[truss] d=0 n=197 m=13101
+
+[struction:start] n=197 m=13101 clique_reduced=8 lb=34 ub=62
+Start time: 2026-05-05 09:42:46
+[struction:end] n=246 m=18006 clique_reduced=9 time_s=0.047
+
+Start time: 2026-05-05 09:42:46
+Vertex queue/removed:   0/ 21 - Edge queue/removed:     0/ 2170
+Execute time: : 81ms
+[truss] d=0 n=225 m=15836
+
+[struction:start] n=225 m=15836 clique_reduced=9 lb=34 ub=62
+Start time: 2026-05-05 09:42:46
+[struction:end] n=297 m=21941 clique_reduced=10 time_s=0.074
+
+Start time: 2026-05-05 09:42:46
+Vertex queue/removed:   0/ 80 - Edge queue/removed:     0/ 7026
+Execute time: : 118ms
+[truss] d=0 n=217 m=14915
+
+[struction:start] n=217 m=14915 clique_reduced=10 lb=34 ub=62
+Start time: 2026-05-05 09:42:46
+[struction:end] n=281 m=21797 clique_reduced=11 time_s=0.069
+
+Start time: 2026-05-05 09:42:46
+Vertex queue/removed:   0/ 46 - Edge queue/removed:     0/ 4889
+Execute time: : 117ms
+[truss] d=0 n=235 m=16908
+
+[struction:start] n=235 m=16908 clique_reduced=11 lb=34 ub=62
+Start time: 2026-05-05 09:42:46
+[struction:end] n=381 m=27177 clique_reduced=12 time_s=0.096
+
+Start time: 2026-05-05 09:42:47
+Vertex queue/removed:   0/381 - Edge queue/removed:     0/27177
+Execute time: : 308ms
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 61 ================== at time: 8s 167ms
+Start time: 2026-05-05 09:42:47
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 25ms
+[truss] d=0 n=125 m=6963
+
+[struction:start] n=125 m=6963 clique_reduced=0 lb=34 ub=61
+Start time: 2026-05-05 09:42:47
+[struction:end] n=129 m=7258 clique_reduced=1 time_s=0.006
+
+Start time: 2026-05-05 09:42:47
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 26ms
+[truss] d=0 n=129 m=7258
+
+[struction:start] n=129 m=7258 clique_reduced=1 lb=34 ub=61
+Start time: 2026-05-05 09:42:47
+[struction:end] n=133 m=7564 clique_reduced=2 time_s=0.007
+
+Start time: 2026-05-05 09:42:47
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 27ms
+[truss] d=0 n=133 m=7564
+
+[struction:start] n=133 m=7564 clique_reduced=2 lb=34 ub=61
+Start time: 2026-05-05 09:42:47
+[struction:end] n=137 m=7891 clique_reduced=3 time_s=0.008
+
+Start time: 2026-05-05 09:42:47
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 28ms
+[truss] d=0 n=137 m=7891
+
+[struction:start] n=137 m=7891 clique_reduced=3 lb=34 ub=61
+Start time: 2026-05-05 09:42:47
+[struction:end] n=147 m=8769 clique_reduced=4 time_s=0.01
+
+Start time: 2026-05-05 09:42:47
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   3
+Execute time: : 32ms
+[truss] d=0 n=147 m=8766
+
+[struction:start] n=147 m=8766 clique_reduced=4 lb=34 ub=61
+Start time: 2026-05-05 09:42:47
+[struction:end] n=158 m=9727 clique_reduced=5 time_s=0.013
+
+Start time: 2026-05-05 09:42:47
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 35ms
+[truss] d=0 n=158 m=9727
+
+[struction:start] n=158 m=9727 clique_reduced=5 lb=34 ub=61
+Start time: 2026-05-05 09:42:47
+[struction:end] n=182 m=11837 clique_reduced=6 time_s=0.019
+
+Start time: 2026-05-05 09:42:47
+Vertex queue/removed:   0/  8 - Edge queue/removed:     0/  790
+Execute time: : 47ms
+[truss] d=0 n=174 m=11047
+
+[struction:start] n=174 m=11047 clique_reduced=6 lb=34 ub=61
+Start time: 2026-05-05 09:42:47
+[struction:end] n=203 m=13690 clique_reduced=7 time_s=0.028
+
+Start time: 2026-05-05 09:42:47
+Vertex queue/removed:   0/ 15 - Edge queue/removed:     0/ 1329
+Execute time: : 57ms
+[truss] d=0 n=188 m=12361
+
+[struction:start] n=188 m=12361 clique_reduced=7 lb=34 ub=61
+Start time: 2026-05-05 09:42:47
+[struction:end] n=238 m=16753 clique_reduced=8 time_s=0.04
+
+Start time: 2026-05-05 09:42:47
+Vertex queue/removed:   0/ 32 - Edge queue/removed:     0/ 2792
+Execute time: : 75ms
+[truss] d=0 n=206 m=13961
+
+[struction:start] n=206 m=13961 clique_reduced=8 lb=34 ub=61
+Start time: 2026-05-05 09:42:47
+[struction:end] n=255 m=19013 clique_reduced=9 time_s=0.054
+
+Start time: 2026-05-05 09:42:47
+Vertex queue/removed:   0/ 15 - Edge queue/removed:     0/ 1672
+Execute time: : 82ms
+[truss] d=0 n=240 m=17341
+
+[struction:start] n=240 m=17341 clique_reduced=9 lb=34 ub=61
+Start time: 2026-05-05 09:42:47
+[struction:end] n=317 m=24087 clique_reduced=10 time_s=0.091
+
+Start time: 2026-05-05 09:42:48
+Vertex queue/removed:   0/ 80 - Edge queue/removed:     0/ 7204
+Execute time: : 124ms
+[truss] d=0 n=237 m=16883
+
+[struction:start] n=237 m=16883 clique_reduced=10 lb=34 ub=61
+Start time: 2026-05-05 09:42:48
+[struction:end] n=334 m=25760 clique_reduced=11 time_s=0.096
+
+Start time: 2026-05-05 09:42:48
+Vertex queue/removed:   0/102 - Edge queue/removed:     0/ 9549
+Execute time: : 150ms
+[truss] d=0 n=232 m=16211
+
+[struction:start] n=232 m=16211 clique_reduced=11 lb=34 ub=61
+Start time: 2026-05-05 09:42:48
+[struction:end] n=312 m=24119 clique_reduced=12 time_s=0.094
+
+Start time: 2026-05-05 09:42:48
+Vertex queue/removed:   0/ 67 - Edge queue/removed:     0/ 6061
+Execute time: : 122ms
+[truss] d=0 n=245 m=18058
+
+[struction:start] n=245 m=18058 clique_reduced=12 lb=34 ub=61
+Start time: 2026-05-05 09:42:48
+[struction:end] n=432 m=32825 clique_reduced=13 time_s=0.121
+
+Start time: 2026-05-05 09:42:48
+Vertex queue/removed:   0/266 - Edge queue/removed:     0/23404
+Execute time: : 607ms
+[truss] d=0 n=166 m=9421
+
+[struction:start] n=166 m=9421 clique_reduced=13 lb=34 ub=61
+Start time: 2026-05-05 09:42:49
+[struction:end] n=224 m=13529 clique_reduced=14 time_s=0.031
+
+Start time: 2026-05-05 09:42:49
+Vertex queue/removed:   0/224 - Edge queue/removed:     0/13529
+Execute time: : 83ms
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 60 ================== at time: 10s 340ms
+Start time: 2026-05-05 09:42:49
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 25ms
+[truss] d=0 n=125 m=6963
+
+[struction:start] n=125 m=6963 clique_reduced=0 lb=34 ub=60
+Start time: 2026-05-05 09:42:49
+[struction:end] n=129 m=7258 clique_reduced=1 time_s=0.006
+
+Start time: 2026-05-05 09:42:49
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 26ms
+[truss] d=0 n=129 m=7258
+
+[struction:start] n=129 m=7258 clique_reduced=1 lb=34 ub=60
+Start time: 2026-05-05 09:42:49
+[struction:end] n=133 m=7564 clique_reduced=2 time_s=0.007
+
+Start time: 2026-05-05 09:42:49
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 27ms
+[truss] d=0 n=133 m=7564
+
+[struction:start] n=133 m=7564 clique_reduced=2 lb=34 ub=60
+Start time: 2026-05-05 09:42:49
+[struction:end] n=137 m=7891 clique_reduced=3 time_s=0.008
+
+Start time: 2026-05-05 09:42:49
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 28ms
+[truss] d=0 n=137 m=7891
+
+[struction:start] n=137 m=7891 clique_reduced=3 lb=34 ub=60
+Start time: 2026-05-05 09:42:49
+[struction:end] n=147 m=8769 clique_reduced=4 time_s=0.01
+
+Start time: 2026-05-05 09:42:49
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   3
+Execute time: : 32ms
+[truss] d=0 n=147 m=8766
+
+[struction:start] n=147 m=8766 clique_reduced=4 lb=34 ub=60
+Start time: 2026-05-05 09:42:49
+[struction:end] n=158 m=9727 clique_reduced=5 time_s=0.013
+
+Start time: 2026-05-05 09:42:49
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 35ms
+[truss] d=0 n=158 m=9727
+
+[struction:start] n=158 m=9727 clique_reduced=5 lb=34 ub=60
+Start time: 2026-05-05 09:42:49
+[struction:end] n=182 m=11837 clique_reduced=6 time_s=0.019
+
+Start time: 2026-05-05 09:42:49
+Vertex queue/removed:   0/  4 - Edge queue/removed:     0/  425
+Execute time: : 46ms
+[truss] d=0 n=178 m=11412
+
+[struction:start] n=178 m=11412 clique_reduced=6 lb=34 ub=60
+Start time: 2026-05-05 09:42:49
+[struction:end] n=207 m=14110 clique_reduced=7 time_s=0.03
+
+Start time: 2026-05-05 09:42:49
+Vertex queue/removed:   0/ 15 - Edge queue/removed:     0/ 1400
+Execute time: : 60ms
+[truss] d=0 n=192 m=12710
+
+[struction:start] n=192 m=12710 clique_reduced=7 lb=34 ub=60
+Start time: 2026-05-05 09:42:49
+[struction:end] n=241 m=17424 clique_reduced=8 time_s=0.043
+
+Start time: 2026-05-05 09:42:49
+Vertex queue/removed:   0/ 11 - Edge queue/removed:     0/ 1067
+Execute time: : 73ms
+[truss] d=0 n=230 m=16357
+
+[struction:start] n=230 m=16357 clique_reduced=8 lb=34 ub=60
+Start time: 2026-05-05 09:42:50
+[struction:end] n=285 m=21777 clique_reduced=9 time_s=0.08
+
+Start time: 2026-05-05 09:42:50
+Vertex queue/removed:   0/ 31 - Edge queue/removed:     0/ 2974
+Execute time: : 103ms
+[truss] d=0 n=254 m=18803
+
+[struction:start] n=254 m=18803 clique_reduced=9 lb=34 ub=60
+Start time: 2026-05-05 09:42:50
+[struction:end] n=350 m=26904 clique_reduced=10 time_s=0.111
+
+Start time: 2026-05-05 09:42:50
+Vertex queue/removed:   0/103 - Edge queue/removed:     0/ 8892
+Execute time: : 144ms
+[truss] d=0 n=247 m=18012
+
+[struction:start] n=247 m=18012 clique_reduced=10 lb=34 ub=60
+Start time: 2026-05-05 09:42:50
+[struction:end] n=364 m=28455 clique_reduced=11 time_s=0.112
+
+Start time: 2026-05-05 09:42:50
+Vertex queue/removed:   0/109 - Edge queue/removed:     0/ 9856
+Execute time: : 160ms
+[truss] d=0 n=255 m=18599
+
+[struction:start] n=255 m=18599 clique_reduced=11 lb=34 ub=60
+Start time: 2026-05-05 09:42:50
+[struction:end] n=347 m=28019 clique_reduced=12 time_s=0.128
+
+Start time: 2026-05-05 09:42:50
+Vertex queue/removed:   0/ 73 - Edge queue/removed:     0/ 6793
+Execute time: : 146ms
+[truss] d=0 n=274 m=21226
+
+[struction:start] n=274 m=21226 clique_reduced=12 lb=34 ub=60
+Start time: 2026-05-05 09:42:51
+[struction:end] n=478 m=38738 clique_reduced=13 time_s=0.175
+
+Start time: 2026-05-05 09:42:51
+Vertex queue/removed:   0/229 - Edge queue/removed:     0/20781
+Execute time: : 288ms
+[truss] d=0 n=249 m=17957
+
+[struction:start] n=249 m=17957 clique_reduced=13 lb=34 ub=60
+Start time: 2026-05-05 09:42:51
+[struction:end] n=436 m=32216 clique_reduced=14 time_s=0.134
+
+Start time: 2026-05-05 09:42:51
+Vertex queue/removed:   0/436 - Edge queue/removed:     0/32216
+Execute time: : 367ms
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 59 ================== at time: 12s 803ms
+Start time: 2026-05-05 09:42:51
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 25ms
+[truss] d=0 n=125 m=6963
+
+[struction:start] n=125 m=6963 clique_reduced=0 lb=34 ub=59
+Start time: 2026-05-05 09:42:52
+[struction:end] n=129 m=7258 clique_reduced=1 time_s=0.006
+
+Start time: 2026-05-05 09:42:52
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 26ms
+[truss] d=0 n=129 m=7258
+
+[struction:start] n=129 m=7258 clique_reduced=1 lb=34 ub=59
+Start time: 2026-05-05 09:42:52
+[struction:end] n=133 m=7564 clique_reduced=2 time_s=0.007
+
+Start time: 2026-05-05 09:42:52
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 27ms
+[truss] d=0 n=133 m=7564
+
+[struction:start] n=133 m=7564 clique_reduced=2 lb=34 ub=59
+Start time: 2026-05-05 09:42:52
+[struction:end] n=137 m=7891 clique_reduced=3 time_s=0.008
+
+Start time: 2026-05-05 09:42:52
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 28ms
+[truss] d=0 n=137 m=7891
+
+[struction:start] n=137 m=7891 clique_reduced=3 lb=34 ub=59
+Start time: 2026-05-05 09:42:52
+[struction:end] n=147 m=8769 clique_reduced=4 time_s=0.01
+
+Start time: 2026-05-05 09:42:52
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   2
+Execute time: : 32ms
+[truss] d=0 n=147 m=8767
+
+[struction:start] n=147 m=8767 clique_reduced=4 lb=34 ub=59
+Start time: 2026-05-05 09:42:52
+[struction:end] n=158 m=9728 clique_reduced=5 time_s=0.013
+
+Start time: 2026-05-05 09:42:52
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 35ms
+[truss] d=0 n=158 m=9728
+
+[struction:start] n=158 m=9728 clique_reduced=5 lb=34 ub=59
+Start time: 2026-05-05 09:42:52
+[struction:end] n=182 m=11838 clique_reduced=6 time_s=0.018
+
+Start time: 2026-05-05 09:42:52
+Vertex queue/removed:   0/  2 - Edge queue/removed:     0/  219
+Execute time: : 45ms
+[truss] d=0 n=180 m=11619
+
+[struction:start] n=180 m=11619 clique_reduced=6 lb=34 ub=59
+Start time: 2026-05-05 09:42:52
+[struction:end] n=209 m=14350 clique_reduced=7 time_s=0.031
+
+Start time: 2026-05-05 09:42:52
+Vertex queue/removed:   0/  9 - Edge queue/removed:     0/  909
+Execute time: : 60ms
+[truss] d=0 n=200 m=13441
+
+[struction:start] n=200 m=13441 clique_reduced=7 lb=34 ub=59
+Start time: 2026-05-05 09:42:52
+[struction:end] n=249 m=18204 clique_reduced=8 time_s=0.049
+
+Start time: 2026-05-05 09:42:52
+Vertex queue/removed:   0/  6 - Edge queue/removed:     0/  673
+Execute time: : 75ms
+[truss] d=0 n=243 m=17531
+
+[struction:start] n=243 m=17531 clique_reduced=8 lb=34 ub=59
+Start time: 2026-05-05 09:42:52
+[struction:end] n=302 m=23322 clique_reduced=9 time_s=0.097
+
+Start time: 2026-05-05 09:42:52
+Vertex queue/removed:   0/ 40 - Edge queue/removed:     0/ 3664
+Execute time: : 112ms
+[truss] d=0 n=262 m=19658
+
+[struction:start] n=262 m=19658 clique_reduced=9 lb=34 ub=59
+Start time: 2026-05-05 09:42:52
+[struction:end] n=375 m=29003 clique_reduced=10 time_s=0.126
+
+Start time: 2026-05-05 09:42:52
+Vertex queue/removed:   0/106 - Edge queue/removed:     0/ 8842
+Execute time: : 152ms
+[truss] d=0 n=269 m=20161
+
+[struction:start] n=269 m=20161 clique_reduced=10 lb=34 ub=59
+Start time: 2026-05-05 09:42:52
+[struction:end] n=397 m=31685 clique_reduced=11 time_s=0.146
+
+Start time: 2026-05-05 09:42:53
+Vertex queue/removed:   0/109 - Edge queue/removed:     0/ 9703
+Execute time: : 181ms
+[truss] d=0 n=288 m=21982
+
+[struction:start] n=288 m=21982 clique_reduced=11 lb=34 ub=59
+Start time: 2026-05-05 09:42:53
+[struction:end] n=420 m=35205 clique_reduced=12 time_s=0.192
+
+Start time: 2026-05-05 09:42:53
+Vertex queue/removed:   0/114 - Edge queue/removed:     0/10343
+Execute time: : 191ms
+[truss] d=0 n=306 m=24862
+
+[struction:start] n=306 m=24862 clique_reduced=12 lb=34 ub=59
+Start time: 2026-05-05 09:42:53
+[struction:end] n=581 m=48084 clique_reduced=13 time_s=0.254
+
+Start time: 2026-05-05 09:42:53
+Vertex queue/removed:   0/285 - Edge queue/removed:     0/25114
+Execute time: : 378ms
+[truss] d=0 n=296 m=22970
+
+[struction:start] n=296 m=22970 clique_reduced=13 lb=34 ub=59
+Start time: 2026-05-05 09:42:54
+[struction:end] n=537 m=42442 clique_reduced=14 time_s=0.229
+
+Start time: 2026-05-05 09:42:54
+Vertex queue/removed:   0/371 - Edge queue/removed:     0/33267
+Execute time: : 584ms
+[truss] d=0 n=166 m=9175
+
+[struction:start] n=166 m=9175 clique_reduced=14 lb=34 ub=59
+Start time: 2026-05-05 09:42:55
+[struction:end] n=283 m=16245 clique_reduced=15 time_s=0.038
+
+Start time: 2026-05-05 09:42:55
+Vertex queue/removed:   0/283 - Edge queue/removed:     0/16245
+Execute time: : 75ms
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 58 ================== at time: 16s 84ms
+Start time: 2026-05-05 09:42:55
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 25ms
+[truss] d=0 n=125 m=6963
+
+[struction:start] n=125 m=6963 clique_reduced=0 lb=34 ub=58
+Start time: 2026-05-05 09:42:55
+[struction:end] n=129 m=7258 clique_reduced=1 time_s=0.006
+
+Start time: 2026-05-05 09:42:55
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 26ms
+[truss] d=0 n=129 m=7258
+
+[struction:start] n=129 m=7258 clique_reduced=1 lb=34 ub=58
+Start time: 2026-05-05 09:42:55
+[struction:end] n=133 m=7564 clique_reduced=2 time_s=0.007
+
+Start time: 2026-05-05 09:42:55
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 27ms
+[truss] d=0 n=133 m=7564
+
+[struction:start] n=133 m=7564 clique_reduced=2 lb=34 ub=58
+Start time: 2026-05-05 09:42:55
+[struction:end] n=137 m=7891 clique_reduced=3 time_s=0.008
+
+Start time: 2026-05-05 09:42:55
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 28ms
+[truss] d=0 n=137 m=7891
+
+[struction:start] n=137 m=7891 clique_reduced=3 lb=34 ub=58
+Start time: 2026-05-05 09:42:55
+[struction:end] n=147 m=8769 clique_reduced=4 time_s=0.01
+
+Start time: 2026-05-05 09:42:55
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   1
+Execute time: : 32ms
+[truss] d=0 n=147 m=8768
+
+[struction:start] n=147 m=8768 clique_reduced=4 lb=34 ub=58
+Start time: 2026-05-05 09:42:55
+[struction:end] n=158 m=9729 clique_reduced=5 time_s=0.013
+
+Start time: 2026-05-05 09:42:55
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 35ms
+[truss] d=0 n=158 m=9729
+
+[struction:start] n=158 m=9729 clique_reduced=5 lb=34 ub=58
+Start time: 2026-05-05 09:42:55
+[struction:end] n=182 m=11839 clique_reduced=6 time_s=0.018
+
+Start time: 2026-05-05 09:42:55
+Vertex queue/removed:   0/  1 - Edge queue/removed:     0/  121
+Execute time: : 44ms
+[truss] d=0 n=181 m=11718
+
+[struction:start] n=181 m=11718 clique_reduced=6 lb=34 ub=58
+Start time: 2026-05-05 09:42:55
+[struction:end] n=210 m=14452 clique_reduced=7 time_s=0.031
+
+Start time: 2026-05-05 09:42:55
+Vertex queue/removed:   0/  9 - Edge queue/removed:     0/  895
+Execute time: : 61ms
+[truss] d=0 n=201 m=13557
+
+[struction:start] n=201 m=13557 clique_reduced=7 lb=34 ub=58
+Start time: 2026-05-05 09:42:55
+[struction:end] n=250 m=18339 clique_reduced=8 time_s=0.049
+
+Start time: 2026-05-05 09:42:55
+Vertex queue/removed:   0/  5 - Edge queue/removed:     0/  565
+Execute time: : 75ms
+[truss] d=0 n=245 m=17774
+
+[struction:start] n=245 m=17774 clique_reduced=8 lb=34 ub=58
+Start time: 2026-05-05 09:42:55
+[struction:end] n=305 m=23701 clique_reduced=9 time_s=0.098
+
+Start time: 2026-05-05 09:42:55
+Vertex queue/removed:   0/ 36 - Edge queue/removed:     0/ 3284
+Execute time: : 110ms
+[truss] d=0 n=269 m=20417
+
+[struction:start] n=269 m=20417 clique_reduced=9 lb=34 ub=58
+Start time: 2026-05-05 09:42:55
+[struction:end] n=390 m=30410 clique_reduced=10 time_s=0.135
+
+Start time: 2026-05-05 09:42:56
+Vertex queue/removed:   0/109 - Edge queue/removed:     0/ 8977
+Execute time: : 160ms
+[truss] d=0 n=281 m=21433
+
+[struction:start] n=281 m=21433 clique_reduced=10 lb=34 ub=58
+Start time: 2026-05-05 09:42:56
+[struction:end] n=422 m=33955 clique_reduced=11 time_s=0.168
+
+Start time: 2026-05-05 09:42:56
+Vertex queue/removed:   0/114 - Edge queue/removed:     0/ 9681
+Execute time: : 187ms
+[truss] d=0 n=308 m=24274
+
+[struction:start] n=308 m=24274 clique_reduced=11 lb=34 ub=58
+Start time: 2026-05-05 09:42:56
+[struction:end] n=482 m=40949 clique_reduced=12 time_s=0.242
+
+Start time: 2026-05-05 09:42:56
+Vertex queue/removed:   0/152 - Edge queue/removed:     0/13149
+Execute time: : 226ms
+[truss] d=0 n=330 m=27800
+Start time: 2026-05-05 09:42:57
+Vertex queue/removed:   0/ 21 - Edge queue/removed:     0/ 2510
+Execute time: : 725ms
+[truss] d=1 n=309 m=25290
+
+[struction:start] n=309 m=25290 clique_reduced=12 lb=34 ub=58
+Start time: 2026-05-05 09:42:57
+[struction:end] n=612 m=50510 clique_reduced=13 time_s=0.262
+
+Start time: 2026-05-05 09:42:58
+Vertex queue/removed:   0/284 - Edge queue/removed:     0/23866
+Execute time: : 332ms
+[truss] d=0 n=328 m=26644
+
+[struction:start] n=328 m=26644 clique_reduced=13 lb=34 ub=58
+Start time: 2026-05-05 09:42:58
+[struction:end] n=641 m=52012 clique_reduced=14 time_s=0.319
+
+Start time: 2026-05-05 09:42:58
+Vertex queue/removed:   0/439 - Edge queue/removed:     0/39403
+Execute time: : 656ms
+[truss] d=0 n=202 m=12609
+
+[struction:start] n=202 m=12609 clique_reduced=14 lb=34 ub=58
+Start time: 2026-05-05 09:42:59
+[struction:end] n=405 m=24757 clique_reduced=15 time_s=0.077
+
+Start time: 2026-05-05 09:42:59
+Vertex queue/removed:   0/405 - Edge queue/removed:     0/24757
+Execute time: : 134ms
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 57 ================== at time: 20s 456ms
+Start time: 2026-05-05 09:42:59
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 25ms
+[truss] d=0 n=125 m=6963
+
+[struction:start] n=125 m=6963 clique_reduced=0 lb=34 ub=57
+Start time: 2026-05-05 09:42:59
+[struction:end] n=129 m=7258 clique_reduced=1 time_s=0.006
+
+Start time: 2026-05-05 09:42:59
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 26ms
+[truss] d=0 n=129 m=7258
+
+[struction:start] n=129 m=7258 clique_reduced=1 lb=34 ub=57
+Start time: 2026-05-05 09:42:59
+[struction:end] n=133 m=7564 clique_reduced=2 time_s=0.007
+
+Start time: 2026-05-05 09:42:59
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 27ms
+[truss] d=0 n=133 m=7564
+
+[struction:start] n=133 m=7564 clique_reduced=2 lb=34 ub=57
+Start time: 2026-05-05 09:42:59
+[struction:end] n=137 m=7891 clique_reduced=3 time_s=0.008
+
+Start time: 2026-05-05 09:42:59
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 28ms
+[truss] d=0 n=137 m=7891
+
+[struction:start] n=137 m=7891 clique_reduced=3 lb=34 ub=57
+Start time: 2026-05-05 09:42:59
+[struction:end] n=147 m=8769 clique_reduced=4 time_s=0.01
+
+Start time: 2026-05-05 09:42:59
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 31ms
+[truss] d=0 n=147 m=8769
+
+[struction:start] n=147 m=8769 clique_reduced=4 lb=34 ub=57
+Start time: 2026-05-05 09:42:59
+[struction:end] n=158 m=9730 clique_reduced=5 time_s=0.013
+
+Start time: 2026-05-05 09:42:59
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 35ms
+[truss] d=0 n=158 m=9730
+
+[struction:start] n=158 m=9730 clique_reduced=5 lb=34 ub=57
+Start time: 2026-05-05 09:42:59
+[struction:end] n=182 m=11840 clique_reduced=6 time_s=0.019
+
+Start time: 2026-05-05 09:42:59
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/   28
+Execute time: : 44ms
+[truss] d=0 n=182 m=11812
+
+[struction:start] n=182 m=11812 clique_reduced=6 lb=34 ub=57
+Start time: 2026-05-05 09:42:59
+[struction:end] n=211 m=14552 clique_reduced=7 time_s=0.032
+
+Start time: 2026-05-05 09:42:59
+Vertex queue/removed:   0/  4 - Edge queue/removed:     0/  466
+Execute time: : 59ms
+[truss] d=0 n=207 m=14086
+
+[struction:start] n=207 m=14086 clique_reduced=7 lb=34 ub=57
+Start time: 2026-05-05 09:43:00
+[struction:end] n=256 m=18952 clique_reduced=8 time_s=0.054
+
+Start time: 2026-05-05 09:43:00
+Vertex queue/removed:   0/  7 - Edge queue/removed:     0/  755
+Execute time: : 75ms
+[truss] d=0 n=249 m=18197
+
+[struction:start] n=249 m=18197 clique_reduced=8 lb=34 ub=57
+Start time: 2026-05-05 09:43:00
+[struction:end] n=309 m=24171 clique_reduced=9 time_s=0.103
+
+Start time: 2026-05-05 09:43:00
+Vertex queue/removed:   0/ 28 - Edge queue/removed:     0/ 2591
+Execute time: : 110ms
+[truss] d=0 n=281 m=21580
+
+[struction:start] n=281 m=21580 clique_reduced=9 lb=34 ub=57
+Start time: 2026-05-05 09:43:00
+[struction:end] n=443 m=34246 clique_reduced=10 time_s=0.165
+
+Start time: 2026-05-05 09:43:00
+Vertex queue/removed:   0/147 - Edge queue/removed:     0/11324
+Execute time: : 178ms
+[truss] d=0 n=296 m=22922
+
+[struction:start] n=296 m=22922 clique_reduced=10 lb=34 ub=57
+Start time: 2026-05-05 09:43:00
+[struction:end] n=439 m=35926 clique_reduced=11 time_s=0.195
+
+Start time: 2026-05-05 09:43:00
+Vertex queue/removed:   0/112 - Edge queue/removed:     0/ 9643
+Execute time: : 192ms
+[truss] d=0 n=327 m=26283
+Start time: 2026-05-05 09:43:01
+Vertex queue/removed:   0/ 33 - Edge queue/removed:     0/ 3482
+Execute time: : 583ms
+[truss] d=1 n=294 m=22801
+
+[struction:start] n=294 m=22801 clique_reduced=11 lb=34 ub=57
+Start time: 2026-05-05 09:43:01
+[struction:end] n=434 m=36850 clique_reduced=12 time_s=0.205
+
+Start time: 2026-05-05 09:43:01
+Vertex queue/removed:   0/108 - Edge queue/removed:     0/ 9589
+Execute time: : 192ms
+[truss] d=0 n=326 m=27261
+Start time: 2026-05-05 09:43:02
+Vertex queue/removed:   0/ 10 - Edge queue/removed:     0/ 1188
+Execute time: : 555ms
+[truss] d=1 n=316 m=26073
+
+[struction:start] n=316 m=26073 clique_reduced=12 lb=34 ub=57
+Start time: 2026-05-05 09:43:02
+[struction:end] n=599 m=50429 clique_reduced=13 time_s=0.275
+
+Start time: 2026-05-05 09:43:02
+Vertex queue/removed:   0/248 - Edge queue/removed:     0/21245
+Execute time: : 327ms
+[truss] d=0 n=351 m=29184
+
+[struction:start] n=351 m=29184 clique_reduced=13 lb=34 ub=57
+Start time: 2026-05-05 09:43:03
+[struction:end] n=684 m=56638 clique_reduced=14 time_s=0.385
+
+Start time: 2026-05-05 09:43:03
+Vertex queue/removed:   0/424 - Edge queue/removed:     0/38393
+Execute time: : 582ms
+[truss] d=0 n=260 m=18245
+
+[struction:start] n=260 m=18245 clique_reduced=14 lb=34 ub=57
+Start time: 2026-05-05 09:43:04
+[struction:end] n=678 m=43578 clique_reduced=15 time_s=0.195
+
+Start time: 2026-05-05 09:43:04
+Vertex queue/removed:   0/678 - Edge queue/removed:     0/43578
+Execute time: : 274ms
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 56 ================== at time: 25s 523ms
+Start time: 2026-05-05 09:43:04
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 25ms
+[truss] d=0 n=125 m=6963
+
+[struction:start] n=125 m=6963 clique_reduced=0 lb=34 ub=56
+Start time: 2026-05-05 09:43:04
+[struction:end] n=129 m=7258 clique_reduced=1 time_s=0.006
+
+Start time: 2026-05-05 09:43:04
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 26ms
+[truss] d=0 n=129 m=7258
+
+[struction:start] n=129 m=7258 clique_reduced=1 lb=34 ub=56
+Start time: 2026-05-05 09:43:04
+[struction:end] n=133 m=7564 clique_reduced=2 time_s=0.007
+
+Start time: 2026-05-05 09:43:04
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 27ms
+[truss] d=0 n=133 m=7564
+
+[struction:start] n=133 m=7564 clique_reduced=2 lb=34 ub=56
+Start time: 2026-05-05 09:43:04
+[struction:end] n=137 m=7891 clique_reduced=3 time_s=0.008
+
+Start time: 2026-05-05 09:43:04
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 28ms
+[truss] d=0 n=137 m=7891
+
+[struction:start] n=137 m=7891 clique_reduced=3 lb=34 ub=56
+Start time: 2026-05-05 09:43:04
+[struction:end] n=147 m=8769 clique_reduced=4 time_s=0.01
+
+Start time: 2026-05-05 09:43:04
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 31ms
+[truss] d=0 n=147 m=8769
+
+[struction:start] n=147 m=8769 clique_reduced=4 lb=34 ub=56
+Start time: 2026-05-05 09:43:04
+[struction:end] n=158 m=9730 clique_reduced=5 time_s=0.013
+
+Start time: 2026-05-05 09:43:04
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 35ms
+[truss] d=0 n=158 m=9730
+
+[struction:start] n=158 m=9730 clique_reduced=5 lb=34 ub=56
+Start time: 2026-05-05 09:43:04
+[struction:end] n=182 m=11840 clique_reduced=6 time_s=0.019
+
+Start time: 2026-05-05 09:43:04
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/    6
+Execute time: : 43ms
+[truss] d=0 n=182 m=11834
+
+[struction:start] n=182 m=11834 clique_reduced=6 lb=34 ub=56
+Start time: 2026-05-05 09:43:04
+[struction:end] n=211 m=14578 clique_reduced=7 time_s=0.031
+
+Start time: 2026-05-05 09:43:05
+Vertex queue/removed:   0/  2 - Edge queue/removed:     0/  268
+Execute time: : 58ms
+[truss] d=0 n=209 m=14310
+
+[struction:start] n=209 m=14310 clique_reduced=7 lb=34 ub=56
+Start time: 2026-05-05 09:43:05
+[struction:end] n=258 m=19208 clique_reduced=8 time_s=0.055
+
+Start time: 2026-05-05 09:43:05
+Vertex queue/removed:   0/  4 - Edge queue/removed:     0/  501
+Execute time: : 82ms
+[truss] d=0 n=254 m=18707
+
+[struction:start] n=254 m=18707 clique_reduced=8 lb=34 ub=56
+Start time: 2026-05-05 09:43:05
+[struction:end] n=326 m=25537 clique_reduced=9 time_s=0.113
+
+Start time: 2026-05-05 09:43:05
+Vertex queue/removed:   0/ 34 - Edge queue/removed:     0/ 2916
+Execute time: : 123ms
+[truss] d=0 n=292 m=22621
+
+[struction:start] n=292 m=22621 clique_reduced=9 lb=34 ub=56
+Start time: 2026-05-05 09:43:05
+[struction:end] n=435 m=35828 clique_reduced=10 time_s=0.185
+
+Start time: 2026-05-05 09:43:05
+Vertex queue/removed:   0/ 85 - Edge queue/removed:     0/ 7101
+Execute time: : 188ms
+[truss] d=0 n=350 m=28727
+
+[struction:start] n=350 m=28727 clique_reduced=10 lb=34 ub=56
+Start time: 2026-05-05 09:43:05
+[struction:end] n=516 m=42441 clique_reduced=11 time_s=0.302
+
+Start time: 2026-05-05 09:43:06
+Vertex queue/removed:   0/160 - Edge queue/removed:     0/13155
+Execute time: : 242ms
+[truss] d=0 n=356 m=29286
+Start time: 2026-05-05 09:43:06
+Vertex queue/removed:   0/ 36 - Edge queue/removed:     0/ 3808
+Execute time: : 713ms
+[truss] d=1 n=320 m=25478
+
+[struction:start] n=320 m=25478 clique_reduced=11 lb=34 ub=56
+Start time: 2026-05-05 09:43:07
+[struction:end] n=494 m=42511 clique_reduced=12 time_s=0.269
+
+Start time: 2026-05-05 09:43:07
+Vertex queue/removed:   0/142 - Edge queue/removed:     0/12166
+Execute time: : 231ms
+[truss] d=0 n=352 m=30345
+Start time: 2026-05-05 09:43:07
+Vertex queue/removed:   0/ 12 - Edge queue/removed:     0/ 1343
+Execute time: : 626ms
+[truss] d=1 n=340 m=29002
+
+[struction:start] n=340 m=29002 clique_reduced=12 lb=34 ub=56
+Start time: 2026-05-05 09:43:08
+[struction:end] n=704 m=59251 clique_reduced=13 time_s=0.355
+
+Start time: 2026-05-05 09:43:08
+Vertex queue/removed:   0/318 - Edge queue/removed:     0/25695
+Execute time: : 364ms
+[truss] d=0 n=386 m=33556
+
+[struction:start] n=386 m=33556 clique_reduced=13 lb=34 ub=56
+Start time: 2026-05-05 09:43:08
+[struction:end] n=808 m=68386 clique_reduced=14 time_s=0.529
+
+Start time: 2026-05-05 09:43:09
+Vertex queue/removed:   0/493 - Edge queue/removed:     0/43930
+Execute time: : 632ms
+[truss] d=0 n=315 m=24456
+
+[struction:start] n=315 m=24456 clique_reduced=14 lb=34 ub=56
+Start time: 2026-05-05 09:43:10
+[struction:end] n=861 m=59897 clique_reduced=15 time_s=0.342
+
+Start time: 2026-05-05 09:43:10
+Vertex queue/removed:   0/861 - Edge queue/removed:     0/59897
+Execute time: : 507ms
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 55 ================== at time: 31s 807ms
+Start time: 2026-05-05 09:43:10
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 25ms
+[truss] d=0 n=125 m=6963
+
+[struction:start] n=125 m=6963 clique_reduced=0 lb=34 ub=55
+Start time: 2026-05-05 09:43:11
+[struction:end] n=129 m=7258 clique_reduced=1 time_s=0.006
+
+Start time: 2026-05-05 09:43:11
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 26ms
+[truss] d=0 n=129 m=7258
+
+[struction:start] n=129 m=7258 clique_reduced=1 lb=34 ub=55
+Start time: 2026-05-05 09:43:11
+[struction:end] n=133 m=7564 clique_reduced=2 time_s=0.007
+
+Start time: 2026-05-05 09:43:11
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 27ms
+[truss] d=0 n=133 m=7564
+
+[struction:start] n=133 m=7564 clique_reduced=2 lb=34 ub=55
+Start time: 2026-05-05 09:43:11
+[struction:end] n=137 m=7891 clique_reduced=3 time_s=0.008
+
+Start time: 2026-05-05 09:43:11
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 28ms
+[truss] d=0 n=137 m=7891
+
+[struction:start] n=137 m=7891 clique_reduced=3 lb=34 ub=55
+Start time: 2026-05-05 09:43:11
+[struction:end] n=147 m=8769 clique_reduced=4 time_s=0.01
+
+Start time: 2026-05-05 09:43:11
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 32ms
+[truss] d=0 n=147 m=8769
+
+[struction:start] n=147 m=8769 clique_reduced=4 lb=34 ub=55
+Start time: 2026-05-05 09:43:11
+[struction:end] n=158 m=9730 clique_reduced=5 time_s=0.013
+
+Start time: 2026-05-05 09:43:11
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 35ms
+[truss] d=0 n=158 m=9730
+
+[struction:start] n=158 m=9730 clique_reduced=5 lb=34 ub=55
+Start time: 2026-05-05 09:43:11
+[struction:end] n=182 m=11840 clique_reduced=6 time_s=0.019
+
+Start time: 2026-05-05 09:43:11
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/    5
+Execute time: : 43ms
+[truss] d=0 n=182 m=11835
+
+[struction:start] n=182 m=11835 clique_reduced=6 lb=34 ub=55
+Start time: 2026-05-05 09:43:11
+[struction:end] n=211 m=14579 clique_reduced=7 time_s=0.032
+
+Start time: 2026-05-05 09:43:11
+Vertex queue/removed:   0/  1 - Edge queue/removed:     0/  169
+Execute time: : 58ms
+[truss] d=0 n=210 m=14410
+
+[struction:start] n=210 m=14410 clique_reduced=7 lb=34 ub=55
+Start time: 2026-05-05 09:43:11
+[struction:end] n=259 m=19333 clique_reduced=8 time_s=0.056
+
+Start time: 2026-05-05 09:43:11
+Vertex queue/removed:   0/  1 - Edge queue/removed:     0/  271
+Execute time: : 82ms
+[truss] d=0 n=258 m=19062
+
+[struction:start] n=258 m=19062 clique_reduced=8 lb=34 ub=55
+Start time: 2026-05-05 09:43:11
+[struction:end] n=330 m=25996 clique_reduced=9 time_s=0.117
+
+Start time: 2026-05-05 09:43:11
+Vertex queue/removed:   0/ 35 - Edge queue/removed:     0/ 3001
+Execute time: : 125ms
+[truss] d=0 n=295 m=22995
+
+[struction:start] n=295 m=22995 clique_reduced=9 lb=34 ub=55
+Start time: 2026-05-05 09:43:11
+[struction:end] n=438 m=36287 clique_reduced=10 time_s=0.19
+
+Start time: 2026-05-05 09:43:11
+Vertex queue/removed:   0/ 77 - Edge queue/removed:     0/ 6425
+Execute time: : 187ms
+[truss] d=0 n=361 m=29862
+Start time: 2026-05-05 09:43:12
+Vertex queue/removed:   0/ 18 - Edge queue/removed:     0/ 1776
+Execute time: : 506ms
+[truss] d=1 n=343 m=28086
+
+[struction:start] n=343 m=28086 clique_reduced=10 lb=34 ub=55
+Start time: 2026-05-05 09:43:12
+[struction:end] n=503 m=41288 clique_reduced=11 time_s=0.285
+
+Start time: 2026-05-05 09:43:12
+Vertex queue/removed:   0/136 - Edge queue/removed:     0/10858
+Execute time: : 215ms
+[truss] d=0 n=367 m=30430
+Start time: 2026-05-05 09:43:13
+Vertex queue/removed:   0/ 28 - Edge queue/removed:     0/ 2876
+Execute time: : 632ms
+[truss] d=1 n=339 m=27554
+
+[struction:start] n=339 m=27554 clique_reduced=11 lb=34 ub=55
+Start time: 2026-05-05 09:43:13
+[struction:end] n=534 m=46629 clique_reduced=12 time_s=0.319
+
+Start time: 2026-05-05 09:43:14
+Vertex queue/removed:   0/152 - Edge queue/removed:     0/12853
+Execute time: : 262ms
+[truss] d=0 n=382 m=33776
+Start time: 2026-05-05 09:43:14
+Vertex queue/removed:   0/ 12 - Edge queue/removed:     0/ 1442
+Execute time: : 729ms
+[truss] d=1 n=370 m=32334
+
+[struction:start] n=370 m=32334 clique_reduced=12 lb=34 ub=55
+Start time: 2026-05-05 09:43:15
+[struction:end] n=855 m=70892 clique_reduced=13 time_s=0.483
+
+Start time: 2026-05-05 09:43:15
+Vertex queue/removed:   0/435 - Edge queue/removed:     0/33474
+Execute time: : 487ms
+[truss] d=0 n=420 m=37418
+
+[struction:start] n=420 m=37418 clique_reduced=13 lb=34 ub=55
+Start time: 2026-05-05 09:43:16
+[struction:end] n=942 m=79492 clique_reduced=14 time_s=0.696
+
+Start time: 2026-05-05 09:43:16
+Vertex queue/removed:   0/588 - Edge queue/removed:     0/50528
+Execute time: : 789ms
+[truss] d=0 n=354 m=28964
+
+[struction:start] n=354 m=28964 clique_reduced=14 lb=34 ub=55
+Start time: 2026-05-05 09:43:17
+[struction:end] n=1086 m=76549 clique_reduced=15 time_s=0.512
+
+Start time: 2026-05-05 09:43:18
+Vertex queue/removed:    0/1086 - Edge queue/removed:     0/76549
+Execute time: : 1s 197ms
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 54 ================== at time: 40s 112ms
+Start time: 2026-05-05 09:43:19
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 25ms
+[truss] d=0 n=125 m=6963
+
+[struction:start] n=125 m=6963 clique_reduced=0 lb=34 ub=54
+Start time: 2026-05-05 09:43:19
+[struction:end] n=129 m=7258 clique_reduced=1 time_s=0.006
+
+Start time: 2026-05-05 09:43:19
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 26ms
+[truss] d=0 n=129 m=7258
+
+[struction:start] n=129 m=7258 clique_reduced=1 lb=34 ub=54
+Start time: 2026-05-05 09:43:19
+[struction:end] n=133 m=7564 clique_reduced=2 time_s=0.007
+
+Start time: 2026-05-05 09:43:19
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 27ms
+[truss] d=0 n=133 m=7564
+
+[struction:start] n=133 m=7564 clique_reduced=2 lb=34 ub=54
+Start time: 2026-05-05 09:43:19
+[struction:end] n=137 m=7891 clique_reduced=3 time_s=0.008
+
+Start time: 2026-05-05 09:43:19
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 28ms
+[truss] d=0 n=137 m=7891
+
+[struction:start] n=137 m=7891 clique_reduced=3 lb=34 ub=54
+Start time: 2026-05-05 09:43:19
+[struction:end] n=147 m=8769 clique_reduced=4 time_s=0.01
+
+Start time: 2026-05-05 09:43:19
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 32ms
+[truss] d=0 n=147 m=8769
+
+[struction:start] n=147 m=8769 clique_reduced=4 lb=34 ub=54
+Start time: 2026-05-05 09:43:19
+[struction:end] n=158 m=9730 clique_reduced=5 time_s=0.013
+
+Start time: 2026-05-05 09:43:19
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 35ms
+[truss] d=0 n=158 m=9730
+
+[struction:start] n=158 m=9730 clique_reduced=5 lb=34 ub=54
+Start time: 2026-05-05 09:43:19
+[struction:end] n=182 m=11840 clique_reduced=6 time_s=0.019
+
+Start time: 2026-05-05 09:43:19
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/    2
+Execute time: : 43ms
+[truss] d=0 n=182 m=11838
+
+[struction:start] n=182 m=11838 clique_reduced=6 lb=34 ub=54
+Start time: 2026-05-05 09:43:19
+[struction:end] n=211 m=14582 clique_reduced=7 time_s=0.031
+
+Start time: 2026-05-05 09:43:19
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/   81
+Execute time: : 57ms
+[truss] d=0 n=211 m=14501
+
+[struction:start] n=211 m=14501 clique_reduced=7 lb=34 ub=54
+Start time: 2026-05-05 09:43:19
+[struction:end] n=260 m=19430 clique_reduced=8 time_s=0.056
+
+Start time: 2026-05-05 09:43:19
+Vertex queue/removed:   0/  1 - Edge queue/removed:     0/  223
+Execute time: : 82ms
+[truss] d=0 n=259 m=19207
+
+[struction:start] n=259 m=19207 clique_reduced=8 lb=34 ub=54
+Start time: 2026-05-05 09:43:19
+[struction:end] n=331 m=26206 clique_reduced=9 time_s=0.119
+
+Start time: 2026-05-05 09:43:19
+Vertex queue/removed:   0/ 32 - Edge queue/removed:     0/ 2790
+Execute time: : 125ms
+[truss] d=0 n=299 m=23416
+
+[struction:start] n=299 m=23416 clique_reduced=9 lb=34 ub=54
+Start time: 2026-05-05 09:43:20
+[struction:end] n=442 m=36800 clique_reduced=10 time_s=0.197
+
+Start time: 2026-05-05 09:43:20
+Vertex queue/removed:   0/ 62 - Edge queue/removed:     0/ 5244
+Execute time: : 186ms
+[truss] d=0 n=380 m=31556
+Start time: 2026-05-05 09:43:20
+Vertex queue/removed:   0/ 18 - Edge queue/removed:     0/ 1724
+Execute time: : 489ms
+[truss] d=1 n=362 m=29832
+
+[struction:start] n=362 m=29832 clique_reduced=10 lb=34 ub=54
+Start time: 2026-05-05 09:43:20
+[struction:end] n=543 m=44686 clique_reduced=11 time_s=0.334
+
+Start time: 2026-05-05 09:43:21
+Vertex queue/removed:   0/157 - Edge queue/removed:     0/12437
+Execute time: : 248ms
+[truss] d=0 n=386 m=32249
+Start time: 2026-05-05 09:43:21
+Vertex queue/removed:   0/ 24 - Edge queue/removed:     0/ 2399
+Execute time: : 637ms
+[truss] d=1 n=362 m=29850
+
+[struction:start] n=362 m=29850 clique_reduced=11 lb=34 ub=54
+Start time: 2026-05-05 09:43:22
+[struction:end] n=591 m=51860 clique_reduced=12 time_s=0.395
+
+Start time: 2026-05-05 09:43:22
+Vertex queue/removed:   0/184 - Edge queue/removed:     0/15318
+Execute time: : 308ms
+[truss] d=0 n=407 m=36542
+Start time: 2026-05-05 09:43:22
+Vertex queue/removed:   0/ 16 - Edge queue/removed:     0/ 1734
+Execute time: : 793ms
+[truss] d=1 n=391 m=34808
+
+[struction:start] n=391 m=34808 clique_reduced=12 lb=34 ub=54
+Start time: 2026-05-05 09:43:23
+[struction:end] n=918 m=77283 clique_reduced=13 time_s=0.568
+
+Start time: 2026-05-05 09:43:24
+Vertex queue/removed:   0/455 - Edge queue/removed:     0/35020
+Execute time: : 546ms
+[truss] d=0 n=463 m=42263
+Start time: 2026-05-05 09:43:24
+Vertex queue/removed:   0/ 44 - Edge queue/removed:     0/ 4795
+Execute time: : 1s 490ms
+[truss] d=1 n=419 m=37468
+
+[struction:start] n=419 m=37468 clique_reduced=13 lb=34 ub=54
+Start time: 2026-05-05 09:43:26
+[struction:end] n=980 m=82036 clique_reduced=14 time_s=0.693
+
+Start time: 2026-05-05 09:43:26
+Vertex queue/removed:   0/583 - Edge queue/removed:     0/48107
+Execute time: : 610ms
+[truss] d=0 n=397 m=33929
+Start time: 2026-05-05 09:43:27
+Vertex queue/removed:   0/ 69 - Edge queue/removed:     0/ 8183
+Execute time: : 1s 862ms
+[truss] d=1 n=328 m=25746
+
+[struction:start] n=328 m=25746 clique_reduced=14 lb=34 ub=54
+Start time: 2026-05-05 09:43:29
+[struction:end] n=910 m=62888 clique_reduced=15 time_s=0.379
+
+Start time: 2026-05-05 09:43:29
+Vertex queue/removed:   0/738 - Edge queue/removed:     0/53593
+Execute time: : 579ms
+[truss] d=0 n=172 m=9295
+
+[struction:start] n=172 m=9295 clique_reduced=15 lb=34 ub=54
+Start time: 2026-05-05 09:43:30
+[struction:end] n=303 m=16490 clique_reduced=16 time_s=0.044
+
+Start time: 2026-05-05 09:43:30
+Vertex queue/removed:   0/303 - Edge queue/removed:     0/16490
+Execute time: : 74ms
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 53 ================== at time: 51s 371ms
+Start time: 2026-05-05 09:43:30
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 25ms
+[truss] d=0 n=125 m=6963
+
+[struction:start] n=125 m=6963 clique_reduced=0 lb=34 ub=53
+Start time: 2026-05-05 09:43:30
+[struction:end] n=129 m=7258 clique_reduced=1 time_s=0.006
+
+Start time: 2026-05-05 09:43:30
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 26ms
+[truss] d=0 n=129 m=7258
+
+[struction:start] n=129 m=7258 clique_reduced=1 lb=34 ub=53
+Start time: 2026-05-05 09:43:30
+[struction:end] n=133 m=7564 clique_reduced=2 time_s=0.007
+
+Start time: 2026-05-05 09:43:30
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 27ms
+[truss] d=0 n=133 m=7564
+
+[struction:start] n=133 m=7564 clique_reduced=2 lb=34 ub=53
+Start time: 2026-05-05 09:43:30
+[struction:end] n=137 m=7891 clique_reduced=3 time_s=0.008
+
+Start time: 2026-05-05 09:43:30
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 28ms
+[truss] d=0 n=137 m=7891
+
+[struction:start] n=137 m=7891 clique_reduced=3 lb=34 ub=53
+Start time: 2026-05-05 09:43:30
+[struction:end] n=147 m=8769 clique_reduced=4 time_s=0.01
+
+Start time: 2026-05-05 09:43:30
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 31ms
+[truss] d=0 n=147 m=8769
+
+[struction:start] n=147 m=8769 clique_reduced=4 lb=34 ub=53
+Start time: 2026-05-05 09:43:30
+[struction:end] n=158 m=9730 clique_reduced=5 time_s=0.013
+
+Start time: 2026-05-05 09:43:30
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 35ms
+[truss] d=0 n=158 m=9730
+
+[struction:start] n=158 m=9730 clique_reduced=5 lb=34 ub=53
+Start time: 2026-05-05 09:43:30
+[struction:end] n=182 m=11840 clique_reduced=6 time_s=0.019
+
+Start time: 2026-05-05 09:43:30
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/    2
+Execute time: : 43ms
+[truss] d=0 n=182 m=11838
+
+[struction:start] n=182 m=11838 clique_reduced=6 lb=34 ub=53
+Start time: 2026-05-05 09:43:30
+[struction:end] n=211 m=14582 clique_reduced=7 time_s=0.031
+
+Start time: 2026-05-05 09:43:30
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/   51
+Execute time: : 57ms
+[truss] d=0 n=211 m=14531
+
+[struction:start] n=211 m=14531 clique_reduced=7 lb=34 ub=53
+Start time: 2026-05-05 09:43:30
+[struction:end] n=260 m=19468 clique_reduced=8 time_s=0.056
+
+Start time: 2026-05-05 09:43:30
+Vertex queue/removed:   0/  1 - Edge queue/removed:     0/  203
+Execute time: : 82ms
+[truss] d=0 n=259 m=19265
+
+[struction:start] n=259 m=19265 clique_reduced=8 lb=34 ub=53
+Start time: 2026-05-05 09:43:31
+[struction:end] n=331 m=26314 clique_reduced=9 time_s=0.118
+
+Start time: 2026-05-05 09:43:31
+Vertex queue/removed:   0/ 23 - Edge queue/removed:     0/ 2093
+Execute time: : 123ms
+[truss] d=0 n=308 m=24221
+
+[struction:start] n=308 m=24221 clique_reduced=9 lb=34 ub=53
+Start time: 2026-05-05 09:43:31
+[struction:end] n=451 m=37858 clique_reduced=10 time_s=0.214
+
+Start time: 2026-05-05 09:43:31
+Vertex queue/removed:   0/ 58 - Edge queue/removed:     0/ 5003
+Execute time: : 198ms
+[truss] d=0 n=393 m=32855
+Start time: 2026-05-05 09:43:31
+Vertex queue/removed:   0/ 17 - Edge queue/removed:     0/ 1632
+Execute time: : 508ms
+[truss] d=1 n=376 m=31223
+
+[struction:start] n=376 m=31223 clique_reduced=10 lb=34 ub=53
+Start time: 2026-05-05 09:43:32
+[struction:end] n=564 m=46899 clique_reduced=11 time_s=0.369
+
+Start time: 2026-05-05 09:43:32
+Vertex queue/removed:   0/162 - Edge queue/removed:     0/13008
+Execute time: : 261ms
+[truss] d=0 n=402 m=33891
+Start time: 2026-05-05 09:43:32
+Vertex queue/removed:   0/ 20 - Edge queue/removed:     0/ 1976
+Execute time: : 608ms
+[truss] d=1 n=382 m=31915
+
+[struction:start] n=382 m=31915 clique_reduced=11 lb=34 ub=53
+Start time: 2026-05-05 09:43:33
+[struction:end] n=633 m=55753 clique_reduced=12 time_s=0.461
+
+Start time: 2026-05-05 09:43:33
+Vertex queue/removed:   0/195 - Edge queue/removed:     0/15854
+Execute time: : 323ms
+[truss] d=0 n=438 m=39899
+Start time: 2026-05-05 09:43:34
+Vertex queue/removed:   0/ 18 - Edge queue/removed:     0/ 1872
+Execute time: : 820ms
+[truss] d=1 n=420 m=38027
+
+[struction:start] n=420 m=38027 clique_reduced=12 lb=34 ub=53
+Start time: 2026-05-05 09:43:35
+[struction:end] n=1066 m=88934 clique_reduced=13 time_s=0.72
+
+Start time: 2026-05-05 09:43:35
+Vertex queue/removed:    0/ 569 - Edge queue/removed:     0/42694
+Execute time: : 638ms
+[truss] d=0 n=497 m=46240
+Start time: 2026-05-05 09:43:36
+Vertex queue/removed:   0/ 43 - Edge queue/removed:     0/ 4685
+Execute time: : 1s 580ms
+[truss] d=1 n=454 m=41555
+
+[struction:start] n=454 m=41555 clique_reduced=13 lb=34 ub=53
+Start time: 2026-05-05 09:43:38
+[struction:end] n=1054 m=90754 clique_reduced=14 time_s=0.869
+
+Start time: 2026-05-05 09:43:38
+Vertex queue/removed:    0/ 611 - Edge queue/removed:     0/51645
+Execute time: : 676ms
+[truss] d=0 n=443 m=39109
+Start time: 2026-05-05 09:43:39
+Vertex queue/removed:   0/ 69 - Edge queue/removed:     0/ 7857
+Execute time: : 1s 747ms
+[truss] d=1 n=374 m=31252
+
+[struction:start] n=374 m=31252 clique_reduced=14 lb=34 ub=53
+Start time: 2026-05-05 09:43:41
+[struction:end] n=1155 m=81781 clique_reduced=15 time_s=0.586
+
+Start time: 2026-05-05 09:43:41
+Vertex queue/removed:    0/ 915 - Edge queue/removed:     0/66767
+Execute time: : 927ms
+[truss] d=0 n=240 m=15014
+
+[struction:start] n=240 m=15014 clique_reduced=15 lb=34 ub=53
+Start time: 2026-05-05 09:43:42
+[struction:end] n=592 m=33620 clique_reduced=16 time_s=0.149
+
+Start time: 2026-05-05 09:43:43
+Vertex queue/removed:   0/592 - Edge queue/removed:     0/33620
+Execute time: : 188ms
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 52 ================== at time: 1m 4s 74ms
+Start time: 2026-05-05 09:43:43
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 25ms
+[truss] d=0 n=125 m=6963
+
+[struction:start] n=125 m=6963 clique_reduced=0 lb=34 ub=52
+Start time: 2026-05-05 09:43:43
+[struction:end] n=129 m=7258 clique_reduced=1 time_s=0.006
+
+Start time: 2026-05-05 09:43:43
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 26ms
+[truss] d=0 n=129 m=7258
+
+[struction:start] n=129 m=7258 clique_reduced=1 lb=34 ub=52
+Start time: 2026-05-05 09:43:43
+[struction:end] n=133 m=7564 clique_reduced=2 time_s=0.007
+
+Start time: 2026-05-05 09:43:43
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 27ms
+[truss] d=0 n=133 m=7564
+
+[struction:start] n=133 m=7564 clique_reduced=2 lb=34 ub=52
+Start time: 2026-05-05 09:43:43
+[struction:end] n=137 m=7891 clique_reduced=3 time_s=0.008
+
+Start time: 2026-05-05 09:43:43
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 28ms
+[truss] d=0 n=137 m=7891
+
+[struction:start] n=137 m=7891 clique_reduced=3 lb=34 ub=52
+Start time: 2026-05-05 09:43:43
+[struction:end] n=147 m=8769 clique_reduced=4 time_s=0.01
+
+Start time: 2026-05-05 09:43:43
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 31ms
+[truss] d=0 n=147 m=8769
+
+[struction:start] n=147 m=8769 clique_reduced=4 lb=34 ub=52
+Start time: 2026-05-05 09:43:43
+[struction:end] n=158 m=9730 clique_reduced=5 time_s=0.013
+
+Start time: 2026-05-05 09:43:43
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 35ms
+[truss] d=0 n=158 m=9730
+
+[struction:start] n=158 m=9730 clique_reduced=5 lb=34 ub=52
+Start time: 2026-05-05 09:43:43
+[struction:end] n=182 m=11840 clique_reduced=6 time_s=0.019
+
+Start time: 2026-05-05 09:43:43
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/    0
+Execute time: : 43ms
+[truss] d=0 n=182 m=11840
+
+[struction:start] n=182 m=11840 clique_reduced=6 lb=34 ub=52
+Start time: 2026-05-05 09:43:43
+[struction:end] n=211 m=14584 clique_reduced=7 time_s=0.031
+
+Start time: 2026-05-05 09:43:43
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/   30
+Execute time: : 57ms
+[truss] d=0 n=211 m=14554
+
+[struction:start] n=211 m=14554 clique_reduced=7 lb=34 ub=52
+Start time: 2026-05-05 09:43:43
+[struction:end] n=260 m=19502 clique_reduced=8 time_s=0.056
+
+Start time: 2026-05-05 09:43:43
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/  114
+Execute time: : 82ms
+[truss] d=0 n=260 m=19388
+
+[struction:start] n=260 m=19388 clique_reduced=8 lb=34 ub=52
+Start time: 2026-05-05 09:43:43
+[struction:end] n=332 m=26481 clique_reduced=9 time_s=0.12
+
+Start time: 2026-05-05 09:43:43
+Vertex queue/removed:   0/ 22 - Edge queue/removed:     0/ 1994
+Execute time: : 123ms
+[truss] d=0 n=310 m=24487
+
+[struction:start] n=310 m=24487 clique_reduced=9 lb=34 ub=52
+Start time: 2026-05-05 09:43:44
+[struction:end] n=453 m=38236 clique_reduced=10 time_s=0.217
+
+Start time: 2026-05-05 09:43:44
+Vertex queue/removed:   0/ 48 - Edge queue/removed:     0/ 4270
+Execute time: : 199ms
+[truss] d=0 n=405 m=33966
+Start time: 2026-05-05 09:43:44
+Vertex queue/removed:   0/ 15 - Edge queue/removed:     0/ 1336
+Execute time: : 483ms
+[truss] d=1 n=390 m=32630
+
+[struction:start] n=390 m=32630 clique_reduced=10 lb=34 ub=52
+Start time: 2026-05-05 09:43:44
+[struction:end] n=581 m=48916 clique_reduced=11 time_s=0.41
+
+Start time: 2026-05-05 09:43:45
+Vertex queue/removed:   0/145 - Edge queue/removed:     0/12041
+Execute time: : 280ms
+[truss] d=0 n=436 m=36875
+Start time: 2026-05-05 09:43:45
+Vertex queue/removed:   0/ 44 - Edge queue/removed:     0/ 3806
+Execute time: : 676ms
+[truss] d=1 n=392 m=33069
+
+[struction:start] n=392 m=33069 clique_reduced=11 lb=34 ub=52
+Start time: 2026-05-05 09:43:46
+[struction:end] n=665 m=58673 clique_reduced=12 time_s=0.501
+
+Start time: 2026-05-05 09:43:46
+Vertex queue/removed:   0/202 - Edge queue/removed:     0/16016
+Execute time: : 349ms
+[truss] d=0 n=463 m=42657
+Start time: 2026-05-05 09:43:47
+Vertex queue/removed:   0/ 20 - Edge queue/removed:     0/ 2104
+Execute time: : 867ms
+[truss] d=1 n=443 m=40553
+
+[struction:start] n=443 m=40553 clique_reduced=12 lb=34 ub=52
+Start time: 2026-05-05 09:43:48
+[struction:end] n=1129 m=95282 clique_reduced=13 time_s=0.839
+
+Start time: 2026-05-05 09:43:48
+Vertex queue/removed:    0/ 595 - Edge queue/removed:     0/44919
+Execute time: : 695ms
+[truss] d=0 n=534 m=50363
+Start time: 2026-05-05 09:43:49
+Vertex queue/removed:   0/ 38 - Edge queue/removed:     0/ 4058
+Execute time: : 1s 591ms
+[truss] d=1 n=496 m=46305
+
+[struction:start] n=496 m=46305 clique_reduced=13 lb=34 ub=52
+Start time: 2026-05-05 09:43:51
+[struction:end] n=1205 m=103723 clique_reduced=14 time_s=1.126
+
+Start time: 2026-05-05 09:43:52
+Vertex queue/removed:    0/ 713 - Edge queue/removed:      0/ 59189
+Execute time: : 801ms
+[truss] d=0 n=492 m=44534
+Start time: 2026-05-05 09:43:53
+Vertex queue/removed:   0/ 71 - Edge queue/removed:     0/ 8109
+Execute time: : 1s 913ms
+[truss] d=1 n=421 m=36425
+
+[struction:start] n=421 m=36425 clique_reduced=14 lb=34 ub=52
+Start time: 2026-05-05 09:43:55
+[struction:end] n=1362 m=97771 clique_reduced=15 time_s=0.838
+
+Start time: 2026-05-05 09:43:55
+Vertex queue/removed:    0/1059 - Edge queue/removed:     0/76648
+Execute time: : 815ms
+[truss] d=0 n=303 m=21123
+Start time: 2026-05-05 09:43:56
+Vertex queue/removed:   0/123 - Edge queue/removed:     0/11207
+Execute time: : 1s 496ms
+[truss] d=1 n=180 m=9916
+
+[struction:start] n=180 m=9916 clique_reduced=15 lb=34 ub=52
+Start time: 2026-05-05 09:43:58
+[struction:end] n=336 m=18269 clique_reduced=16 time_s=0.053
+
+Start time: 2026-05-05 09:43:58
+Vertex queue/removed:   0/336 - Edge queue/removed:     0/18269
+Execute time: : 120ms
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 51 ================== at time: 1m 19s 200ms
+Start time: 2026-05-05 09:43:58
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 25ms
+[truss] d=0 n=125 m=6963
+
+[struction:start] n=125 m=6963 clique_reduced=0 lb=34 ub=51
+Start time: 2026-05-05 09:43:58
+[struction:end] n=129 m=7258 clique_reduced=1 time_s=0.006
+
+Start time: 2026-05-05 09:43:58
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 26ms
+[truss] d=0 n=129 m=7258
+
+[struction:start] n=129 m=7258 clique_reduced=1 lb=34 ub=51
+Start time: 2026-05-05 09:43:58
+[struction:end] n=133 m=7564 clique_reduced=2 time_s=0.007
+
+Start time: 2026-05-05 09:43:58
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 27ms
+[truss] d=0 n=133 m=7564
+
+[struction:start] n=133 m=7564 clique_reduced=2 lb=34 ub=51
+Start time: 2026-05-05 09:43:58
+[struction:end] n=137 m=7891 clique_reduced=3 time_s=0.008
+
+Start time: 2026-05-05 09:43:58
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 28ms
+[truss] d=0 n=137 m=7891
+
+[struction:start] n=137 m=7891 clique_reduced=3 lb=34 ub=51
+Start time: 2026-05-05 09:43:58
+[struction:end] n=147 m=8769 clique_reduced=4 time_s=0.01
+
+Start time: 2026-05-05 09:43:58
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 32ms
+[truss] d=0 n=147 m=8769
+
+[struction:start] n=147 m=8769 clique_reduced=4 lb=34 ub=51
+Start time: 2026-05-05 09:43:58
+[struction:end] n=158 m=9730 clique_reduced=5 time_s=0.013
+
+Start time: 2026-05-05 09:43:58
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 35ms
+[truss] d=0 n=158 m=9730
+
+[struction:start] n=158 m=9730 clique_reduced=5 lb=34 ub=51
+Start time: 2026-05-05 09:43:58
+[struction:end] n=182 m=11840 clique_reduced=6 time_s=0.019
+
+Start time: 2026-05-05 09:43:58
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/    0
+Execute time: : 43ms
+[truss] d=0 n=182 m=11840
+
+[struction:start] n=182 m=11840 clique_reduced=6 lb=34 ub=51
+Start time: 2026-05-05 09:43:58
+[struction:end] n=211 m=14584 clique_reduced=7 time_s=0.031
+
+Start time: 2026-05-05 09:43:58
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/   20
+Execute time: : 56ms
+[truss] d=0 n=211 m=14564
+
+[struction:start] n=211 m=14564 clique_reduced=7 lb=34 ub=51
+Start time: 2026-05-05 09:43:58
+[struction:end] n=260 m=19516 clique_reduced=8 time_s=0.056
+
+Start time: 2026-05-05 09:43:58
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/   88
+Execute time: : 82ms
+[truss] d=0 n=260 m=19428
+
+[struction:start] n=260 m=19428 clique_reduced=8 lb=34 ub=51
+Start time: 2026-05-05 09:43:58
+[struction:end] n=332 m=26567 clique_reduced=9 time_s=0.119
+
+Start time: 2026-05-05 09:43:59
+Vertex queue/removed:   0/ 19 - Edge queue/removed:     0/ 1767
+Execute time: : 122ms
+[truss] d=0 n=313 m=24800
+
+[struction:start] n=313 m=24800 clique_reduced=9 lb=34 ub=51
+Start time: 2026-05-05 09:43:59
+[struction:end] n=456 m=38612 clique_reduced=10 time_s=0.223
+
+Start time: 2026-05-05 09:43:59
+Vertex queue/removed:   0/ 34 - Edge queue/removed:     0/ 3236
+Execute time: : 197ms
+[truss] d=0 n=422 m=35376
+Start time: 2026-05-05 09:43:59
+Vertex queue/removed:   0/ 16 - Edge queue/removed:     0/ 1324
+Execute time: : 482ms
+[truss] d=1 n=406 m=34052
+
+[struction:start] n=406 m=34052 clique_reduced=10 lb=34 ub=51
+Start time: 2026-05-05 09:44:00
+[struction:end] n=609 m=51391 clique_reduced=11 time_s=0.457
+
+Start time: 2026-05-05 09:44:00
+Vertex queue/removed:   0/147 - Edge queue/removed:     0/12157
+Execute time: : 291ms
+[truss] d=0 n=462 m=39234
+Start time: 2026-05-05 09:44:00
+Vertex queue/removed:   0/ 30 - Edge queue/removed:     0/ 2770
+Execute time: : 687ms
+[truss] d=1 n=432 m=36464
+
+[struction:start] n=432 m=36464 clique_reduced=11 lb=34 ub=51
+Start time: 2026-05-05 09:44:01
+[struction:end] n=794 m=67890 clique_reduced=12 time_s=0.669
+
+Start time: 2026-05-05 09:44:02
+Vertex queue/removed:   0/293 - Edge queue/removed:     0/21543
+Execute time: : 414ms
+[truss] d=0 n=501 m=46347
+Start time: 2026-05-05 09:44:02
+Vertex queue/removed:   0/ 30 - Edge queue/removed:     0/ 2876
+Execute time: : 981ms
+[truss] d=1 n=471 m=43471
+
+[struction:start] n=471 m=43471 clique_reduced=12 lb=34 ub=51
+Start time: 2026-05-05 09:44:03
+[struction:end] n=1186 m=101579 clique_reduced=13 time_s=0.99
+
+Start time: 2026-05-05 09:44:04
+Vertex queue/removed:    0/ 595 - Edge queue/removed:      0/ 45421
+Execute time: : 752ms
+[truss] d=0 n=591 m=56158
+Start time: 2026-05-05 09:44:05
+Vertex queue/removed:   0/ 56 - Edge queue/removed:     0/ 5650
+Execute time: : 1s 810ms
+[truss] d=1 n=535 m=50508
+
+[struction:start] n=535 m=50508 clique_reduced=13 lb=34 ub=51
+Start time: 2026-05-05 09:44:07
+[struction:end] n=1355 m=115614 clique_reduced=14 time_s=1.404
+
+Start time: 2026-05-05 09:44:08
+Vertex queue/removed:    0/ 802 - Edge queue/removed:      0/ 64192
+Execute time: : 899ms
+[truss] d=0 n=553 m=51422
+Start time: 2026-05-05 09:44:09
+Vertex queue/removed:   0/ 95 - Edge queue/removed:     0/10324
+Execute time: : 2s 171ms
+[truss] d=1 n=458 m=41098
+
+[struction:start] n=458 m=41098 clique_reduced=14 lb=34 ub=51
+Start time: 2026-05-05 09:44:11
+[struction:end] n=1563 m=113453 clique_reduced=15 time_s=1.093
+
+Start time: 2026-05-05 09:44:12
+Vertex queue/removed:    0/1206 - Edge queue/removed:      0/ 86678
+Execute time: : 919ms
+[truss] d=0 n=357 m=26775
+Start time: 2026-05-05 09:44:13
+Vertex queue/removed:   0/104 - Edge queue/removed:     0/10520
+Execute time: : 2s 462ms
+[truss] d=1 n=253 m=16255
+
+[struction:start] n=253 m=16255 clique_reduced=15 lb=34 ub=51
+Start time: 2026-05-05 09:44:16
+[struction:end] n=576 m=35218 clique_reduced=16 time_s=0.167
+
+Start time: 2026-05-05 09:44:16
+Vertex queue/removed:   0/576 - Edge queue/removed:     0/35218
+Execute time: : 447ms
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 50 ================== at time: 1m 37s 618ms
+Start time: 2026-05-05 09:44:16
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 25ms
+[truss] d=0 n=125 m=6963
+
+[struction:start] n=125 m=6963 clique_reduced=0 lb=34 ub=50
+Start time: 2026-05-05 09:44:16
+[struction:end] n=129 m=7258 clique_reduced=1 time_s=0.006
+
+Start time: 2026-05-05 09:44:16
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 26ms
+[truss] d=0 n=129 m=7258
+
+[struction:start] n=129 m=7258 clique_reduced=1 lb=34 ub=50
+Start time: 2026-05-05 09:44:16
+[struction:end] n=133 m=7564 clique_reduced=2 time_s=0.007
+
+Start time: 2026-05-05 09:44:16
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 27ms
+[truss] d=0 n=133 m=7564
+
+[struction:start] n=133 m=7564 clique_reduced=2 lb=34 ub=50
+Start time: 2026-05-05 09:44:16
+[struction:end] n=137 m=7891 clique_reduced=3 time_s=0.008
+
+Start time: 2026-05-05 09:44:16
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 28ms
+[truss] d=0 n=137 m=7891
+
+[struction:start] n=137 m=7891 clique_reduced=3 lb=34 ub=50
+Start time: 2026-05-05 09:44:16
+[struction:end] n=147 m=8769 clique_reduced=4 time_s=0.01
+
+Start time: 2026-05-05 09:44:16
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 31ms
+[truss] d=0 n=147 m=8769
+
+[struction:start] n=147 m=8769 clique_reduced=4 lb=34 ub=50
+Start time: 2026-05-05 09:44:16
+[struction:end] n=158 m=9730 clique_reduced=5 time_s=0.013
+
+Start time: 2026-05-05 09:44:16
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 35ms
+[truss] d=0 n=158 m=9730
+
+[struction:start] n=158 m=9730 clique_reduced=5 lb=34 ub=50
+Start time: 2026-05-05 09:44:17
+[struction:end] n=182 m=11840 clique_reduced=6 time_s=0.019
+
+Start time: 2026-05-05 09:44:17
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/    0
+Execute time: : 43ms
+[truss] d=0 n=182 m=11840
+
+[struction:start] n=182 m=11840 clique_reduced=6 lb=34 ub=50
+Start time: 2026-05-05 09:44:17
+[struction:end] n=211 m=14584 clique_reduced=7 time_s=0.031
+
+Start time: 2026-05-05 09:44:17
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/   14
+Execute time: : 56ms
+[truss] d=0 n=211 m=14570
+
+[struction:start] n=211 m=14570 clique_reduced=7 lb=34 ub=50
+Start time: 2026-05-05 09:44:17
+[struction:end] n=260 m=19527 clique_reduced=8 time_s=0.056
+
+Start time: 2026-05-05 09:44:17
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/   71
+Execute time: : 82ms
+[truss] d=0 n=260 m=19456
+
+[struction:start] n=260 m=19456 clique_reduced=8 lb=34 ub=50
+Start time: 2026-05-05 09:44:17
+[struction:end] n=332 m=26629 clique_reduced=9 time_s=0.119
+
+Start time: 2026-05-05 09:44:17
+Vertex queue/removed:   0/ 14 - Edge queue/removed:     0/ 1367
+Execute time: : 122ms
+[truss] d=0 n=318 m=25262
+
+[struction:start] n=318 m=25262 clique_reduced=9 lb=34 ub=50
+Start time: 2026-05-05 09:44:17
+[struction:end] n=461 m=39163 clique_reduced=10 time_s=0.233
+
+Start time: 2026-05-05 09:44:17
+Vertex queue/removed:   0/ 27 - Edge queue/removed:     0/ 2620
+Execute time: : 201ms
+[truss] d=0 n=434 m=36543
+Start time: 2026-05-05 09:44:17
+Vertex queue/removed:   0/  9 - Edge queue/removed:     0/  920
+Execute time: : 473ms
+[truss] d=1 n=425 m=35623
+
+[struction:start] n=425 m=35623 clique_reduced=10 lb=34 ub=50
+Start time: 2026-05-05 09:44:18
+[struction:end] n=634 m=53762 clique_reduced=11 time_s=0.515
+
+Start time: 2026-05-05 09:44:18
+Vertex queue/removed:   0/138 - Edge queue/removed:     0/11627
+Execute time: : 300ms
+[truss] d=0 n=496 m=42135
+Start time: 2026-05-05 09:44:19
+Vertex queue/removed:   0/ 37 - Edge queue/removed:     0/ 3185
+Execute time: : 706ms
+[truss] d=1 n=459 m=38950
+
+[struction:start] n=459 m=38950 clique_reduced=11 lb=34 ub=50
+Start time: 2026-05-05 09:44:20
+[struction:end] n=876 m=74197 clique_reduced=12 time_s=0.801
+
+Start time: 2026-05-05 09:44:20
+Vertex queue/removed:   0/345 - Edge queue/removed:     0/24631
+Execute time: : 488ms
+[truss] d=0 n=531 m=49566
+Start time: 2026-05-05 09:44:21
+Vertex queue/removed:   0/ 24 - Edge queue/removed:     0/ 2396
+Execute time: : 1s 116ms
+[truss] d=1 n=507 m=47170
+
+[struction:start] n=507 m=47170 clique_reduced=12 lb=34 ub=50
+Start time: 2026-05-05 09:44:22
+[struction:end] n=1262 m=109137 clique_reduced=13 time_s=1.181
+
+Start time: 2026-05-05 09:44:23
+Vertex queue/removed:    0/ 608 - Edge queue/removed:      0/ 46664
+Execute time: : 809ms
+[truss] d=0 n=654 m=62473
+Start time: 2026-05-05 09:44:24
+Vertex queue/removed:   0/ 65 - Edge queue/removed:     0/ 6343
+Execute time: : 1s 953ms
+[truss] d=1 n=589 m=56130
+
+[struction:start] n=589 m=56130 clique_reduced=13 lb=34 ub=50
+Start time: 2026-05-05 09:44:26
+[struction:end] n=1466 m=126837 clique_reduced=14 time_s=1.793
+
+Start time: 2026-05-05 09:44:28
+Vertex queue/removed:    0/ 836 - Edge queue/removed:      0/ 67127
+Execute time: : 992ms
+[truss] d=0 n=630 m=59710
+Start time: 2026-05-05 09:44:29
+Vertex queue/removed:   0/ 97 - Edge queue/removed:     0/10812
+Execute time: : 2s 536ms
+[truss] d=1 n=533 m=48898
+
+[struction:start] n=533 m=48898 clique_reduced=14 lb=34 ub=50
+Start time: 2026-05-05 09:44:31
+[struction:end] n=1679 m=138644 clique_reduced=15 time_s=1.683
+
+Start time: 2026-05-05 09:44:33
+Vertex queue/removed:    0/1222 - Edge queue/removed:      0/101028
+Execute time: : 1s 640ms
+[truss] d=0 n=457 m=37616
+Start time: 2026-05-05 09:44:35
+Vertex queue/removed:   0/135 - Edge queue/removed:     0/14565
+Execute time: : 3s 580ms
+[truss] d=1 n=322 m=23051
+
+[struction:start] n=322 m=23051 clique_reduced=15 lb=34 ub=50
+Start time: 2026-05-05 09:44:38
+[struction:end] n=636 m=41206 clique_reduced=16 time_s=0.28
+
+Start time: 2026-05-05 09:44:38
+Vertex queue/removed:   0/474 - Edge queue/removed:     0/33354
+Execute time: : 478ms
+[truss] d=0 n=162 m=7852
+
+[struction:start] n=162 m=7852 clique_reduced=16 lb=34 ub=50
+Start time: 2026-05-05 09:44:39
+[struction:end] n=280 m=13058 clique_reduced=17 time_s=0.036
+
+Start time: 2026-05-05 09:44:39
+Vertex queue/removed:   0/280 - Edge queue/removed:     0/13058
+Execute time: : 46ms
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 49 ================== at time: 2m 378ms
+Start time: 2026-05-05 09:44:39
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 25ms
+[truss] d=0 n=125 m=6963
+
+[struction:start] n=125 m=6963 clique_reduced=0 lb=34 ub=49
+Start time: 2026-05-05 09:44:39
+[struction:end] n=129 m=7258 clique_reduced=1 time_s=0.006
+
+Start time: 2026-05-05 09:44:39
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 26ms
+[truss] d=0 n=129 m=7258
+
+[struction:start] n=129 m=7258 clique_reduced=1 lb=34 ub=49
+Start time: 2026-05-05 09:44:39
+[struction:end] n=133 m=7564 clique_reduced=2 time_s=0.007
+
+Start time: 2026-05-05 09:44:39
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 27ms
+[truss] d=0 n=133 m=7564
+
+[struction:start] n=133 m=7564 clique_reduced=2 lb=34 ub=49
+Start time: 2026-05-05 09:44:39
+[struction:end] n=137 m=7891 clique_reduced=3 time_s=0.008
+
+Start time: 2026-05-05 09:44:39
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 28ms
+[truss] d=0 n=137 m=7891
+
+[struction:start] n=137 m=7891 clique_reduced=3 lb=34 ub=49
+Start time: 2026-05-05 09:44:39
+[struction:end] n=147 m=8769 clique_reduced=4 time_s=0.01
+
+Start time: 2026-05-05 09:44:39
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 31ms
+[truss] d=0 n=147 m=8769
+
+[struction:start] n=147 m=8769 clique_reduced=4 lb=34 ub=49
+Start time: 2026-05-05 09:44:39
+[struction:end] n=158 m=9730 clique_reduced=5 time_s=0.013
+
+Start time: 2026-05-05 09:44:39
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 35ms
+[truss] d=0 n=158 m=9730
+
+[struction:start] n=158 m=9730 clique_reduced=5 lb=34 ub=49
+Start time: 2026-05-05 09:44:39
+[struction:end] n=182 m=11840 clique_reduced=6 time_s=0.019
+
+Start time: 2026-05-05 09:44:39
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/    0
+Execute time: : 43ms
+[truss] d=0 n=182 m=11840
+
+[struction:start] n=182 m=11840 clique_reduced=6 lb=34 ub=49
+Start time: 2026-05-05 09:44:39
+[struction:end] n=211 m=14584 clique_reduced=7 time_s=0.031
+
+Start time: 2026-05-05 09:44:39
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/   13
+Execute time: : 57ms
+[truss] d=0 n=211 m=14571
+
+[struction:start] n=211 m=14571 clique_reduced=7 lb=34 ub=49
+Start time: 2026-05-05 09:44:39
+[struction:end] n=260 m=19528 clique_reduced=8 time_s=0.057
+
+Start time: 2026-05-05 09:44:39
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/   58
+Execute time: : 81ms
+[truss] d=0 n=260 m=19470
+
+[struction:start] n=260 m=19470 clique_reduced=8 lb=34 ub=49
+Start time: 2026-05-05 09:44:40
+[struction:end] n=332 m=26653 clique_reduced=9 time_s=0.119
+
+Start time: 2026-05-05 09:44:40
+Vertex queue/removed:   0/ 10 - Edge queue/removed:     0/ 1027
+Execute time: : 122ms
+[truss] d=0 n=322 m=25626
+
+[struction:start] n=322 m=25626 clique_reduced=9 lb=34 ub=49
+Start time: 2026-05-05 09:44:40
+[struction:end] n=465 m=39606 clique_reduced=10 time_s=0.241
+
+Start time: 2026-05-05 09:44:40
+Vertex queue/removed:   0/ 23 - Edge queue/removed:     0/ 2238
+Execute time: : 198ms
+[truss] d=0 n=442 m=37368
+Start time: 2026-05-05 09:44:40
+Vertex queue/removed:   0/  6 - Edge queue/removed:     0/  661
+Execute time: : 454ms
+[truss] d=1 n=436 m=36707
+
+[struction:start] n=436 m=36707 clique_reduced=10 lb=34 ub=49
+Start time: 2026-05-05 09:44:41
+[struction:end] n=653 m=55702 clique_reduced=11 time_s=0.56
+
+Start time: 2026-05-05 09:44:41
+Vertex queue/removed:   0/125 - Edge queue/removed:     0/10759
+Execute time: : 321ms
+[truss] d=0 n=528 m=44943
+Start time: 2026-05-05 09:44:42
+Vertex queue/removed:   0/ 35 - Edge queue/removed:     0/ 3102
+Execute time: : 763ms
+[truss] d=1 n=493 m=41841
+
+[struction:start] n=493 m=41841 clique_reduced=11 lb=34 ub=49
+Start time: 2026-05-05 09:44:42
+[struction:end] n=976 m=81479 clique_reduced=12 time_s=0.985
+
+Start time: 2026-05-05 09:44:43
+Vertex queue/removed:   0/399 - Edge queue/removed:     0/27653
+Execute time: : 545ms
+[truss] d=0 n=577 m=53826
+Start time: 2026-05-05 09:44:44
+Vertex queue/removed:   0/ 31 - Edge queue/removed:     0/ 2898
+Execute time: : 1s 218ms
+[truss] d=1 n=546 m=50928
+
+[struction:start] n=546 m=50928 clique_reduced=12 lb=34 ub=49
+Start time: 2026-05-05 09:44:45
+[struction:end] n=1326 m=115971 clique_reduced=13 time_s=1.415
+
+Start time: 2026-05-05 09:44:47
+Vertex queue/removed:    0/ 610 - Edge queue/removed:      0/ 47178
+Execute time: : 886ms
+[truss] d=0 n=716 m=68793
+Start time: 2026-05-05 09:44:47
+Vertex queue/removed:   0/ 55 - Edge queue/removed:     0/ 5678
+Execute time: : 2s 149ms
+[truss] d=1 n=661 m=63115
+
+[struction:start] n=661 m=63115 clique_reduced=13 lb=34 ub=49
+Start time: 2026-05-05 09:44:50
+[struction:end] n=1647 m=141442 clique_reduced=14 time_s=2.403
+
+Start time: 2026-05-05 09:44:52
+Vertex queue/removed:    0/ 947 - Edge queue/removed:      0/ 74103
+Execute time: : 1s 146ms
+[truss] d=0 n=700 m=67339
+Start time: 2026-05-05 09:44:53
+Vertex queue/removed:   0/ 95 - Edge queue/removed:     0/10473
+Execute time: : 2s 781ms
+[truss] d=1 n=605 m=56866
+
+[struction:start] n=605 m=56866 clique_reduced=14 lb=34 ub=49
+Start time: 2026-05-05 09:44:56
+[struction:end] n=1951 m=162106 clique_reduced=15 time_s=2.397
+
+Start time: 2026-05-05 09:44:58
+Vertex queue/removed:    0/1372 - Edge queue/removed:      0/112308
+Execute time: : 1s 797ms
+[truss] d=0 n=579 m=49798
+Start time: 2026-05-05 09:45:00
+Vertex queue/removed:   0/171 - Edge queue/removed:     0/17755
+Execute time: : 3s 329ms
+[truss] d=1 n=408 m=32043
+
+[struction:start] n=408 m=32043 clique_reduced=15 lb=34 ub=49
+Start time: 2026-05-05 09:45:04
+[struction:end] n=1069 m=69157 clique_reduced=16 time_s=0.642
+
+Start time: 2026-05-05 09:45:04
+Vertex queue/removed:    0/ 779 - Edge queue/removed:     0/50678
+Execute time: : 520ms
+[truss] d=0 n=290 m=18479
+Start time: 2026-05-05 09:45:05
+Vertex queue/removed:   0/290 - Edge queue/removed:     0/18479
+Execute time: : 1s 263ms
+[truss] d=1 n=0 m=0
+
+================== lb: 34 ub: 48 ================== at time: 2m 27s 324ms
+Start time: 2026-05-05 09:45:06
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 25ms
+[truss] d=0 n=125 m=6963
+
+[struction:start] n=125 m=6963 clique_reduced=0 lb=34 ub=48
+Start time: 2026-05-05 09:45:06
+[struction:end] n=129 m=7258 clique_reduced=1 time_s=0.006
+
+Start time: 2026-05-05 09:45:06
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 26ms
+[truss] d=0 n=129 m=7258
+
+[struction:start] n=129 m=7258 clique_reduced=1 lb=34 ub=48
+Start time: 2026-05-05 09:45:06
+[struction:end] n=133 m=7564 clique_reduced=2 time_s=0.007
+
+Start time: 2026-05-05 09:45:06
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 27ms
+[truss] d=0 n=133 m=7564
+
+[struction:start] n=133 m=7564 clique_reduced=2 lb=34 ub=48
+Start time: 2026-05-05 09:45:06
+[struction:end] n=137 m=7891 clique_reduced=3 time_s=0.008
+
+Start time: 2026-05-05 09:45:06
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 28ms
+[truss] d=0 n=137 m=7891
+
+[struction:start] n=137 m=7891 clique_reduced=3 lb=34 ub=48
+Start time: 2026-05-05 09:45:06
+[struction:end] n=147 m=8769 clique_reduced=4 time_s=0.01
+
+Start time: 2026-05-05 09:45:06
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 32ms
+[truss] d=0 n=147 m=8769
+
+[struction:start] n=147 m=8769 clique_reduced=4 lb=34 ub=48
+Start time: 2026-05-05 09:45:06
+[struction:end] n=158 m=9730 clique_reduced=5 time_s=0.013
+
+Start time: 2026-05-05 09:45:06
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 35ms
+[truss] d=0 n=158 m=9730
+
+[struction:start] n=158 m=9730 clique_reduced=5 lb=34 ub=48
+Start time: 2026-05-05 09:45:06
+[struction:end] n=182 m=11840 clique_reduced=6 time_s=0.019
+
+Start time: 2026-05-05 09:45:06
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/    0
+Execute time: : 43ms
+[truss] d=0 n=182 m=11840
+
+[struction:start] n=182 m=11840 clique_reduced=6 lb=34 ub=48
+Start time: 2026-05-05 09:45:06
+[struction:end] n=211 m=14584 clique_reduced=7 time_s=0.031
+
+Start time: 2026-05-05 09:45:06
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/    4
+Execute time: : 57ms
+[truss] d=0 n=211 m=14580
+
+[struction:start] n=211 m=14580 clique_reduced=7 lb=34 ub=48
+Start time: 2026-05-05 09:45:06
+[struction:end] n=260 m=19537 clique_reduced=8 time_s=0.056
+
+Start time: 2026-05-05 09:45:06
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/   46
+Execute time: : 81ms
+[truss] d=0 n=260 m=19491
+
+[struction:start] n=260 m=19491 clique_reduced=8 lb=34 ub=48
+Start time: 2026-05-05 09:45:07
+[struction:end] n=332 m=26678 clique_reduced=9 time_s=0.121
+
+Start time: 2026-05-05 09:45:07
+Vertex queue/removed:   0/  8 - Edge queue/removed:     0/  824
+Execute time: : 121ms
+[truss] d=0 n=324 m=25854
+
+[struction:start] n=324 m=25854 clique_reduced=9 lb=34 ub=48
+Start time: 2026-05-05 09:45:07
+[struction:end] n=467 m=39916 clique_reduced=10 time_s=0.245
+
+Start time: 2026-05-05 09:45:07
+Vertex queue/removed:   0/ 16 - Edge queue/removed:     0/ 1726
+Execute time: : 197ms
+[truss] d=0 n=451 m=38190
+Start time: 2026-05-05 09:45:07
+Vertex queue/removed:   0/  7 - Edge queue/removed:     0/  668
+Execute time: : 434ms
+[truss] d=1 n=444 m=37522
+
+[struction:start] n=444 m=37522 clique_reduced=10 lb=34 ub=48
+Start time: 2026-05-05 09:45:08
+[struction:end] n=663 m=56969 clique_reduced=11 time_s=0.589
+
+Start time: 2026-05-05 09:45:08
+Vertex queue/removed:   0/108 - Edge queue/removed:     0/ 9608
+Execute time: : 323ms
+[truss] d=0 n=555 m=47361
+Start time: 2026-05-05 09:45:09
+Vertex queue/removed:   0/ 26 - Edge queue/removed:     0/ 2405
+Execute time: : 765ms
+[truss] d=1 n=529 m=44956
+
+[struction:start] n=529 m=44956 clique_reduced=11 lb=34 ub=48
+Start time: 2026-05-05 09:45:09
+[struction:end] n=1089 m=89533 clique_reduced=12 time_s=1.207
+
+Start time: 2026-05-05 09:45:11
+Vertex queue/removed:    0/ 460 - Edge queue/removed:     0/30818
+Execute time: : 618ms
+[truss] d=0 n=629 m=58715
+Start time: 2026-05-05 09:45:11
+Vertex queue/removed:   0/ 40 - Edge queue/removed:     0/ 3569
+Execute time: : 1s 350ms
+[truss] d=1 n=589 m=55146
+
+[struction:start] n=589 m=55146 clique_reduced=12 lb=34 ub=48
+Start time: 2026-05-05 09:45:13
+[struction:end] n=1423 m=124232 clique_reduced=13 time_s=1.718
+
+Start time: 2026-05-05 09:45:14
+Vertex queue/removed:    0/ 634 - Edge queue/removed:      0/ 48096
+Execute time: : 959ms
+[truss] d=0 n=789 m=76136
+Start time: 2026-05-05 09:45:15
+Vertex queue/removed:   0/ 71 - Edge queue/removed:     0/ 6815
+Execute time: : 2s 344ms
+[truss] d=1 n=718 m=69321
+
+[struction:start] n=718 m=69321 clique_reduced=13 lb=34 ub=48
+Start time: 2026-05-05 09:45:18
+[struction:end] n=1770 m=153934 clique_reduced=14 time_s=2.977
+
+Start time: 2026-05-05 09:45:21
+Vertex queue/removed:    0/ 982 - Edge queue/removed:      0/ 77375
+Execute time: : 1s 262ms
+[truss] d=0 n=788 m=76559
+Start time: 2026-05-05 09:45:22
+Vertex queue/removed:   0/104 - Edge queue/removed:     0/11137
+Execute time: : 3s 34ms
+[truss] d=1 n=684 m=65422
+
+[struction:start] n=684 m=65422 clique_reduced=14 lb=34 ub=48
+Start time: 2026-05-05 09:45:25
+[struction:end] n=2249 m=185947 clique_reduced=15 time_s=3.327
+
+Start time: 2026-05-05 09:45:28
+Vertex queue/removed:    0/1557 - Edge queue/removed:      0/124385
+Execute time: : 2s 24ms
+[truss] d=0 n=692 m=61562
+Start time: 2026-05-05 09:45:30
+Vertex queue/removed:   0/208 - Edge queue/removed:     0/21374
+Execute time: : 4s 463ms
+[truss] d=1 n=484 m=40188
+
+[struction:start] n=484 m=40188 clique_reduced=15 lb=34 ub=48
+Start time: 2026-05-05 09:45:35
+[struction:end] n=1460 m=95404 clique_reduced=16 time_s=1.104
+
+Start time: 2026-05-05 09:45:36
+Vertex queue/removed:    0/1120 - Edge queue/removed:     0/71955
+Execute time: : 734ms
+[truss] d=0 n=340 m=23449
+Start time: 2026-05-05 09:45:37
+Vertex queue/removed:   0/151 - Edge queue/removed:     0/13664
+Execute time: : 2s 314ms
+[truss] d=1 n=189 m=9785
+
+[struction:start] n=189 m=9785 clique_reduced=16 lb=34 ub=48
+Start time: 2026-05-05 09:45:39
+[struction:end] n=381 m=18538 clique_reduced=17 time_s=0.063
+
+Start time: 2026-05-05 09:45:39
+Vertex queue/removed:   0/381 - Edge queue/removed:     0/18538
+Execute time: : 79ms
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 47 ================== at time: 3m 397ms
+Start time: 2026-05-05 09:45:39
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 25ms
+[truss] d=0 n=125 m=6963
+
+[struction:start] n=125 m=6963 clique_reduced=0 lb=34 ub=47
+Start time: 2026-05-05 09:45:39
+[struction:end] n=129 m=7258 clique_reduced=1 time_s=0.006
+
+Start time: 2026-05-05 09:45:39
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 26ms
+[truss] d=0 n=129 m=7258
+
+[struction:start] n=129 m=7258 clique_reduced=1 lb=34 ub=47
+Start time: 2026-05-05 09:45:39
+[struction:end] n=133 m=7564 clique_reduced=2 time_s=0.007
+
+Start time: 2026-05-05 09:45:39
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 27ms
+[truss] d=0 n=133 m=7564
+
+[struction:start] n=133 m=7564 clique_reduced=2 lb=34 ub=47
+Start time: 2026-05-05 09:45:39
+[struction:end] n=137 m=7891 clique_reduced=3 time_s=0.008
+
+Start time: 2026-05-05 09:45:39
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 28ms
+[truss] d=0 n=137 m=7891
+
+[struction:start] n=137 m=7891 clique_reduced=3 lb=34 ub=47
+Start time: 2026-05-05 09:45:39
+[struction:end] n=147 m=8769 clique_reduced=4 time_s=0.01
+
+Start time: 2026-05-05 09:45:39
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 31ms
+[truss] d=0 n=147 m=8769
+
+[struction:start] n=147 m=8769 clique_reduced=4 lb=34 ub=47
+Start time: 2026-05-05 09:45:39
+[struction:end] n=158 m=9730 clique_reduced=5 time_s=0.013
+
+Start time: 2026-05-05 09:45:39
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 35ms
+[truss] d=0 n=158 m=9730
+
+[struction:start] n=158 m=9730 clique_reduced=5 lb=34 ub=47
+Start time: 2026-05-05 09:45:39
+[struction:end] n=182 m=11840 clique_reduced=6 time_s=0.019
+
+Start time: 2026-05-05 09:45:39
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/    0
+Execute time: : 43ms
+[truss] d=0 n=182 m=11840
+
+[struction:start] n=182 m=11840 clique_reduced=6 lb=34 ub=47
+Start time: 2026-05-05 09:45:39
+[struction:end] n=211 m=14584 clique_reduced=7 time_s=0.031
+
+Start time: 2026-05-05 09:45:39
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/    2
+Execute time: : 57ms
+[truss] d=0 n=211 m=14582
+
+[struction:start] n=211 m=14582 clique_reduced=7 lb=34 ub=47
+Start time: 2026-05-05 09:45:39
+[struction:end] n=260 m=19539 clique_reduced=8 time_s=0.056
+
+Start time: 2026-05-05 09:45:40
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/   30
+Execute time: : 81ms
+[truss] d=0 n=260 m=19509
+
+[struction:start] n=260 m=19509 clique_reduced=8 lb=34 ub=47
+Start time: 2026-05-05 09:45:40
+[struction:end] n=332 m=26703 clique_reduced=9 time_s=0.119
+
+Start time: 2026-05-05 09:45:40
+Vertex queue/removed:   0/  7 - Edge queue/removed:     0/  691
+Execute time: : 121ms
+[truss] d=0 n=325 m=26012
+
+[struction:start] n=325 m=26012 clique_reduced=9 lb=34 ub=47
+Start time: 2026-05-05 09:45:40
+[struction:end] n=468 m=40105 clique_reduced=10 time_s=0.245
+
+Start time: 2026-05-05 09:45:40
+Vertex queue/removed:   0/ 14 - Edge queue/removed:     0/ 1484
+Execute time: : 197ms
+[truss] d=0 n=454 m=38621
+Start time: 2026-05-05 09:45:40
+Vertex queue/removed:   0/  2 - Edge queue/removed:     0/  358
+Execute time: : 410ms
+[truss] d=1 n=452 m=38263
+
+[struction:start] n=452 m=38263 clique_reduced=10 lb=34 ub=47
+Start time: 2026-05-05 09:45:41
+[struction:end] n=674 m=58110 clique_reduced=11 time_s=0.615
+
+Start time: 2026-05-05 09:45:41
+Vertex queue/removed:   0/105 - Edge queue/removed:     0/ 9217
+Execute time: : 327ms
+[truss] d=0 n=569 m=48893
+Start time: 2026-05-05 09:45:42
+Vertex queue/removed:   0/ 14 - Edge queue/removed:     0/ 1563
+Execute time: : 734ms
+[truss] d=1 n=555 m=47330
+
+[struction:start] n=555 m=47330 clique_reduced=11 lb=34 ub=47
+Start time: 2026-05-05 09:45:42
+[struction:end] n=1171 m=95621 clique_reduced=12 time_s=1.401
+
+Start time: 2026-05-05 09:45:44
+Vertex queue/removed:    0/ 485 - Edge queue/removed:     0/31839
+Execute time: : 673ms
+[truss] d=0 n=686 m=63782
+Start time: 2026-05-05 09:45:44
+Vertex queue/removed:   0/ 50 - Edge queue/removed:     0/ 4225
+Execute time: : 1s 466ms
+[truss] d=1 n=636 m=59557
+
+[struction:start] n=636 m=59557 clique_reduced=12 lb=34 ub=47
+Start time: 2026-05-05 09:45:46
+[struction:end] n=1514 m=132718 clique_reduced=13 time_s=2.072
+
+Start time: 2026-05-05 09:45:48
+Vertex queue/removed:    0/ 658 - Edge queue/removed:      0/ 49760
+Execute time: : 1s 4ms
+[truss] d=0 n=856 m=82958
+Start time: 2026-05-05 09:45:49
+Vertex queue/removed:   0/ 66 - Edge queue/removed:     0/ 6430
+Execute time: : 2s 411ms
+[truss] d=1 n=790 m=76528
+
+[struction:start] n=790 m=76528 clique_reduced=13 lb=34 ub=47
+Start time: 2026-05-05 09:45:51
+[struction:end] n=2037 m=173046 clique_reduced=14 time_s=3.84
+
+Start time: 2026-05-05 09:45:55
+Vertex queue/removed:    0/1138 - Edge queue/removed:      0/ 85278
+Execute time: : 1s 467ms
+[truss] d=0 n=899 m=87768
+Start time: 2026-05-05 09:45:57
+Vertex queue/removed:   0/124 - Edge queue/removed:     0/12617
+Execute time: : 3s 459ms
+[truss] d=1 n=775 m=75151
+Start time: 2026-05-05 09:46:00
+Vertex queue/removed:   0/183 - Edge queue/removed:     0/19873
+Execute time: : 9s 196ms
+[truss] d=2 n=592 m=55278
+
+[struction:start] n=592 m=55278 clique_reduced=14 lb=34 ub=47
+Start time: 2026-05-05 09:46:10
+[struction:end] n=1857 m=154180 clique_reduced=15 time_s=2.214
+
+Start time: 2026-05-05 09:46:12
+Vertex queue/removed:    0/1097 - Edge queue/removed:      0/ 86574
+Execute time: : 1s 294ms
+[truss] d=0 n=760 m=67606
+Start time: 2026-05-05 09:46:13
+Vertex queue/removed:   0/132 - Edge queue/removed:     0/13629
+Execute time: : 3s 63ms
+[truss] d=1 n=628 m=53977
+
+[struction:start] n=628 m=53977 clique_reduced=15 lb=34 ub=47
+Start time: 2026-05-05 09:46:16
+[struction:end] n=2168 m=138206 clique_reduced=16 time_s=2.304
+
+Start time: 2026-05-05 09:46:18
+Vertex queue/removed:    0/1764 - Edge queue/removed:      0/108931
+Execute time: : 1s 178ms
+[truss] d=0 n=404 m=29275
+Start time: 2026-05-05 09:46:20
+Vertex queue/removed:   0/ 88 - Edge queue/removed:     0/ 8373
+Execute time: : 1s 594ms
+[truss] d=1 n=316 m=20902
+Start time: 2026-05-05 09:46:21
+Vertex queue/removed:   0/316 - Edge queue/removed:     0/20902
+Execute time: : 4s 558ms
+[truss] d=2 n=0 m=0
+
+================== lb: 34 ub: 46 ================== at time: 3m 47s 166ms
+Start time: 2026-05-05 09:46:26
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 25ms
+[truss] d=0 n=125 m=6963
+
+[struction:start] n=125 m=6963 clique_reduced=0 lb=34 ub=46
+Start time: 2026-05-05 09:46:26
+[struction:end] n=129 m=7258 clique_reduced=1 time_s=0.006
+
+Start time: 2026-05-05 09:46:26
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 26ms
+[truss] d=0 n=129 m=7258
+
+[struction:start] n=129 m=7258 clique_reduced=1 lb=34 ub=46
+Start time: 2026-05-05 09:46:26
+[struction:end] n=133 m=7564 clique_reduced=2 time_s=0.007
+
+Start time: 2026-05-05 09:46:26
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 27ms
+[truss] d=0 n=133 m=7564
+
+[struction:start] n=133 m=7564 clique_reduced=2 lb=34 ub=46
+Start time: 2026-05-05 09:46:26
+[struction:end] n=137 m=7891 clique_reduced=3 time_s=0.008
+
+Start time: 2026-05-05 09:46:26
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 28ms
+[truss] d=0 n=137 m=7891
+
+[struction:start] n=137 m=7891 clique_reduced=3 lb=34 ub=46
+Start time: 2026-05-05 09:46:26
+[struction:end] n=147 m=8769 clique_reduced=4 time_s=0.01
+
+Start time: 2026-05-05 09:46:26
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 32ms
+[truss] d=0 n=147 m=8769
+
+[struction:start] n=147 m=8769 clique_reduced=4 lb=34 ub=46
+Start time: 2026-05-05 09:46:26
+[struction:end] n=158 m=9730 clique_reduced=5 time_s=0.013
+
+Start time: 2026-05-05 09:46:26
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 35ms
+[truss] d=0 n=158 m=9730
+
+[struction:start] n=158 m=9730 clique_reduced=5 lb=34 ub=46
+Start time: 2026-05-05 09:46:26
+[struction:end] n=182 m=11840 clique_reduced=6 time_s=0.019
+
+Start time: 2026-05-05 09:46:26
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/    0
+Execute time: : 43ms
+[truss] d=0 n=182 m=11840
+
+[struction:start] n=182 m=11840 clique_reduced=6 lb=34 ub=46
+Start time: 2026-05-05 09:46:26
+[struction:end] n=211 m=14584 clique_reduced=7 time_s=0.031
+
+Start time: 2026-05-05 09:46:26
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/    0
+Execute time: : 56ms
+[truss] d=0 n=211 m=14584
+
+[struction:start] n=211 m=14584 clique_reduced=7 lb=34 ub=46
+Start time: 2026-05-05 09:46:26
+[struction:end] n=260 m=19546 clique_reduced=8 time_s=0.056
+
+Start time: 2026-05-05 09:46:26
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/   30
+Execute time: : 81ms
+[truss] d=0 n=260 m=19516
+
+[struction:start] n=260 m=19516 clique_reduced=8 lb=34 ub=46
+Start time: 2026-05-05 09:46:26
+[struction:end] n=332 m=26713 clique_reduced=9 time_s=0.119
+
+Start time: 2026-05-05 09:46:26
+Vertex queue/removed:   0/  4 - Edge queue/removed:     0/  456
+Execute time: : 120ms
+[truss] d=0 n=328 m=26257
+
+[struction:start] n=328 m=26257 clique_reduced=9 lb=34 ub=46
+Start time: 2026-05-05 09:46:27
+[struction:end] n=471 m=40407 clique_reduced=10 time_s=0.254
+
+Start time: 2026-05-05 09:46:27
+Vertex queue/removed:   0/ 12 - Edge queue/removed:     0/ 1269
+Execute time: : 200ms
+[truss] d=0 n=459 m=39138
+Start time: 2026-05-05 09:46:27
+Vertex queue/removed:   0/  4 - Edge queue/removed:     0/  415
+Execute time: : 385ms
+[truss] d=1 n=455 m=38723
+
+[struction:start] n=455 m=38723 clique_reduced=10 lb=34 ub=46
+Start time: 2026-05-05 09:46:27
+[struction:end] n=677 m=58779 clique_reduced=11 time_s=0.634
+
+Start time: 2026-05-05 09:46:28
+Vertex queue/removed:   0/ 83 - Edge queue/removed:     0/ 7631
+Execute time: : 328ms
+[truss] d=0 n=594 m=51148
+Start time: 2026-05-05 09:46:28
+Vertex queue/removed:   0/ 18 - Edge queue/removed:     0/ 1812
+Execute time: : 728ms
+[truss] d=1 n=576 m=49336
+
+[struction:start] n=576 m=49336 clique_reduced=11 lb=34 ub=46
+Start time: 2026-05-05 09:46:29
+[struction:end] n=1230 m=100296 clique_reduced=12 time_s=1.561
+
+Start time: 2026-05-05 09:46:31
+Vertex queue/removed:    0/ 487 - Edge queue/removed:      0/ 31513
+Execute time: : 705ms
+[truss] d=0 n=743 m=68783
+Start time: 2026-05-05 09:46:31
+Vertex queue/removed:   0/ 55 - Edge queue/removed:     0/ 4451
+Execute time: : 1s 543ms
+[truss] d=1 n=688 m=64332
+Start time: 2026-05-05 09:46:33
+Vertex queue/removed:   0/ 76 - Edge queue/removed:     0/ 6698
+Execute time: : 4s 481ms
+[truss] d=2 n=612 m=57634
+
+[struction:start] n=612 m=57634 clique_reduced=12 lb=34 ub=46
+Start time: 2026-05-05 09:46:38
+[struction:end] n=1477 m=129270 clique_reduced=13 time_s=1.896
+
+Start time: 2026-05-05 09:46:39
+Vertex queue/removed:    0/ 590 - Edge queue/removed:      0/ 43081
+Execute time: : 967ms
+[truss] d=0 n=887 m=86189
+Start time: 2026-05-05 09:46:40
+Vertex queue/removed:   0/ 38 - Edge queue/removed:     0/ 3963
+Execute time: : 2s 255ms
+[truss] d=1 n=849 m=82226
+
+[struction:start] n=849 m=82226 clique_reduced=13 lb=34 ub=46
+Start time: 2026-05-05 09:46:43
+[struction:end] n=2195 m=185815 clique_reduced=14 time_s=4.621
+
+Start time: 2026-05-05 09:46:47
+Vertex queue/removed:    0/1197 - Edge queue/removed:      0/ 87759
+Execute time: : 1s 698ms
+[truss] d=0 n=998 m=98056
+Start time: 2026-05-05 09:46:49
+Vertex queue/removed:   0/115 - Edge queue/removed:     0/12056
+Execute time: : 4s 30ms
+[truss] d=1 n=883 m=86000
+Start time: 2026-05-05 09:46:53
+Vertex queue/removed:   0/190 - Edge queue/removed:     0/20337
+Execute time: : 10s 813ms
+[truss] d=2 n=693 m=65663
+
+[struction:start] n=693 m=65663 clique_reduced=14 lb=34 ub=46
+Start time: 2026-05-05 09:47:04
+[struction:end] n=2193 m=181550 clique_reduced=15 time_s=3.335
+
+Start time: 2026-05-05 09:47:07
+Vertex queue/removed:    0/1269 - Edge queue/removed:      0/ 97115
+Execute time: : 1s 606ms
+[truss] d=0 n=924 m=84435
+Start time: 2026-05-05 09:47:09
+Vertex queue/removed:   0/142 - Edge queue/removed:     0/15227
+Execute time: : 4s 14ms
+[truss] d=1 n=782 m=69208
+
+[struction:start] n=782 m=69208 clique_reduced=15 lb=34 ub=46
+Start time: 2026-05-05 09:47:13
+[struction:end] n=3334 m=202139 clique_reduced=16 time_s=4.577
+
+Start time: 2026-05-05 09:47:18
+Vertex queue/removed:    0/2809 - Edge queue/removed:      0/162435
+Execute time: : 1s 956ms
+[truss] d=0 n=525 m=39704
+Start time: 2026-05-05 09:47:20
+Vertex queue/removed:   0/143 - Edge queue/removed:     0/12730
+Execute time: : 2s 512ms
+[truss] d=1 n=382 m=26974
+Start time: 2026-05-05 09:47:22
+Vertex queue/removed:   0/176 - Edge queue/removed:     0/16136
+Execute time: : 9s 491ms
+[truss] d=2 n=206 m=10838
+
+[struction:start] n=206 m=10838 clique_reduced=16 lb=34 ub=46
+Start time: 2026-05-05 09:47:32
+[struction:end] n=407 m=19679 clique_reduced=17 time_s=0.078
+
+Start time: 2026-05-05 09:47:32
+Vertex queue/removed:   0/235 - Edge queue/removed:     0/11705
+Execute time: : 68ms
+[truss] d=0 n=172 m=7974
+Start time: 2026-05-05 09:47:32
+Vertex queue/removed:   0/172 - Edge queue/removed:    0/7974
+Execute time: : 249ms
+[truss] d=1 n=0 m=0
+
+================== lb: 34 ub: 45 ================== at time: 4m 53s 262ms
+Start time: 2026-05-05 09:47:32
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 25ms
+[truss] d=0 n=125 m=6963
+
+[struction:start] n=125 m=6963 clique_reduced=0 lb=34 ub=45
+Start time: 2026-05-05 09:47:32
+[struction:end] n=129 m=7258 clique_reduced=1 time_s=0.006
+
+Start time: 2026-05-05 09:47:32
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 26ms
+[truss] d=0 n=129 m=7258
+
+[struction:start] n=129 m=7258 clique_reduced=1 lb=34 ub=45
+Start time: 2026-05-05 09:47:32
+[struction:end] n=133 m=7564 clique_reduced=2 time_s=0.007
+
+Start time: 2026-05-05 09:47:32
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 27ms
+[truss] d=0 n=133 m=7564
+
+[struction:start] n=133 m=7564 clique_reduced=2 lb=34 ub=45
+Start time: 2026-05-05 09:47:32
+[struction:end] n=137 m=7891 clique_reduced=3 time_s=0.008
+
+Start time: 2026-05-05 09:47:32
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 29ms
+[truss] d=0 n=137 m=7891
+
+[struction:start] n=137 m=7891 clique_reduced=3 lb=34 ub=45
+Start time: 2026-05-05 09:47:32
+[struction:end] n=147 m=8769 clique_reduced=4 time_s=0.01
+
+Start time: 2026-05-05 09:47:32
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 32ms
+[truss] d=0 n=147 m=8769
+
+[struction:start] n=147 m=8769 clique_reduced=4 lb=34 ub=45
+Start time: 2026-05-05 09:47:32
+[struction:end] n=158 m=9730 clique_reduced=5 time_s=0.013
+
+Start time: 2026-05-05 09:47:32
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 35ms
+[truss] d=0 n=158 m=9730
+
+[struction:start] n=158 m=9730 clique_reduced=5 lb=34 ub=45
+Start time: 2026-05-05 09:47:32
+[struction:end] n=182 m=11840 clique_reduced=6 time_s=0.019
+
+Start time: 2026-05-05 09:47:32
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/    0
+Execute time: : 43ms
+[truss] d=0 n=182 m=11840
+
+[struction:start] n=182 m=11840 clique_reduced=6 lb=34 ub=45
+Start time: 2026-05-05 09:47:32
+[struction:end] n=211 m=14584 clique_reduced=7 time_s=0.031
+
+Start time: 2026-05-05 09:47:32
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/    0
+Execute time: : 56ms
+[truss] d=0 n=211 m=14584
+
+[struction:start] n=211 m=14584 clique_reduced=7 lb=34 ub=45
+Start time: 2026-05-05 09:47:32
+[struction:end] n=260 m=19546 clique_reduced=8 time_s=0.056
+
+Start time: 2026-05-05 09:47:32
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/   18
+Execute time: : 81ms
+[truss] d=0 n=260 m=19528
+
+[struction:start] n=260 m=19528 clique_reduced=8 lb=34 ub=45
+Start time: 2026-05-05 09:47:32
+[struction:end] n=332 m=26737 clique_reduced=9 time_s=0.119
+
+Start time: 2026-05-05 09:47:33
+Vertex queue/removed:   0/  2 - Edge queue/removed:     0/  295
+Execute time: : 119ms
+[truss] d=0 n=330 m=26442
+
+[struction:start] n=330 m=26442 clique_reduced=9 lb=34 ub=45
+Start time: 2026-05-05 09:47:33
+[struction:end] n=473 m=40607 clique_reduced=10 time_s=0.257
+
+Start time: 2026-05-05 09:47:33
+Vertex queue/removed:   0/  8 - Edge queue/removed:     0/  964
+Execute time: : 202ms
+[truss] d=0 n=465 m=39643
+Start time: 2026-05-05 09:47:33
+Vertex queue/removed:   0/  4 - Edge queue/removed:     0/  331
+Execute time: : 375ms
+[truss] d=1 n=461 m=39312
+
+[struction:start] n=461 m=39312 clique_reduced=10 lb=34 ub=45
+Start time: 2026-05-05 09:47:34
+[struction:end] n=691 m=60016 clique_reduced=11 time_s=0.67
+
+Start time: 2026-05-05 09:47:34
+Vertex queue/removed:   0/ 85 - Edge queue/removed:     0/ 7411
+Execute time: : 331ms
+[truss] d=0 n=606 m=52605
+Start time: 2026-05-05 09:47:35
+Vertex queue/removed:   0/ 13 - Edge queue/removed:     0/ 1471
+Execute time: : 717ms
+[truss] d=1 n=593 m=51134
+
+[struction:start] n=593 m=51134 clique_reduced=11 lb=34 ub=45
+Start time: 2026-05-05 09:47:35
+[struction:end] n=1284 m=104487 clique_reduced=12 time_s=1.709
+
+Start time: 2026-05-05 09:47:37
+Vertex queue/removed:    0/ 487 - Edge queue/removed:      0/ 30750
+Execute time: : 748ms
+[truss] d=0 n=797 m=73737
+Start time: 2026-05-05 09:47:38
+Vertex queue/removed:   0/ 47 - Edge queue/removed:     0/ 4012
+Execute time: : 1s 659ms
+[truss] d=1 n=750 m=69725
+Start time: 2026-05-05 09:47:39
+Vertex queue/removed:   0/ 84 - Edge queue/removed:     0/ 7158
+Execute time: : 4s 680ms
+[truss] d=2 n=666 m=62567
+
+[struction:start] n=666 m=62567 clique_reduced=12 lb=34 ub=45
+Start time: 2026-05-05 09:47:44
+[struction:end] n=1576 m=138267 clique_reduced=13 time_s=2.319
+
+Start time: 2026-05-05 09:47:46
+Vertex queue/removed:    0/ 595 - Edge queue/removed:      0/ 43521
+Execute time: : 1s 59ms
+[truss] d=0 n=981 m=94746
+Start time: 2026-05-05 09:47:48
+Vertex queue/removed:   0/ 56 - Edge queue/removed:     0/ 4991
+Execute time: : 2s 447ms
+[truss] d=1 n=925 m=89755
+
+[struction:start] n=925 m=89755 clique_reduced=13 lb=34 ub=45
+Start time: 2026-05-05 09:47:50
+[struction:end] n=2410 m=202944 clique_reduced=14 time_s=5.792
+
+Start time: 2026-05-05 09:47:56
+Vertex queue/removed:    0/1297 - Edge queue/removed:      0/ 93097
+Execute time: : 1s 825ms
+[truss] d=0 n=1113 m=109847
+Start time: 2026-05-05 09:47:58
+Vertex queue/removed:    0/ 110 - Edge queue/removed:      0/ 11435
+Execute time: : 4s 363ms
+[truss] d=1 n=1003 m=98412
+Start time: 2026-05-05 09:48:02
+Vertex queue/removed:    0/ 192 - Edge queue/removed:     0/20590
+Execute time: : 11s 576ms
+[truss] d=2 n=811 m=77822
+
+[struction:start] n=811 m=77822 clique_reduced=14 lb=34 ub=45
+Start time: 2026-05-05 09:48:14
+[struction:end] n=2769 m=220820 clique_reduced=15 time_s=5.158
+
+Start time: 2026-05-05 09:48:19
+Vertex queue/removed:    0/1688 - Edge queue/removed:      0/119845
+Execute time: : 2s 45ms
+[truss] d=0 n=1081 m=100975
+Start time: 2026-05-05 09:48:21
+Vertex queue/removed:    0/ 132 - Edge queue/removed:      0/ 14342
+Execute time: : 4s 884ms
+[truss] d=1 n=949 m=86633
+Start time: 2026-05-05 09:48:26
+Vertex queue/removed:   0/332 - Edge queue/removed:     0/34586
+Execute time: : 15s 72ms
+[truss] d=2 n=617 m=52047
+
+[struction:start] n=617 m=52047 clique_reduced=15 lb=34 ub=45
+Start time: 2026-05-05 09:48:41
+[struction:end] n=1924 m=123474 clique_reduced=16 time_s=2.068
+
+Start time: 2026-05-05 09:48:43
+Vertex queue/removed:    0/1339 - Edge queue/removed:      0/ 79002
+Execute time: : 805ms
+[truss] d=0 n=585 m=44472
+Start time: 2026-05-05 09:48:44
+Vertex queue/removed:   0/125 - Edge queue/removed:     0/10424
+Execute time: : 1s 756ms
+[truss] d=1 n=460 m=34048
+Start time: 2026-05-05 09:48:46
+Vertex queue/removed:   0/147 - Edge queue/removed:     0/14021
+Execute time: : 6s 124ms
+[truss] d=2 n=313 m=20027
+
+[struction:start] n=313 m=20027 clique_reduced=16 lb=34 ub=45
+Start time: 2026-05-05 09:48:52
+[struction:end] n=817 m=44372 clique_reduced=17 time_s=0.305
+
+Start time: 2026-05-05 09:48:52
+Vertex queue/removed:   0/518 - Edge queue/removed:     0/26813
+Execute time: : 181ms
+[truss] d=0 n=299 m=17559
+Start time: 2026-05-05 09:48:52
+Vertex queue/removed:   0/ 72 - Edge queue/removed:     0/ 5526
+Execute time: : 485ms
+[truss] d=1 n=227 m=12033
+
+[struction:start] n=227 m=12033 clique_reduced=17 lb=34 ub=45
+Start time: 2026-05-05 09:48:53
+[struction:end] n=455 m=21749 clique_reduced=18 time_s=0.104
+
+Start time: 2026-05-05 09:48:53
+Vertex queue/removed:   0/455 - Edge queue/removed:     0/21749
+Execute time: : 141ms
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 44 ================== at time: 6m 14s 294ms
+Start time: 2026-05-05 09:48:53
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 25ms
+[truss] d=0 n=125 m=6963
+
+[struction:start] n=125 m=6963 clique_reduced=0 lb=34 ub=44
+Start time: 2026-05-05 09:48:53
+[struction:end] n=129 m=7258 clique_reduced=1 time_s=0.006
+
+Start time: 2026-05-05 09:48:53
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 26ms
+[truss] d=0 n=129 m=7258
+
+[struction:start] n=129 m=7258 clique_reduced=1 lb=34 ub=44
+Start time: 2026-05-05 09:48:53
+[struction:end] n=133 m=7564 clique_reduced=2 time_s=0.007
+
+Start time: 2026-05-05 09:48:53
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 27ms
+[truss] d=0 n=133 m=7564
+
+[struction:start] n=133 m=7564 clique_reduced=2 lb=34 ub=44
+Start time: 2026-05-05 09:48:53
+[struction:end] n=137 m=7891 clique_reduced=3 time_s=0.008
+
+Start time: 2026-05-05 09:48:53
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 28ms
+[truss] d=0 n=137 m=7891
+
+[struction:start] n=137 m=7891 clique_reduced=3 lb=34 ub=44
+Start time: 2026-05-05 09:48:53
+[struction:end] n=147 m=8769 clique_reduced=4 time_s=0.01
+
+Start time: 2026-05-05 09:48:53
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 31ms
+[truss] d=0 n=147 m=8769
+
+[struction:start] n=147 m=8769 clique_reduced=4 lb=34 ub=44
+Start time: 2026-05-05 09:48:53
+[struction:end] n=158 m=9730 clique_reduced=5 time_s=0.013
+
+Start time: 2026-05-05 09:48:53
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 35ms
+[truss] d=0 n=158 m=9730
+
+[struction:start] n=158 m=9730 clique_reduced=5 lb=34 ub=44
+Start time: 2026-05-05 09:48:53
+[struction:end] n=182 m=11840 clique_reduced=6 time_s=0.019
+
+Start time: 2026-05-05 09:48:53
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/    0
+Execute time: : 43ms
+[truss] d=0 n=182 m=11840
+
+[struction:start] n=182 m=11840 clique_reduced=6 lb=34 ub=44
+Start time: 2026-05-05 09:48:53
+[struction:end] n=211 m=14584 clique_reduced=7 time_s=0.031
+
+Start time: 2026-05-05 09:48:53
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/    0
+Execute time: : 57ms
+[truss] d=0 n=211 m=14584
+
+[struction:start] n=211 m=14584 clique_reduced=7 lb=34 ub=44
+Start time: 2026-05-05 09:48:53
+[struction:end] n=260 m=19546 clique_reduced=8 time_s=0.056
+
+Start time: 2026-05-05 09:48:53
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/   11
+Execute time: : 81ms
+[truss] d=0 n=260 m=19535
+
+[struction:start] n=260 m=19535 clique_reduced=8 lb=34 ub=44
+Start time: 2026-05-05 09:48:53
+[struction:end] n=332 m=26759 clique_reduced=9 time_s=0.119
+
+Start time: 2026-05-05 09:48:54
+Vertex queue/removed:   0/  2 - Edge queue/removed:     0/  272
+Execute time: : 119ms
+[truss] d=0 n=330 m=26487
+
+[struction:start] n=330 m=26487 clique_reduced=9 lb=34 ub=44
+Start time: 2026-05-05 09:48:54
+[struction:end] n=473 m=40652 clique_reduced=10 time_s=0.258
+
+Start time: 2026-05-05 09:48:54
+Vertex queue/removed:   0/  4 - Edge queue/removed:     0/  619
+Execute time: : 202ms
+[truss] d=0 n=469 m=40033
+Start time: 2026-05-05 09:48:54
+Vertex queue/removed:   0/  4 - Edge queue/removed:     0/  324
+Execute time: : 363ms
+[truss] d=1 n=465 m=39709
+
+[struction:start] n=465 m=39709 clique_reduced=10 lb=34 ub=44
+Start time: 2026-05-05 09:48:55
+[struction:end] n=696 m=60665 clique_reduced=11 time_s=0.675
+
+Start time: 2026-05-05 09:48:55
+Vertex queue/removed:   0/ 71 - Edge queue/removed:     0/ 6410
+Execute time: : 335ms
+[truss] d=0 n=625 m=54255
+Start time: 2026-05-05 09:48:56
+Vertex queue/removed:   0/ 11 - Edge queue/removed:     0/ 1179
+Execute time: : 689ms
+[truss] d=1 n=614 m=53076
+
+[struction:start] n=614 m=53076 clique_reduced=11 lb=34 ub=44
+Start time: 2026-05-05 09:48:56
+[struction:end] n=1352 m=109282 clique_reduced=12 time_s=1.885
+
+Start time: 2026-05-05 09:48:58
+Vertex queue/removed:    0/ 508 - Edge queue/removed:      0/ 31260
+Execute time: : 769ms
+[truss] d=0 n=844 m=78022
+Start time: 2026-05-05 09:48:59
+Vertex queue/removed:   0/ 38 - Edge queue/removed:     0/ 3243
+Execute time: : 1s 655ms
+[truss] d=1 n=806 m=74779
+Start time: 2026-05-05 09:49:01
+Vertex queue/removed:   0/ 75 - Edge queue/removed:     0/ 6614
+Execute time: : 4s 710ms
+[truss] d=2 n=731 m=68165
+
+[struction:start] n=731 m=68165 clique_reduced=12 lb=34 ub=44
+Start time: 2026-05-05 09:49:05
+[struction:end] n=1659 m=147124 clique_reduced=13 time_s=2.878
+
+Start time: 2026-05-05 09:49:08
+Vertex queue/removed:    0/ 582 - Edge queue/removed:      0/ 43550
+Execute time: : 1s 122ms
+[truss] d=0 n=1077 m=103574
+Start time: 2026-05-05 09:49:09
+Vertex queue/removed:    0/  63 - Edge queue/removed:      0/  5316
+Execute time: : 2s 552ms
+[truss] d=1 n=1014 m=98258
+Start time: 2026-05-05 09:49:12
+Vertex queue/removed:    0/ 113 - Edge queue/removed:     0/10681
+Execute time: : 6s 823ms
+[truss] d=2 n=901 m=87577
+
+[struction:start] n=901 m=87577 clique_reduced=13 lb=34 ub=44
+Start time: 2026-05-05 09:49:19
+[struction:end] n=2389 m=199738 clique_reduced=14 time_s=5.429
+
+Start time: 2026-05-05 09:49:24
+Vertex queue/removed:    0/1212 - Edge queue/removed:      0/ 83710
+Execute time: : 1s 803ms
+[truss] d=0 n=1177 m=116028
+Start time: 2026-05-05 09:49:26
+Vertex queue/removed:    0/  75 - Edge queue/removed:      0/  7709
+Execute time: : 4s 45ms
+[truss] d=1 n=1102 m=108319
+Start time: 2026-05-05 09:49:30
+Vertex queue/removed:    0/ 176 - Edge queue/removed:      0/ 18644
+Execute time: : 11s 306ms
+[truss] d=2 n=926 m=89675
+
+[struction:start] n=926 m=89675 clique_reduced=14 lb=34 ub=44
+Start time: 2026-05-05 09:49:42
+[struction:end] n=3390 m=260683 clique_reduced=15 time_s=7.435
+
+Start time: 2026-05-05 09:49:49
+Vertex queue/removed:    0/2150 - Edge queue/removed:      0/143082
+Execute time: : 2s 633ms
+[truss] d=0 n=1240 m=117601
+Start time: 2026-05-05 09:49:52
+Vertex queue/removed:    0/ 124 - Edge queue/removed:      0/ 13449
+Execute time: : 5s 774ms
+[truss] d=1 n=1116 m=104152
+Start time: 2026-05-05 09:49:57
+Vertex queue/removed:    0/ 301 - Edge queue/removed:      0/ 33181
+Execute time: : 18s 137ms
+[truss] d=2 n=815 m=70971
+
+[struction:start] n=815 m=70971 clique_reduced=15 lb=34 ub=44
+Start time: 2026-05-05 09:50:16
+[struction:end] n=3220 m=195618 clique_reduced=16 time_s=4.833
+
+Start time: 2026-05-05 09:50:21
+Vertex queue/removed:    0/2485 - Edge queue/removed:      0/137651
+Execute time: : 1s 569ms
+[truss] d=0 n=735 m=57967
+Start time: 2026-05-05 09:50:22
+Vertex queue/removed:   0/120 - Edge queue/removed:     0/11012
+Execute time: : 2s 941ms
+[truss] d=1 n=615 m=46955
+Start time: 2026-05-05 09:50:25
+Vertex queue/removed:   0/219 - Edge queue/removed:     0/19335
+Execute time: : 6s 979ms
+[truss] d=2 n=396 m=27620
+
+[struction:start] n=396 m=27620 clique_reduced=16 lb=34 ub=44
+Start time: 2026-05-05 09:50:32
+[struction:end] n=1165 m=65750 clique_reduced=17 time_s=0.628
+
+Start time: 2026-05-05 09:50:33
+Vertex queue/removed:    0/ 757 - Edge queue/removed:     0/39273
+Execute time: : 313ms
+[truss] d=0 n=408 m=26477
+Start time: 2026-05-05 09:50:33
+Vertex queue/removed:   0/ 63 - Edge queue/removed:     0/ 5156
+Execute time: : 715ms
+[truss] d=1 n=345 m=21321
+
+[struction:start] n=345 m=21321 clique_reduced=17 lb=34 ub=44
+Start time: 2026-05-05 09:50:34
+[struction:end] n=865 m=45874 clique_reduced=18 time_s=0.384
+
+Start time: 2026-05-05 09:50:34
+Vertex queue/removed:   0/574 - Edge queue/removed:     0/29629
+Execute time: : 209ms
+[truss] d=0 n=291 m=16245
+Start time: 2026-05-05 09:50:34
+Vertex queue/removed:   0/291 - Edge queue/removed:     0/16245
+Execute time: : 1s 455ms
+[truss] d=1 n=0 m=0
+
+================== lb: 34 ub: 43 ================== at time: 7m 57s 113ms
+Start time: 2026-05-05 09:50:36
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 25ms
+[truss] d=0 n=125 m=6963
+
+[struction:start] n=125 m=6963 clique_reduced=0 lb=34 ub=43
+Start time: 2026-05-05 09:50:36
+[struction:end] n=129 m=7258 clique_reduced=1 time_s=0.006
+
+Start time: 2026-05-05 09:50:36
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 26ms
+[truss] d=0 n=129 m=7258
+
+[struction:start] n=129 m=7258 clique_reduced=1 lb=34 ub=43
+Start time: 2026-05-05 09:50:36
+[struction:end] n=133 m=7564 clique_reduced=2 time_s=0.007
+
+Start time: 2026-05-05 09:50:36
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 27ms
+[truss] d=0 n=133 m=7564
+
+[struction:start] n=133 m=7564 clique_reduced=2 lb=34 ub=43
+Start time: 2026-05-05 09:50:36
+[struction:end] n=137 m=7891 clique_reduced=3 time_s=0.008
+
+Start time: 2026-05-05 09:50:36
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 28ms
+[truss] d=0 n=137 m=7891
+
+[struction:start] n=137 m=7891 clique_reduced=3 lb=34 ub=43
+Start time: 2026-05-05 09:50:36
+[struction:end] n=147 m=8769 clique_reduced=4 time_s=0.01
+
+Start time: 2026-05-05 09:50:36
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 31ms
+[truss] d=0 n=147 m=8769
+
+[struction:start] n=147 m=8769 clique_reduced=4 lb=34 ub=43
+Start time: 2026-05-05 09:50:36
+[struction:end] n=158 m=9730 clique_reduced=5 time_s=0.013
+
+Start time: 2026-05-05 09:50:36
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 35ms
+[truss] d=0 n=158 m=9730
+
+[struction:start] n=158 m=9730 clique_reduced=5 lb=34 ub=43
+Start time: 2026-05-05 09:50:36
+[struction:end] n=182 m=11840 clique_reduced=6 time_s=0.019
+
+Start time: 2026-05-05 09:50:36
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/    0
+Execute time: : 43ms
+[truss] d=0 n=182 m=11840
+
+[struction:start] n=182 m=11840 clique_reduced=6 lb=34 ub=43
+Start time: 2026-05-05 09:50:36
+[struction:end] n=211 m=14584 clique_reduced=7 time_s=0.031
+
+Start time: 2026-05-05 09:50:36
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/    0
+Execute time: : 56ms
+[truss] d=0 n=211 m=14584
+
+[struction:start] n=211 m=14584 clique_reduced=7 lb=34 ub=43
+Start time: 2026-05-05 09:50:36
+[struction:end] n=260 m=19546 clique_reduced=8 time_s=0.056
+
+Start time: 2026-05-05 09:50:36
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/    7
+Execute time: : 81ms
+[truss] d=0 n=260 m=19539
+
+[struction:start] n=260 m=19539 clique_reduced=8 lb=34 ub=43
+Start time: 2026-05-05 09:50:36
+[struction:end] n=332 m=26763 clique_reduced=9 time_s=0.119
+
+Start time: 2026-05-05 09:50:36
+Vertex queue/removed:   0/  1 - Edge queue/removed:     0/  185
+Execute time: : 118ms
+[truss] d=0 n=331 m=26578
+
+[struction:start] n=331 m=26578 clique_reduced=9 lb=34 ub=43
+Start time: 2026-05-05 09:50:37
+[struction:end] n=474 m=40765 clique_reduced=10 time_s=0.26
+
+Start time: 2026-05-05 09:50:37
+Vertex queue/removed:   0/  1 - Edge queue/removed:     0/  393
+Execute time: : 198ms
+[truss] d=0 n=473 m=40372
+Start time: 2026-05-05 09:50:37
+Vertex queue/removed:   0/  3 - Edge queue/removed:     0/  238
+Execute time: : 347ms
+[truss] d=1 n=470 m=40134
+
+[struction:start] n=470 m=40134 clique_reduced=10 lb=34 ub=43
+Start time: 2026-05-05 09:50:37
+[struction:end] n=703 m=61410 clique_reduced=11 time_s=0.689
+
+Start time: 2026-05-05 09:50:38
+Vertex queue/removed:   0/ 62 - Edge queue/removed:     0/ 5767
+Execute time: : 335ms
+[truss] d=0 n=641 m=55643
+Start time: 2026-05-05 09:50:38
+Vertex queue/removed:   0/ 11 - Edge queue/removed:     0/ 1058
+Execute time: : 665ms
+[truss] d=1 n=630 m=54585
+Start time: 2026-05-05 09:50:39
+Vertex queue/removed:   0/ 18 - Edge queue/removed:     0/ 1932
+Execute time: : 1s 908ms
+[truss] d=2 n=612 m=52653
+
+[struction:start] n=612 m=52653 clique_reduced=11 lb=34 ub=43
+Start time: 2026-05-05 09:50:41
+[struction:end] n=1336 m=108048 clique_reduced=12 time_s=1.853
+
+Start time: 2026-05-05 09:50:43
+Vertex queue/removed:    0/ 438 - Edge queue/removed:      0/ 26470
+Execute time: : 768ms
+[truss] d=0 n=898 m=81578
+Start time: 2026-05-05 09:50:44
+Vertex queue/removed:   0/ 47 - Edge queue/removed:     0/ 3420
+Execute time: : 1s 583ms
+[truss] d=1 n=851 m=78158
+Start time: 2026-05-05 09:50:45
+Vertex queue/removed:   0/ 63 - Edge queue/removed:     0/ 5290
+Execute time: : 4s 531ms
+[truss] d=2 n=788 m=72868
+
+[struction:start] n=788 m=72868 clique_reduced=12 lb=34 ub=43
+Start time: 2026-05-05 09:50:50
+[struction:end] n=1756 m=155441 clique_reduced=13 time_s=3.433
+
+Start time: 2026-05-05 09:50:53
+Vertex queue/removed:    0/ 570 - Edge queue/removed:      0/ 42578
+Execute time: : 1s 227ms
+[truss] d=0 n=1186 m=112863
+Start time: 2026-05-05 09:50:55
+Vertex queue/removed:    0/  46 - Edge queue/removed:      0/  4216
+Execute time: : 2s 748ms
+[truss] d=1 n=1140 m=108647
+Start time: 2026-05-05 09:50:57
+Vertex queue/removed:    0/ 149 - Edge queue/removed:      0/ 12786
+Execute time: : 7s 157ms
+[truss] d=2 n=991 m=95861
+
+[struction:start] n=991 m=95861 clique_reduced=13 lb=34 ub=43
+Start time: 2026-05-05 09:51:04
+[struction:end] n=2618 m=217722 clique_reduced=14 time_s=6.897
+
+Start time: 2026-05-05 09:51:11
+Vertex queue/removed:    0/1300 - Edge queue/removed:      0/ 87910
+Execute time: : 2s 59ms
+[truss] d=0 n=1318 m=129812
+Start time: 2026-05-05 09:51:14
+Vertex queue/removed:    0/  79 - Edge queue/removed:      0/  8086
+Execute time: : 4s 653ms
+[truss] d=1 n=1239 m=121726
+Start time: 2026-05-05 09:51:18
+Vertex queue/removed:    0/ 185 - Edge queue/removed:      0/ 19134
+Execute time: : 12s 274ms
+[truss] d=2 n=1054 m=102592
+
+[struction:start] n=1054 m=102592 clique_reduced=14 lb=34 ub=43
+Start time: 2026-05-05 09:51:31
+[struction:end] n=3999 m=302821 clique_reduced=15 time_s=10.436
+
+Start time: 2026-05-05 09:51:41
+Vertex queue/removed:    0/2528 - Edge queue/removed:      0/163614
+Execute time: : 3s 160ms
+[truss] d=0 n=1471 m=139207
+Start time: 2026-05-05 09:51:44
+Vertex queue/removed:    0/ 161 - Edge queue/removed:      0/ 15812
+Execute time: : 6s 579ms
+[truss] d=1 n=1310 m=123395
+Start time: 2026-05-05 09:51:51
+Vertex queue/removed:    0/ 312 - Edge queue/removed:      0/ 33755
+Execute time: : 20s 238ms
+[truss] d=2 n=998 m=89640
+
+[struction:start] n=998 m=89640 clique_reduced=15 lb=34 ub=43
+Start time: 2026-05-05 09:52:11
+[struction:end] n=4482 m=266391 clique_reduced=16 time_s=8.737
+
+Start time: 2026-05-05 09:52:20
+Vertex queue/removed:    0/3535 - Edge queue/removed:      0/190169
+Execute time: : 2s 339ms
+[truss] d=0 n=947 m=76222
+Start time: 2026-05-05 09:52:22
+Vertex queue/removed:   0/153 - Edge queue/removed:     0/13454
+Execute time: : 4s 225ms
+[truss] d=1 n=794 m=62768
+Start time: 2026-05-05 09:52:27
+Vertex queue/removed:   0/298 - Edge queue/removed:     0/26626
+Execute time: : 10s 568ms
+[truss] d=2 n=496 m=36142
+
+[struction:start] n=496 m=36142 clique_reduced=16 lb=34 ub=43
+Start time: 2026-05-05 09:52:37
+[struction:end] n=1718 m=94123 clique_reduced=17 time_s=1.227
+
+Start time: 2026-05-05 09:52:38
+Vertex queue/removed:    0/1203 - Edge queue/removed:     0/58886
+Execute time: : 469ms
+[truss] d=0 n=515 m=35237
+Start time: 2026-05-05 09:52:39
+Vertex queue/removed:   0/ 62 - Edge queue/removed:     0/ 5169
+Execute time: : 973ms
+[truss] d=1 n=453 m=30068
+Start time: 2026-05-05 09:52:40
+Vertex queue/removed:   0/189 - Edge queue/removed:     0/15578
+Execute time: : 3s 960ms
+[truss] d=2 n=264 m=14490
+
+[struction:start] n=264 m=14490 clique_reduced=17 lb=34 ub=43
+Start time: 2026-05-05 09:52:44
+[struction:end] n=542 m=26092 clique_reduced=18 time_s=0.157
+
+Start time: 2026-05-05 09:52:44
+Vertex queue/removed:   0/311 - Edge queue/removed:     0/14688
+Execute time: : 88ms
+[truss] d=0 n=231 m=11404
+Start time: 2026-05-05 09:52:44
+Vertex queue/removed:   0/ 55 - Edge queue/removed:     0/ 3626
+Execute time: : 214ms
+[truss] d=1 n=176 m=7778
+
+[struction:start] n=176 m=7778 clique_reduced=18 lb=34 ub=43
+Start time: 2026-05-05 09:52:44
+[struction:end] n=220 m=9376 clique_reduced=19 time_s=0.036
+
+Start time: 2026-05-05 09:52:44
+Vertex queue/removed:   0/ 63 - Edge queue/removed:    0/2986
+Execute time: : 25ms
+[truss] d=0 n=157 m=6390
+Start time: 2026-05-05 09:52:44
+Vertex queue/removed:   0/157 - Edge queue/removed:    0/6390
+Execute time: : 90ms
+[truss] d=1 n=0 m=0
+
+================== lb: 34 ub: 42 ================== at time: 10m 5s 693ms
+Start time: 2026-05-05 09:52:44
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 25ms
+[truss] d=0 n=125 m=6963
+
+[struction:start] n=125 m=6963 clique_reduced=0 lb=34 ub=42
+Start time: 2026-05-05 09:52:44
+[struction:end] n=129 m=7258 clique_reduced=1 time_s=0.006
+
+Start time: 2026-05-05 09:52:44
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 26ms
+[truss] d=0 n=129 m=7258
+
+[struction:start] n=129 m=7258 clique_reduced=1 lb=34 ub=42
+Start time: 2026-05-05 09:52:44
+[struction:end] n=133 m=7564 clique_reduced=2 time_s=0.007
+
+Start time: 2026-05-05 09:52:44
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 27ms
+[truss] d=0 n=133 m=7564
+
+[struction:start] n=133 m=7564 clique_reduced=2 lb=34 ub=42
+Start time: 2026-05-05 09:52:44
+[struction:end] n=137 m=7891 clique_reduced=3 time_s=0.008
+
+Start time: 2026-05-05 09:52:44
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 28ms
+[truss] d=0 n=137 m=7891
+
+[struction:start] n=137 m=7891 clique_reduced=3 lb=34 ub=42
+Start time: 2026-05-05 09:52:45
+[struction:end] n=147 m=8769 clique_reduced=4 time_s=0.01
+
+Start time: 2026-05-05 09:52:45
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 31ms
+[truss] d=0 n=147 m=8769
+
+[struction:start] n=147 m=8769 clique_reduced=4 lb=34 ub=42
+Start time: 2026-05-05 09:52:45
+[struction:end] n=158 m=9730 clique_reduced=5 time_s=0.013
+
+Start time: 2026-05-05 09:52:45
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 35ms
+[truss] d=0 n=158 m=9730
+
+[struction:start] n=158 m=9730 clique_reduced=5 lb=34 ub=42
+Start time: 2026-05-05 09:52:45
+[struction:end] n=182 m=11840 clique_reduced=6 time_s=0.019
+
+Start time: 2026-05-05 09:52:45
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/    0
+Execute time: : 43ms
+[truss] d=0 n=182 m=11840
+
+[struction:start] n=182 m=11840 clique_reduced=6 lb=34 ub=42
+Start time: 2026-05-05 09:52:45
+[struction:end] n=211 m=14584 clique_reduced=7 time_s=0.031
+
+Start time: 2026-05-05 09:52:45
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/    0
+Execute time: : 56ms
+[truss] d=0 n=211 m=14584
+
+[struction:start] n=211 m=14584 clique_reduced=7 lb=34 ub=42
+Start time: 2026-05-05 09:52:45
+[struction:end] n=260 m=19546 clique_reduced=8 time_s=0.056
+
+Start time: 2026-05-05 09:52:45
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/    6
+Execute time: : 81ms
+[truss] d=0 n=260 m=19540
+
+[struction:start] n=260 m=19540 clique_reduced=8 lb=34 ub=42
+Start time: 2026-05-05 09:52:45
+[struction:end] n=332 m=26764 clique_reduced=9 time_s=0.119
+
+Start time: 2026-05-05 09:52:45
+Vertex queue/removed:   0/  1 - Edge queue/removed:     0/  153
+Execute time: : 120ms
+[truss] d=0 n=331 m=26611
+
+[struction:start] n=331 m=26611 clique_reduced=9 lb=34 ub=42
+Start time: 2026-05-05 09:52:45
+[struction:end] n=474 m=40833 clique_reduced=10 time_s=0.26
+
+Start time: 2026-05-05 09:52:45
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/  304
+Execute time: : 198ms
+[truss] d=0 n=474 m=40529
+Start time: 2026-05-05 09:52:46
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/   63
+Execute time: : 331ms
+[truss] d=1 n=474 m=40466
+
+[struction:start] n=474 m=40466 clique_reduced=10 lb=34 ub=42
+Start time: 2026-05-05 09:52:46
+[struction:end] n=708 m=61908 clique_reduced=11 time_s=0.705
+
+Start time: 2026-05-05 09:52:47
+Vertex queue/removed:   0/ 49 - Edge queue/removed:     0/ 4680
+Execute time: : 343ms
+[truss] d=0 n=659 m=57228
+Start time: 2026-05-05 09:52:47
+Vertex queue/removed:   0/ 15 - Edge queue/removed:     0/ 1255
+Execute time: : 662ms
+[truss] d=1 n=644 m=55973
+Start time: 2026-05-05 09:52:48
+Vertex queue/removed:   0/ 19 - Edge queue/removed:     0/ 1904
+Execute time: : 1s 801ms
+[truss] d=2 n=625 m=54069
+
+[struction:start] n=625 m=54069 clique_reduced=11 lb=34 ub=42
+Start time: 2026-05-05 09:52:49
+[struction:end] n=1374 m=111160 clique_reduced=12 time_s=1.99
+
+Start time: 2026-05-05 09:52:51
+Vertex queue/removed:    0/ 419 - Edge queue/removed:      0/ 24916
+Execute time: : 785ms
+[truss] d=0 n=955 m=86244
+Start time: 2026-05-05 09:52:52
+Vertex queue/removed:   0/ 38 - Edge queue/removed:     0/ 2793
+Execute time: : 1s 592ms
+[truss] d=1 n=917 m=83451
+Start time: 2026-05-05 09:52:54
+Vertex queue/removed:   0/ 63 - Edge queue/removed:     0/ 5049
+Execute time: : 4s 300ms
+[truss] d=2 n=854 m=78402
+
+[struction:start] n=854 m=78402 clique_reduced=12 lb=34 ub=42
+Start time: 2026-05-05 09:52:58
+[struction:end] n=1871 m=165415 clique_reduced=13 time_s=4.172
+
+Start time: 2026-05-05 09:53:02
+Vertex queue/removed:    0/ 553 - Edge queue/removed:      0/ 41645
+Execute time: : 1s 347ms
+[truss] d=0 n=1318 m=123770
+Start time: 2026-05-05 09:53:04
+Vertex queue/removed:    0/  59 - Edge queue/removed:      0/  4980
+Execute time: : 2s 949ms
+[truss] d=1 n=1259 m=118790
+Start time: 2026-05-05 09:53:07
+Vertex queue/removed:    0/ 123 - Edge queue/removed:      0/ 10874
+Execute time: : 7s 531ms
+[truss] d=2 n=1136 m=107916
+
+[struction:start] n=1136 m=107916 clique_reduced=13 lb=34 ub=42
+Start time: 2026-05-05 09:53:14
+[struction:end] n=3072 m=246569 clique_reduced=14 time_s=9.691
+
+Start time: 2026-05-05 09:53:24
+Vertex queue/removed:    0/1544 - Edge queue/removed:      0/ 98522
+Execute time: : 2s 393ms
+[truss] d=0 n=1528 m=148047
+Start time: 2026-05-05 09:53:26
+Vertex queue/removed:    0/ 114 - Edge queue/removed:      0/ 10176
+Execute time: : 5s 231ms
+[truss] d=1 n=1414 m=137871
+Start time: 2026-05-05 09:53:32
+Vertex queue/removed:    0/ 211 - Edge queue/removed:      0/ 20984
+Execute time: : 13s 206ms
+[truss] d=2 n=1203 m=116887
+
+[struction:start] n=1203 m=116887 clique_reduced=14 lb=34 ub=42
+Start time: 2026-05-05 09:53:45
+[struction:end] n=4739 m=348302 clique_reduced=15 time_s=14.702
+
+Start time: 2026-05-05 09:54:00
+Vertex queue/removed:    0/3025 - Edge queue/removed:      0/186180
+Execute time: : 3s 882ms
+[truss] d=0 n=1714 m=162122
+Start time: 2026-05-05 09:54:04
+Vertex queue/removed:    0/ 168 - Edge queue/removed:      0/ 16903
+Execute time: : 7s 911ms
+[truss] d=1 n=1546 m=145219
+Start time: 2026-05-05 09:54:12
+Vertex queue/removed:    0/ 327 - Edge queue/removed:      0/ 33761
+Execute time: : 21s 54ms
+[truss] d=2 n=1219 m=111458
+
+[struction:start] n=1219 m=111458 clique_reduced=15 lb=34 ub=42
+Start time: 2026-05-05 09:54:33
+[struction:end] n=6115 m=354617 clique_reduced=16 time_s=15.476
+
+Start time: 2026-05-05 09:54:48
+Vertex queue/removed:    0/4911 - Edge queue/removed:      0/256725
+Execute time: : 3s 986ms
+[truss] d=0 n=1204 m=97892
+Start time: 2026-05-05 09:54:52
+Vertex queue/removed:    0/ 196 - Edge queue/removed:     0/16397
+Execute time: : 6s 849ms
+[truss] d=1 n=1008 m=81495
+Start time: 2026-05-05 09:54:59
+Vertex queue/removed:    0/ 317 - Edge queue/removed:     0/29599
+Execute time: : 18s 426ms
+[truss] d=2 n=691 m=51896
+
+[struction:start] n=691 m=51896 clique_reduced=16 lb=34 ub=42
+Start time: 2026-05-05 09:55:18
+[struction:end] n=2976 m=151702 clique_reduced=17 time_s=3.21
+
+Start time: 2026-05-05 09:55:21
+Vertex queue/removed:    0/2276 - Edge queue/removed:      0/102322
+Execute time: : 956ms
+[truss] d=0 n=700 m=49380
+Start time: 2026-05-05 09:55:22
+Vertex queue/removed:   0/129 - Edge queue/removed:     0/ 9614
+Execute time: : 1s 951ms
+[truss] d=1 n=571 m=39766
+Start time: 2026-05-05 09:55:24
+Vertex queue/removed:   0/184 - Edge queue/removed:     0/15753
+Execute time: : 5s 171ms
+[truss] d=2 n=387 m=24013
+
+[struction:start] n=387 m=24013 clique_reduced=17 lb=34 ub=42
+Start time: 2026-05-05 09:55:29
+[struction:end] n=1108 m=52912 clique_reduced=18 time_s=0.544
+
+Start time: 2026-05-05 09:55:30
+Vertex queue/removed:    0/ 766 - Edge queue/removed:     0/33902
+Execute time: : 223ms
+[truss] d=0 n=342 m=19010
+Start time: 2026-05-05 09:55:30
+Vertex queue/removed:   0/ 62 - Edge queue/removed:     0/ 4154
+Execute time: : 406ms
+[truss] d=1 n=280 m=14856
+Start time: 2026-05-05 09:55:30
+Vertex queue/removed:   0/144 - Edge queue/removed:     0/ 9639
+Execute time: : 1s 270ms
+[truss] d=2 n=136 m=5217
+
+[struction:start] n=136 m=5217 clique_reduced=18 lb=34 ub=42
+Start time: 2026-05-05 09:55:31
+[struction:end] n=152 m=5781 clique_reduced=19 time_s=0.016
+
+Start time: 2026-05-05 09:55:32
+Vertex queue/removed:   0/ 13 - Edge queue/removed:    0/ 600
+Execute time: : 12ms
+[truss] d=0 n=139 m=5181
+Start time: 2026-05-05 09:55:32
+Vertex queue/removed:   0/  9 - Edge queue/removed:    0/ 474
+Execute time: : 34ms
+[truss] d=1 n=130 m=4707
+
+[struction:start] n=130 m=4707 clique_reduced=19 lb=34 ub=42
+Start time: 2026-05-05 09:55:32
+[struction:end] n=156 m=5013 clique_reduced=20 time_s=0.013
+
+Start time: 2026-05-05 09:55:32
+Vertex queue/removed:   0/156 - Edge queue/removed:    0/5013
+Execute time: : 13ms
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 41 ================== at time: 12m 52s 906ms
+Start time: 2026-05-05 09:55:32
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 25ms
+[truss] d=0 n=125 m=6963
+
+[struction:start] n=125 m=6963 clique_reduced=0 lb=34 ub=41
+Start time: 2026-05-05 09:55:32
+[struction:end] n=129 m=7258 clique_reduced=1 time_s=0.006
+
+Start time: 2026-05-05 09:55:32
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 26ms
+[truss] d=0 n=129 m=7258
+
+[struction:start] n=129 m=7258 clique_reduced=1 lb=34 ub=41
+Start time: 2026-05-05 09:55:32
+[struction:end] n=133 m=7564 clique_reduced=2 time_s=0.007
+
+Start time: 2026-05-05 09:55:32
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 27ms
+[truss] d=0 n=133 m=7564
+
+[struction:start] n=133 m=7564 clique_reduced=2 lb=34 ub=41
+Start time: 2026-05-05 09:55:32
+[struction:end] n=137 m=7891 clique_reduced=3 time_s=0.008
+
+Start time: 2026-05-05 09:55:32
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 28ms
+[truss] d=0 n=137 m=7891
+
+[struction:start] n=137 m=7891 clique_reduced=3 lb=34 ub=41
+Start time: 2026-05-05 09:55:32
+[struction:end] n=147 m=8769 clique_reduced=4 time_s=0.01
+
+Start time: 2026-05-05 09:55:32
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 32ms
+[truss] d=0 n=147 m=8769
+
+[struction:start] n=147 m=8769 clique_reduced=4 lb=34 ub=41
+Start time: 2026-05-05 09:55:32
+[struction:end] n=158 m=9730 clique_reduced=5 time_s=0.013
+
+Start time: 2026-05-05 09:55:32
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 35ms
+[truss] d=0 n=158 m=9730
+
+[struction:start] n=158 m=9730 clique_reduced=5 lb=34 ub=41
+Start time: 2026-05-05 09:55:32
+[struction:end] n=182 m=11840 clique_reduced=6 time_s=0.019
+
+Start time: 2026-05-05 09:55:32
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/    0
+Execute time: : 43ms
+[truss] d=0 n=182 m=11840
+
+[struction:start] n=182 m=11840 clique_reduced=6 lb=34 ub=41
+Start time: 2026-05-05 09:55:32
+[struction:end] n=211 m=14584 clique_reduced=7 time_s=0.032
+
+Start time: 2026-05-05 09:55:32
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/    0
+Execute time: : 56ms
+[truss] d=0 n=211 m=14584
+
+[struction:start] n=211 m=14584 clique_reduced=7 lb=34 ub=41
+Start time: 2026-05-05 09:55:32
+[struction:end] n=260 m=19546 clique_reduced=8 time_s=0.056
+
+Start time: 2026-05-05 09:55:32
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/    5
+Execute time: : 83ms
+[truss] d=0 n=260 m=19541
+
+[struction:start] n=260 m=19541 clique_reduced=8 lb=34 ub=41
+Start time: 2026-05-05 09:55:32
+[struction:end] n=332 m=26767 clique_reduced=9 time_s=0.119
+
+Start time: 2026-05-05 09:55:32
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/   83
+Execute time: : 119ms
+[truss] d=0 n=332 m=26684
+
+[struction:start] n=332 m=26684 clique_reduced=9 lb=34 ub=41
+Start time: 2026-05-05 09:55:32
+[struction:end] n=475 m=40907 clique_reduced=10 time_s=0.261
+
+Start time: 2026-05-05 09:55:33
+Vertex queue/removed:   0/  1 - Edge queue/removed:     0/  278
+Execute time: : 200ms
+[truss] d=0 n=474 m=40629
+Start time: 2026-05-05 09:55:33
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/   50
+Execute time: : 320ms
+[truss] d=1 n=474 m=40579
+
+[struction:start] n=474 m=40579 clique_reduced=10 lb=34 ub=41
+Start time: 2026-05-05 09:55:33
+[struction:end] n=708 m=62157 clique_reduced=11 time_s=0.714
+
+Start time: 2026-05-05 09:55:34
+Vertex queue/removed:   0/ 40 - Edge queue/removed:     0/ 3954
+Execute time: : 344ms
+[truss] d=0 n=668 m=58203
+Start time: 2026-05-05 09:55:34
+Vertex queue/removed:   0/  8 - Edge queue/removed:     0/  759
+Execute time: : 635ms
+[truss] d=1 n=660 m=57444
+Start time: 2026-05-05 09:55:35
+Vertex queue/removed:   0/ 17 - Edge queue/removed:     0/ 1675
+Execute time: : 1s 666ms
+[truss] d=2 n=643 m=55769
+
+[struction:start] n=643 m=55769 clique_reduced=11 lb=34 ub=41
+Start time: 2026-05-05 09:55:37
+[struction:end] n=1427 m=115051 clique_reduced=12 time_s=2.156
+
+Start time: 2026-05-05 09:55:39
+Vertex queue/removed:    0/ 402 - Edge queue/removed:      0/ 23392
+Execute time: : 830ms
+[truss] d=0 n=1025 m=91659
+Start time: 2026-05-05 09:55:40
+Vertex queue/removed:    0/  37 - Edge queue/removed:     0/ 2745
+Execute time: : 1s 689ms
+[truss] d=1 n=988 m=88914
+Start time: 2026-05-05 09:55:41
+Vertex queue/removed:   0/ 71 - Edge queue/removed:     0/ 5311
+Execute time: : 4s 410ms
+[truss] d=2 n=917 m=83603
+
+[struction:start] n=917 m=83603 clique_reduced=12 lb=34 ub=41
+Start time: 2026-05-05 09:55:46
+[struction:end] n=1982 m=174435 clique_reduced=13 time_s=4.946
+
+Start time: 2026-05-05 09:55:51
+Vertex queue/removed:    0/ 523 - Edge queue/removed:      0/ 39476
+Execute time: : 1s 447ms
+[truss] d=0 n=1459 m=134959
+Start time: 2026-05-05 09:55:52
+Vertex queue/removed:    0/  65 - Edge queue/removed:      0/  5164
+Execute time: : 3s 124ms
+[truss] d=1 n=1394 m=129795
+Start time: 2026-05-05 09:55:55
+Vertex queue/removed:    0/ 137 - Edge queue/removed:      0/ 11330
+Execute time: : 7s 645ms
+[truss] d=2 n=1257 m=118465
+
+[struction:start] n=1257 m=118465 clique_reduced=13 lb=34 ub=41
+Start time: 2026-05-05 09:56:03
+[struction:end] n=3455 m=271493 clique_reduced=14 time_s=12.527
+
+Start time: 2026-05-05 09:56:15
+Vertex queue/removed:    0/1729 - Edge queue/removed:      0/105931
+Execute time: : 2s 750ms
+[truss] d=0 n=1726 m=165562
+Start time: 2026-05-05 09:56:18
+Vertex queue/removed:    0/ 102 - Edge queue/removed:      0/  9046
+Execute time: : 5s 769ms
+[truss] d=1 n=1624 m=156516
+Start time: 2026-05-05 09:56:24
+Vertex queue/removed:    0/ 237 - Edge queue/removed:      0/ 22607
+Execute time: : 14s 315ms
+[truss] d=2 n=1387 m=133909
+
+[struction:start] n=1387 m=133909 clique_reduced=14 lb=34 ub=41
+Start time: 2026-05-05 09:56:39
+[struction:end] n=5512 m=396591 clique_reduced=15 time_s=20.854
+
+Start time: 2026-05-05 09:56:59
+Vertex queue/removed:    0/3513 - Edge queue/removed:      0/208948
+Execute time: : 5s 395ms
+[truss] d=0 n=1999 m=187643
+Start time: 2026-05-05 09:57:05
+Vertex queue/removed:    0/ 163 - Edge queue/removed:      0/ 16108
+Execute time: : 10s 867ms
+[truss] d=1 n=1836 m=171535
+Start time: 2026-05-05 09:57:16
+Vertex queue/removed:    0/ 372 - Edge queue/removed:      0/ 37335
+Execute time: : 27s 799ms
+[truss] d=2 n=1464 m=134200
+
+[struction:start] n=1464 m=134200 clique_reduced=15 lb=34 ub=41
+Start time: 2026-05-05 09:57:44
+[struction:end] n=7554 m=433283 clique_reduced=16 time_s=24.875
+
+Start time: 2026-05-05 09:58:09
+Vertex queue/removed:    0/6027 - Edge queue/removed:      0/309804
+Execute time: : 5s 839ms
+[truss] d=0 n=1527 m=123479
+Start time: 2026-05-05 09:58:15
+Vertex queue/removed:    0/ 243 - Edge queue/removed:      0/ 19420
+Execute time: : 9s 815ms
+[truss] d=1 n=1284 m=104059
+Start time: 2026-05-05 09:58:24
+Vertex queue/removed:    0/ 378 - Edge queue/removed:      0/ 34057
+Execute time: : 24s 213ms
+[truss] d=2 n=906 m=70002
+Start time: 2026-05-05 09:58:49
+Vertex queue/removed:   0/364 - Edge queue/removed:     0/31359
+Execute time: : 37s 410ms
+[truss] d=3 n=542 m=38643
+
+[struction:start] n=542 m=38643 clique_reduced=16 lb=34 ub=41
+Start time: 2026-05-05 09:59:26
+[struction:end] n=1864 m=99356 clique_reduced=17 time_s=1.528
+
+Start time: 2026-05-05 09:59:28
+Vertex queue/removed:    0/1210 - Edge queue/removed:     0/55044
+Execute time: : 507ms
+[truss] d=0 n=654 m=44312
+Start time: 2026-05-05 09:59:28
+Vertex queue/removed:   0/ 44 - Edge queue/removed:     0/ 3177
+Execute time: : 885ms
+[truss] d=1 n=610 m=41135
+Start time: 2026-05-05 09:59:29
+Vertex queue/removed:   0/109 - Edge queue/removed:     0/ 8284
+Execute time: : 2s 492ms
+[truss] d=2 n=501 m=32851
+
+[struction:start] n=501 m=32851 clique_reduced=17 lb=34 ub=41
+Start time: 2026-05-05 09:59:32
+[struction:end] n=1349 m=76488 clique_reduced=18 time_s=1.094
+
+Start time: 2026-05-05 09:59:33
+Vertex queue/removed:    0/ 752 - Edge queue/removed:     0/37449
+Execute time: : 360ms
+[truss] d=0 n=597 m=39039
+Start time: 2026-05-05 09:59:33
+Vertex queue/removed:   0/ 79 - Edge queue/removed:     0/ 5786
+Execute time: : 821ms
+[truss] d=1 n=518 m=33253
+Start time: 2026-05-05 09:59:34
+Vertex queue/removed:   0/218 - Edge queue/removed:     0/17238
+Execute time: : 3s 278ms
+[truss] d=2 n=300 m=16015
+
+[struction:start] n=300 m=16015 clique_reduced=18 lb=34 ub=41
+Start time: 2026-05-05 09:59:37
+[struction:end] n=513 m=23409 clique_reduced=19 time_s=0.185
+
+Start time: 2026-05-05 09:59:37
+Vertex queue/removed:   0/260 - Edge queue/removed:     0/11131
+Execute time: : 70ms
+[truss] d=0 n=253 m=12278
+Start time: 2026-05-05 09:59:37
+Vertex queue/removed:   0/ 33 - Edge queue/removed:     0/ 2255
+Execute time: : 204ms
+[truss] d=1 n=220 m=10023
+
+[struction:start] n=220 m=10023 clique_reduced=19 lb=34 ub=41
+Start time: 2026-05-05 09:59:38
+[struction:end] n=456 m=17683 clique_reduced=20 time_s=0.093
+
+Start time: 2026-05-05 09:59:38
+Vertex queue/removed:   0/351 - Edge queue/removed:     0/14473
+Execute time: : 74ms
+[truss] d=0 n=105 m=3210
+Start time: 2026-05-05 09:59:38
+Vertex queue/removed:   0/105 - Edge queue/removed:    0/3210
+Execute time: : 24ms
+[truss] d=1 n=0 m=0
+
+================== lb: 34 ub: 40 ================== at time: 16m 59s 105ms
+Start time: 2026-05-05 09:59:38
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 25ms
+[truss] d=0 n=125 m=6963
+
+[struction:start] n=125 m=6963 clique_reduced=0 lb=34 ub=40
+Start time: 2026-05-05 09:59:38
+[struction:end] n=129 m=7258 clique_reduced=1 time_s=0.006
+
+Start time: 2026-05-05 09:59:38
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 26ms
+[truss] d=0 n=129 m=7258
+
+[struction:start] n=129 m=7258 clique_reduced=1 lb=34 ub=40
+Start time: 2026-05-05 09:59:38
+[struction:end] n=133 m=7564 clique_reduced=2 time_s=0.007
+
+Start time: 2026-05-05 09:59:38
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 27ms
+[truss] d=0 n=133 m=7564
+
+[struction:start] n=133 m=7564 clique_reduced=2 lb=34 ub=40
+Start time: 2026-05-05 09:59:38
+[struction:end] n=137 m=7891 clique_reduced=3 time_s=0.008
+
+Start time: 2026-05-05 09:59:38
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 28ms
+[truss] d=0 n=137 m=7891
+
+[struction:start] n=137 m=7891 clique_reduced=3 lb=34 ub=40
+Start time: 2026-05-05 09:59:38
+[struction:end] n=147 m=8769 clique_reduced=4 time_s=0.01
+
+Start time: 2026-05-05 09:59:38
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 33ms
+[truss] d=0 n=147 m=8769
+
+[struction:start] n=147 m=8769 clique_reduced=4 lb=34 ub=40
+Start time: 2026-05-05 09:59:38
+[struction:end] n=158 m=9730 clique_reduced=5 time_s=0.013
+
+Start time: 2026-05-05 09:59:38
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 35ms
+[truss] d=0 n=158 m=9730
+
+[struction:start] n=158 m=9730 clique_reduced=5 lb=34 ub=40
+Start time: 2026-05-05 09:59:38
+[struction:end] n=182 m=11840 clique_reduced=6 time_s=0.019
+
+Start time: 2026-05-05 09:59:38
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/    0
+Execute time: : 43ms
+[truss] d=0 n=182 m=11840
+
+[struction:start] n=182 m=11840 clique_reduced=6 lb=34 ub=40
+Start time: 2026-05-05 09:59:38
+[struction:end] n=211 m=14584 clique_reduced=7 time_s=0.031
+
+Start time: 2026-05-05 09:59:38
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/    0
+Execute time: : 56ms
+[truss] d=0 n=211 m=14584
+
+[struction:start] n=211 m=14584 clique_reduced=7 lb=34 ub=40
+Start time: 2026-05-05 09:59:38
+[struction:end] n=260 m=19546 clique_reduced=8 time_s=0.056
+
+Start time: 2026-05-05 09:59:38
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/    3
+Execute time: : 80ms
+[truss] d=0 n=260 m=19543
+
+[struction:start] n=260 m=19543 clique_reduced=8 lb=34 ub=40
+Start time: 2026-05-05 09:59:38
+[struction:end] n=332 m=26773 clique_reduced=9 time_s=0.119
+
+Start time: 2026-05-05 09:59:38
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/   61
+Execute time: : 119ms
+[truss] d=0 n=332 m=26712
+
+[struction:start] n=332 m=26712 clique_reduced=9 lb=34 ub=40
+Start time: 2026-05-05 09:59:39
+[struction:end] n=475 m=40935 clique_reduced=10 time_s=0.262
+
+Start time: 2026-05-05 09:59:39
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/  169
+Execute time: : 197ms
+[truss] d=0 n=475 m=40766
+Start time: 2026-05-05 09:59:39
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/   44
+Execute time: : 308ms
+[truss] d=1 n=475 m=40722
+
+[struction:start] n=475 m=40722 clique_reduced=10 lb=34 ub=40
+Start time: 2026-05-05 09:59:39
+[struction:end] n=709 m=62401 clique_reduced=11 time_s=0.719
+
+Start time: 2026-05-05 09:59:40
+Vertex queue/removed:   0/ 32 - Edge queue/removed:     0/ 3219
+Execute time: : 342ms
+[truss] d=0 n=677 m=59182
+Start time: 2026-05-05 09:59:40
+Vertex queue/removed:   0/  5 - Edge queue/removed:     0/  581
+Execute time: : 614ms
+[truss] d=1 n=672 m=58601
+Start time: 2026-05-05 09:59:41
+Vertex queue/removed:   0/ 16 - Edge queue/removed:     0/ 1514
+Execute time: : 1s 517ms
+[truss] d=2 n=656 m=57087
+
+[struction:start] n=656 m=57087 clique_reduced=11 lb=34 ub=40
+Start time: 2026-05-05 09:59:43
+[struction:end] n=1484 m=118626 clique_reduced=12 time_s=2.305
+
+Start time: 2026-05-05 09:59:45
+Vertex queue/removed:    0/ 403 - Edge queue/removed:      0/ 22391
+Execute time: : 847ms
+[truss] d=0 n=1081 m=96235
+Start time: 2026-05-05 09:59:46
+Vertex queue/removed:    0/  26 - Edge queue/removed:     0/ 2164
+Execute time: : 1s 634ms
+[truss] d=1 n=1055 m=94071
+Start time: 2026-05-05 09:59:47
+Vertex queue/removed:    0/  70 - Edge queue/removed:     0/ 5117
+Execute time: : 4s 219ms
+[truss] d=2 n=985 m=88954
+
+[struction:start] n=985 m=88954 clique_reduced=12 lb=34 ub=40
+Start time: 2026-05-05 09:59:52
+[struction:end] n=2086 m=183395 clique_reduced=13 time_s=5.872
+
+Start time: 2026-05-05 09:59:58
+Vertex queue/removed:    0/ 506 - Edge queue/removed:      0/ 38248
+Execute time: : 1s 580ms
+[truss] d=0 n=1580 m=145147
+Start time: 2026-05-05 09:59:59
+Vertex queue/removed:    0/  52 - Edge queue/removed:      0/  4416
+Execute time: : 3s 366ms
+[truss] d=1 n=1528 m=140731
+Start time: 2026-05-05 10:00:03
+Vertex queue/removed:    0/ 129 - Edge queue/removed:      0/ 10741
+Execute time: : 7s 916ms
+[truss] d=2 n=1399 m=129990
+
+[struction:start] n=1399 m=129990 clique_reduced=13 lb=34 ub=40
+Start time: 2026-05-05 10:00:11
+[struction:end] n=3895 m=297891 clique_reduced=14 time_s=16.505
+
+Start time: 2026-05-05 10:00:27
+Vertex queue/removed:    0/1945 - Edge queue/removed:      0/113352
+Execute time: : 3s 143ms
+[truss] d=0 n=1950 m=184539
+Start time: 2026-05-05 10:00:30
+Vertex queue/removed:    0/  91 - Edge queue/removed:      0/  8440
+Execute time: : 6s 448ms
+[truss] d=1 n=1859 m=176099
+Start time: 2026-05-05 10:00:37
+Vertex queue/removed:    0/ 251 - Edge queue/removed:      0/ 22910
+Execute time: : 15s 565ms
+[truss] d=2 n=1608 m=153189
+Start time: 2026-05-05 10:00:52
+Vertex queue/removed:    0/ 308 - Edge queue/removed:      0/ 30218
+Execute time: : 30s 778ms
+[truss] d=3 n=1300 m=122971
+
+[struction:start] n=1300 m=122971 clique_reduced=14 lb=34 ub=40
+Start time: 2026-05-05 10:01:23
+[struction:end] n=4927 m=356305 clique_reduced=15 time_s=17.144
+
+Start time: 2026-05-05 10:01:40
+Vertex queue/removed:    0/2821 - Edge queue/removed:      0/162638
+Execute time: : 3s 965ms
+[truss] d=0 n=2106 m=193667
+Start time: 2026-05-05 10:01:44
+Vertex queue/removed:    0/ 113 - Edge queue/removed:      0/ 11229
+Execute time: : 7s 550ms
+[truss] d=1 n=1993 m=182438
+Start time: 2026-05-05 10:01:52
+Vertex queue/removed:    0/ 240 - Edge queue/removed:      0/ 23826
+Execute time: : 18s 695ms
+[truss] d=2 n=1753 m=158612
+
+[struction:start] n=1753 m=158612 clique_reduced=15 lb=34 ub=40
+Start time: 2026-05-05 10:02:11
+[struction:end] n=9322 m=518861 clique_reduced=16 time_s=39.296
+
+Start time: 2026-05-05 10:02:50
+Vertex queue/removed:    0/7400 - Edge queue/removed:      0/365641
+Execute time: : 7s 775ms
+[truss] d=0 n=1922 m=153220
+Start time: 2026-05-05 10:02:58
+Vertex queue/removed:    0/ 260 - Edge queue/removed:      0/ 20976
+Execute time: : 11s 659ms
+[truss] d=1 n=1662 m=132244
+Start time: 2026-05-05 10:03:10
+Vertex queue/removed:    0/ 473 - Edge queue/removed:      0/ 39275
+Execute time: : 27s 229ms
+[truss] d=2 n=1189 m=92969
+Start time: 2026-05-05 10:03:37
+Vertex queue/removed:    0/ 429 - Edge queue/removed:     0/37810
+Execute time: : 50s 787ms
+[truss] d=3 n=760 m=55159
+
+[struction:start] n=760 m=55159 clique_reduced=16 lb=34 ub=40
+Start time: 2026-05-05 10:04:28
+[struction:end] n=3259 m=160527 clique_reduced=17 time_s=4.007
+
+Start time: 2026-05-05 10:04:32
+Vertex queue/removed:    0/2319 - Edge queue/removed:      0/ 96661
+Execute time: : 1s 44ms
+[truss] d=0 n=940 m=63866
+Start time: 2026-05-05 10:04:33
+Vertex queue/removed:   0/ 85 - Edge queue/removed:     0/ 5540
+Execute time: : 1s 742ms
+[truss] d=1 n=855 m=58326
+Start time: 2026-05-05 10:04:35
+Vertex queue/removed:   0/152 - Edge queue/removed:     0/10867
+Execute time: : 4s 345ms
+[truss] d=2 n=703 m=47459
+
+[struction:start] n=703 m=47459 clique_reduced=17 lb=34 ub=40
+Start time: 2026-05-05 10:04:39
+[struction:end] n=2011 m=112506 clique_reduced=18 time_s=2.647
+
+Start time: 2026-05-05 10:04:42
+Vertex queue/removed:    0/1199 - Edge queue/removed:      0/ 57197
+Execute time: : 587ms
+[truss] d=0 n=812 m=55309
+Start time: 2026-05-05 10:04:42
+Vertex queue/removed:   0/104 - Edge queue/removed:     0/ 7815
+Execute time: : 1s 351ms
+[truss] d=1 n=708 m=47494
+Start time: 2026-05-05 10:04:44
+Vertex queue/removed:   0/241 - Edge queue/removed:     0/19158
+Execute time: : 3s 958ms
+[truss] d=2 n=467 m=28336
+
+[struction:start] n=467 m=28336 clique_reduced=18 lb=34 ub=40
+Start time: 2026-05-05 10:04:48
+[struction:end] n=1320 m=58101 clique_reduced=19 time_s=0.774
+
+Start time: 2026-05-05 10:04:48
+Vertex queue/removed:    0/ 929 - Edge queue/removed:     0/36787
+Execute time: : 232ms
+[truss] d=0 n=391 m=21314
+Start time: 2026-05-05 10:04:49
+Vertex queue/removed:   0/ 91 - Edge queue/removed:     0/ 5649
+Execute time: : 509ms
+[truss] d=1 n=300 m=15665
+Start time: 2026-05-05 10:04:49
+Vertex queue/removed:   0/115 - Edge queue/removed:     0/ 8166
+Execute time: : 1s 214ms
+[truss] d=2 n=185 m=7499
+
+[struction:start] n=185 m=7499 clique_reduced=19 lb=34 ub=40
+Start time: 2026-05-05 10:04:50
+[struction:end] n=293 m=10829 clique_reduced=20 time_s=0.047
+
+Start time: 2026-05-05 10:04:51
+Vertex queue/removed:   0/131 - Edge queue/removed:     0/ 5000
+Execute time: : 28ms
+[truss] d=0 n=162 m=5829
+Start time: 2026-05-05 10:04:51
+Vertex queue/removed:   0/162 - Edge queue/removed:    0/5829
+Execute time: : 136ms
+[truss] d=1 n=0 m=0
+
+================== lb: 34 ub: 39 ================== at time: 22m 12s 1ms
+Start time: 2026-05-05 10:04:51
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 25ms
+[truss] d=0 n=125 m=6963
+
+[struction:start] n=125 m=6963 clique_reduced=0 lb=34 ub=39
+Start time: 2026-05-05 10:04:51
+[struction:end] n=129 m=7258 clique_reduced=1 time_s=0.006
+
+Start time: 2026-05-05 10:04:51
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 26ms
+[truss] d=0 n=129 m=7258
+
+[struction:start] n=129 m=7258 clique_reduced=1 lb=34 ub=39
+Start time: 2026-05-05 10:04:51
+[struction:end] n=133 m=7564 clique_reduced=2 time_s=0.007
+
+Start time: 2026-05-05 10:04:51
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 27ms
+[truss] d=0 n=133 m=7564
+
+[struction:start] n=133 m=7564 clique_reduced=2 lb=34 ub=39
+Start time: 2026-05-05 10:04:51
+[struction:end] n=137 m=7891 clique_reduced=3 time_s=0.008
+
+Start time: 2026-05-05 10:04:51
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 28ms
+[truss] d=0 n=137 m=7891
+
+[struction:start] n=137 m=7891 clique_reduced=3 lb=34 ub=39
+Start time: 2026-05-05 10:04:51
+[struction:end] n=147 m=8769 clique_reduced=4 time_s=0.01
+
+Start time: 2026-05-05 10:04:51
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 31ms
+[truss] d=0 n=147 m=8769
+
+[struction:start] n=147 m=8769 clique_reduced=4 lb=34 ub=39
+Start time: 2026-05-05 10:04:51
+[struction:end] n=158 m=9730 clique_reduced=5 time_s=0.013
+
+Start time: 2026-05-05 10:04:51
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 35ms
+[truss] d=0 n=158 m=9730
+
+[struction:start] n=158 m=9730 clique_reduced=5 lb=34 ub=39
+Start time: 2026-05-05 10:04:51
+[struction:end] n=182 m=11840 clique_reduced=6 time_s=0.019
+
+Start time: 2026-05-05 10:04:51
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/    0
+Execute time: : 43ms
+[truss] d=0 n=182 m=11840
+
+[struction:start] n=182 m=11840 clique_reduced=6 lb=34 ub=39
+Start time: 2026-05-05 10:04:51
+[struction:end] n=211 m=14584 clique_reduced=7 time_s=0.032
+
+Start time: 2026-05-05 10:04:51
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/    0
+Execute time: : 56ms
+[truss] d=0 n=211 m=14584
+
+[struction:start] n=211 m=14584 clique_reduced=7 lb=34 ub=39
+Start time: 2026-05-05 10:04:51
+[struction:end] n=260 m=19546 clique_reduced=8 time_s=0.056
+
+Start time: 2026-05-05 10:04:51
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/    2
+Execute time: : 81ms
+[truss] d=0 n=260 m=19544
+
+[struction:start] n=260 m=19544 clique_reduced=8 lb=34 ub=39
+Start time: 2026-05-05 10:04:51
+[struction:end] n=332 m=26774 clique_reduced=9 time_s=0.119
+
+Start time: 2026-05-05 10:04:51
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/   38
+Execute time: : 120ms
+[truss] d=0 n=332 m=26736
+
+[struction:start] n=332 m=26736 clique_reduced=9 lb=34 ub=39
+Start time: 2026-05-05 10:04:51
+[struction:end] n=475 m=40959 clique_reduced=10 time_s=0.262
+
+Start time: 2026-05-05 10:04:52
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/  122
+Execute time: : 198ms
+[truss] d=0 n=475 m=40837
+Start time: 2026-05-05 10:04:52
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/   33
+Execute time: : 303ms
+[truss] d=1 n=475 m=40804
+
+[struction:start] n=475 m=40804 clique_reduced=10 lb=34 ub=39
+Start time: 2026-05-05 10:04:52
+[struction:end] n=709 m=62533 clique_reduced=11 time_s=0.721
+
+Start time: 2026-05-05 10:04:53
+Vertex queue/removed:   0/ 23 - Edge queue/removed:     0/ 2444
+Execute time: : 343ms
+[truss] d=0 n=686 m=60089
+Start time: 2026-05-05 10:04:53
+Vertex queue/removed:   0/  3 - Edge queue/removed:     0/  426
+Execute time: : 590ms
+[truss] d=1 n=683 m=59663
+Start time: 2026-05-05 10:04:54
+Vertex queue/removed:   0/ 13 - Edge queue/removed:     0/ 1230
+Execute time: : 1s 374ms
+[truss] d=2 n=670 m=58433
+
+[struction:start] n=670 m=58433 clique_reduced=11 lb=34 ub=39
+Start time: 2026-05-05 10:04:55
+[struction:end] n=1542 m=122081 clique_reduced=12 time_s=2.462
+
+Start time: 2026-05-05 10:04:58
+Vertex queue/removed:    0/ 385 - Edge queue/removed:      0/ 20594
+Execute time: : 898ms
+[truss] d=0 n=1157 m=101487
+Start time: 2026-05-05 10:04:59
+Vertex queue/removed:    0/  40 - Edge queue/removed:      0/  2557
+Execute time: : 1s 701ms
+[truss] d=1 n=1117 m=98930
+Start time: 2026-05-05 10:05:00
+Vertex queue/removed:    0/  54 - Edge queue/removed:     0/ 4149
+Execute time: : 4s 173ms
+[truss] d=2 n=1063 m=94781
+
+[struction:start] n=1063 m=94781 clique_reduced=12 lb=34 ub=39
+Start time: 2026-05-05 10:05:05
+[struction:end] n=2205 m=192740 clique_reduced=13 time_s=7.002
+
+Start time: 2026-05-05 10:05:12
+Vertex queue/removed:    0/ 486 - Edge queue/removed:      0/ 36494
+Execute time: : 1s 712ms
+[truss] d=0 n=1719 m=156246
+Start time: 2026-05-05 10:05:13
+Vertex queue/removed:    0/  53 - Edge queue/removed:      0/  4360
+Execute time: : 3s 578ms
+[truss] d=1 n=1666 m=151886
+Start time: 2026-05-05 10:05:17
+Vertex queue/removed:    0/ 115 - Edge queue/removed:      0/  9847
+Execute time: : 8s 154ms
+[truss] d=2 n=1551 m=142039
+
+[struction:start] n=1551 m=142039 clique_reduced=13 lb=34 ub=39
+Start time: 2026-05-05 10:05:25
+[struction:end] n=4326 m=324035 clique_reduced=14 time_s=21.372
+
+Start time: 2026-05-05 10:05:47
+Vertex queue/removed:    0/2110 - Edge queue/removed:      0/118607
+Execute time: : 3s 543ms
+[truss] d=0 n=2216 m=205428
+Start time: 2026-05-05 10:05:50
+Vertex queue/removed:    0/ 115 - Edge queue/removed:      0/  9466
+Execute time: : 7s 43ms
+[truss] d=1 n=2101 m=195962
+Start time: 2026-05-05 10:05:57
+Vertex queue/removed:    0/ 244 - Edge queue/removed:      0/ 21737
+Execute time: : 16s 146ms
+[truss] d=2 n=1857 m=174225
+Start time: 2026-05-05 10:06:14
+Vertex queue/removed:    0/ 336 - Edge queue/removed:      0/ 31779
+Execute time: : 33s 92ms
+[truss] d=3 n=1521 m=142446
+
+[struction:start] n=1521 m=142446 clique_reduced=14 lb=34 ub=39
+Start time: 2026-05-05 10:06:47
+[struction:end] n=5723 m=406200 clique_reduced=15 time_s=25.006
+
+Start time: 2026-05-05 10:07:12
+Vertex queue/removed:    0/3190 - Edge queue/removed:      0/178047
+Execute time: : 5s 590ms
+[truss] d=0 n=2533 m=228153
+Start time: 2026-05-05 10:07:17
+Vertex queue/removed:    0/ 183 - Edge queue/removed:      0/ 15127
+Execute time: : 10s 542ms
+[truss] d=1 n=2350 m=213026
+Start time: 2026-05-05 10:07:28
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-05-05 10:07:39

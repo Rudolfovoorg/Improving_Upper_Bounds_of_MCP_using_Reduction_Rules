@@ -1,0 +1,53 @@
+******************** Computing graph: 1tc.16.txt
+Start time: 2026-05-05 09:36:18
+================== lb: 8 ub: 14 ================== at time: 
+[struction:start] n=16 m=98 clique_reduced=0 lb=8 ub=14
+Start time: 2026-05-05 09:36:18
+Start time: 2026-05-05 09:36:18
+Start time: 2026-05-05 09:36:18
+Start time: 2026-05-05 09:36:18
+Start time: 2026-05-05 09:36:18
+Start time: 2026-05-05 09:36:18
+Start time: 2026-05-05 09:36:18
+[struction:end] n=1 m=0 clique_reduced=7 time_s=0
+
+================== lb: 8 ub: 14 ================== at time: 
+Start time: 2026-05-05 09:36:18
+Vertex queue/removed: 0/1 - Edge queue/removed: 0/0
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 8 ub: 13 ================== at time: 
+Start time: 2026-05-05 09:36:18
+Vertex queue/removed: 0/1 - Edge queue/removed: 0/0
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 8 ub: 12 ================== at time: 
+Start time: 2026-05-05 09:36:18
+Vertex queue/removed: 0/1 - Edge queue/removed: 0/0
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 8 ub: 11 ================== at time: 
+Start time: 2026-05-05 09:36:18
+Vertex queue/removed: 0/1 - Edge queue/removed: 0/0
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 8 ub: 10 ================== at time: 
+Start time: 2026-05-05 09:36:18
+Vertex queue/removed: 0/1 - Edge queue/removed: 0/0
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 8 ub: 9 ================== at time: 
+Start time: 2026-05-05 09:36:18
+Vertex queue/removed: 0/0 - Edge queue/removed: 0/0
+Execute time: : 
+[truss] d=0 n=1 m=0
+
+================== lb: 8 ub: 8 ================== at time: 
+Clique number: 8
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 

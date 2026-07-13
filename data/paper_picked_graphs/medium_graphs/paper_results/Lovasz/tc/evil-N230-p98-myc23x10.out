@@ -1,0 +1,11 @@
+******************** Computing graph: evil-N230-p98-myc23x10.txt
+Start time: 2026-05-31 09:42:43
+-------------->Current upperbound is: 25 at d: 0 (lowerbound: 20) at time: 938ms
+Start time: 2026-05-31 09:42:44
+Vertex queue/removed:   0/230 - Edge queue/removed:     0/24072
+Execute time: : 32s 232ms
+-------------->Current upperbound is: 24 at d: 0 (lowerbound: 20) at time: 33s 171ms
+Start time: 2026-05-31 09:43:17
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-05-31 10:07:43

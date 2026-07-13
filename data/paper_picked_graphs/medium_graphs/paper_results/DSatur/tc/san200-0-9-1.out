@@ -1,0 +1,18 @@
+******************** Computing graph: san200-0-9-1.txt
+Start time: 2026-05-30 17:01:22
+-------------->Current upperbound is: 73 at d: 0 (lowerbound: 70) at time: 
+Start time: 2026-05-30 17:01:22
+Vertex queue/removed:   0/200 - Edge queue/removed:     0/17910
+Execute time: : 38ms
+-------------->Current upperbound is: 72 at d: 0 (lowerbound: 70) at time: 39ms
+Start time: 2026-05-30 17:01:22
+Vertex queue/removed:   0/200 - Edge queue/removed:     0/17910
+Execute time: : 38ms
+-------------->Current upperbound is: 71 at d: 0 (lowerbound: 70) at time: 77ms
+Start time: 2026-05-30 17:01:22
+Vertex queue/removed:   0/200 - Edge queue/removed:     0/17910
+Execute time: : 37ms
+-------------->Current upperbound is: 70 at d: 0 (lowerbound: 70) at time: 115ms
+Clique number: 70
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 115ms

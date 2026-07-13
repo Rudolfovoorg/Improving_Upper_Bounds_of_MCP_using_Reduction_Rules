@@ -1,0 +1,15 @@
+******************** Computing graph: evil-N180-p98-chv12x15.txt
+Start time: 2026-05-31 06:43:27
+-------------->Current upperbound is: 36 at d: 0 (lowerbound: 30) at time: 226ms
+Start time: 2026-05-31 06:43:27
+Vertex queue/removed:   0/180 - Edge queue/removed:     0/15166
+Execute time: : 6s 295ms
+-------------->Current upperbound is: 35 at d: 0 (lowerbound: 30) at time: 6s 522ms
+Start time: 2026-05-31 06:43:34
+Vertex queue/removed:   0/180 - Edge queue/removed:     0/15166
+Execute time: : 3m 45s 696ms
+-------------->Current upperbound is: 34 at d: 0 (lowerbound: 30) at time: 3m 52s 219ms
+Start time: 2026-05-31 06:47:19
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-05-31 07:08:27

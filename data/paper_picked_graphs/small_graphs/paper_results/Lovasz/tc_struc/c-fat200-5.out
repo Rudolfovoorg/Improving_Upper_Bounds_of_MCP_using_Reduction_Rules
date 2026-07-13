@@ -1,0 +1,23 @@
+******************** Computing graph: c-fat200-5.txt
+Start time: 2026-06-01 02:17:28
+================== lb: 58 ub: 60 ================== at time: 17s 34ms
+[struction:start] n=200 m=8473 clique_reduced=0 lb=58 ub=60
+Start time: 2026-06-01 02:17:45
+[struction:end] n=200 m=8473 clique_reduced=0 time_s=0.021
+
+================== lb: 58 ub: 60 ================== at time: 17s 56ms
+Start time: 2026-06-01 02:17:45
+Vertex queue/removed:   0/200 - Edge queue/removed:    0/8473
+Execute time: : 1s 366ms
+[truss] d=0 n=0 m=0
+
+================== lb: 58 ub: 59 ================== at time: 18s 422ms
+Start time: 2026-06-01 02:17:47
+Vertex queue/removed:   0/200 - Edge queue/removed:    0/8473
+Execute time: : 1s 365ms
+[truss] d=0 n=0 m=0
+
+================== lb: 58 ub: 58 ================== at time: 19s 788ms
+Clique number: 58
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 19s 788ms

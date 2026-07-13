@@ -1,0 +1,50 @@
+******************** Computing graph: evil-N220-p98-myc11x20.txt
+Start time: 2026-05-31 16:30:26
+================== lb: 40 ub: 47 ================== at time: 356ms
+[struction:start] n=220 m=22960 clique_reduced=0 lb=40 ub=47
+Start time: 2026-05-31 16:30:26
+Start time: 2026-05-31 16:30:26
+Start time: 2026-05-31 16:30:26
+Start time: 2026-05-31 16:30:26
+Start time: 2026-05-31 16:30:26
+Start time: 2026-05-31 16:30:26
+Start time: 2026-05-31 16:30:26
+Start time: 2026-05-31 16:30:26
+Start time: 2026-05-31 16:30:26
+Start time: 2026-05-31 16:30:26
+Start time: 2026-05-31 16:30:26
+Start time: 2026-05-31 16:30:26
+Start time: 2026-05-31 16:30:26
+Start time: 2026-05-31 16:30:26
+Start time: 2026-05-31 16:30:26
+[struction:end] n=226 m=22732 clique_reduced=14 time_s=0.32
+
+================== lb: 40 ub: 47 ================== at time: 677ms
+Start time: 2026-05-31 16:30:26
+Vertex queue/removed:   0/226 - Edge queue/removed:     0/22732
+Execute time: : 22s 956ms
+[truss] d=0 n=0 m=0
+
+================== lb: 40 ub: 46 ================== at time: 23s 634ms
+Start time: 2026-05-31 16:30:49
+Vertex queue/removed:   0/226 - Edge queue/removed:     0/22732
+Execute time: : 22s 930ms
+[truss] d=0 n=0 m=0
+
+================== lb: 40 ub: 45 ================== at time: 46s 565ms
+Start time: 2026-05-31 16:31:12
+Vertex queue/removed:   0/226 - Edge queue/removed:     0/22732
+Execute time: : 22s 916ms
+[truss] d=0 n=0 m=0
+
+================== lb: 40 ub: 44 ================== at time: 1m 9s 482ms
+Start time: 2026-05-31 16:31:35
+Vertex queue/removed:   0/226 - Edge queue/removed:     0/22732
+Execute time: : 1m 1s 284ms
+[truss] d=0 n=0 m=0
+
+================== lb: 40 ub: 43 ================== at time: 2m 10s 767ms
+Start time: 2026-05-31 16:32:36
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-05-31 16:55:26

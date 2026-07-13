@@ -1,0 +1,24 @@
+******************** Computing graph: evil-N138-p98-myc23x6.txt
+Start time: 2026-06-01 01:52:28
+================== lb: 12 ub: 15 ================== at time: 240ms
+[struction:start] n=138 m=8211 clique_reduced=0 lb=12 ub=15
+Start time: 2026-06-01 01:52:28
+[struction:end] n=138 m=8211 clique_reduced=0 time_s=0.007
+
+================== lb: 12 ub: 15 ================== at time: 248ms
+Start time: 2026-06-01 01:52:28
+Vertex queue/removed:   0/138 - Edge queue/removed:    0/8211
+Execute time: : 3s 629ms
+[truss] d=0 n=0 m=0
+
+================== lb: 12 ub: 14 ================== at time: 3s 877ms
+Start time: 2026-06-01 01:52:32
+Vertex queue/removed:   0/138 - Edge queue/removed:    0/8211
+Execute time: : 19m 3s 410ms
+[truss] d=0 n=0 m=0
+
+================== lb: 12 ub: 13 ================== at time: 19m 7s 289ms
+Start time: 2026-06-01 02:11:35
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-06-01 02:17:28

@@ -1,0 +1,56 @@
+******************** Computing graph: evil-N300-p98-myc5x60.txt
+Start time: 2026-05-31 20:47:50
+================== lb: 120 ub: 122 ================== at time: 682ms
+[struction:start] n=300 m=43817 clique_reduced=0 lb=120 ub=122
+Start time: 2026-05-31 20:47:51
+Start time: 2026-05-31 20:47:51
+Start time: 2026-05-31 20:47:51
+Start time: 2026-05-31 20:47:51
+Start time: 2026-05-31 20:47:51
+Start time: 2026-05-31 20:47:51
+Start time: 2026-05-31 20:47:51
+Start time: 2026-05-31 20:47:51
+Start time: 2026-05-31 20:47:51
+Start time: 2026-05-31 20:47:51
+Start time: 2026-05-31 20:47:51
+Start time: 2026-05-31 20:47:51
+Start time: 2026-05-31 20:47:51
+Start time: 2026-05-31 20:47:51
+Start time: 2026-05-31 20:47:51
+Start time: 2026-05-31 20:47:51
+Start time: 2026-05-31 20:47:51
+Start time: 2026-05-31 20:47:51
+Start time: 2026-05-31 20:47:51
+Start time: 2026-05-31 20:47:51
+Start time: 2026-05-31 20:47:51
+Start time: 2026-05-31 20:47:51
+Start time: 2026-05-31 20:47:51
+Start time: 2026-05-31 20:47:51
+Start time: 2026-05-31 20:47:51
+Start time: 2026-05-31 20:47:51
+Start time: 2026-05-31 20:47:52
+Start time: 2026-05-31 20:47:52
+Start time: 2026-05-31 20:47:52
+Start time: 2026-05-31 20:47:52
+Start time: 2026-05-31 20:47:52
+Start time: 2026-05-31 20:47:52
+Start time: 2026-05-31 20:47:52
+Start time: 2026-05-31 20:47:52
+[struction:end] n=306 m=43344 clique_reduced=33 time_s=1.437
+
+================== lb: 120 ub: 122 ================== at time: 2s 119ms
+Start time: 2026-05-31 20:47:52
+Vertex queue/removed:   0/306 - Edge queue/removed:     0/43344
+Execute time: : 1m 10s 10ms
+[truss] d=0 n=0 m=0
+
+================== lb: 120 ub: 121 ================== at time: 1m 12s 130ms
+Start time: 2026-05-31 20:49:02
+Vertex queue/removed:   0/306 - Edge queue/removed:     0/43344
+Execute time: : 1m 10s 121ms
+[truss] d=0 n=0 m=0
+
+================== lb: 120 ub: 120 ================== at time: 2m 22s 252ms
+Clique number: 120
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 2m 22s 252ms

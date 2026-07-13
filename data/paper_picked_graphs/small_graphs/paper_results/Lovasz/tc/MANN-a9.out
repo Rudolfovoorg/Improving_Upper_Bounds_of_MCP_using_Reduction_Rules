@@ -1,0 +1,10 @@
+******************** Computing graph: MANN-a9.txt
+Start time: 2026-05-31 21:16:52
+-------------->Current upperbound is: 17 at d: 0 (lowerbound: 16) at time: 10ms
+Start time: 2026-05-31 21:16:52
+Vertex queue/removed:  0/45 - Edge queue/removed:   0/918
+Execute time: : 696ms
+-------------->Current upperbound is: 16 at d: 0 (lowerbound: 16) at time: 707ms
+Clique number: 16
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 707ms

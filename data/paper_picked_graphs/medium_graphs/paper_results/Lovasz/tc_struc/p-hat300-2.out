@@ -1,0 +1,17 @@
+******************** Computing graph: p-hat300-2.txt
+Start time: 2026-05-31 16:20:40
+================== lb: 25 ub: 26 ================== at time: 9m 939ms
+[struction:start] n=300 m=21928 clique_reduced=0 lb=25 ub=26
+Start time: 2026-05-31 16:29:41
+[struction:end] n=300 m=21928 clique_reduced=0 time_s=0.143
+
+================== lb: 25 ub: 26 ================== at time: 9m 1s 83ms
+Start time: 2026-05-31 16:29:41
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/21928
+Execute time: : 44s 55ms
+[truss] d=0 n=0 m=0
+
+================== lb: 25 ub: 25 ================== at time: 9m 45s 138ms
+Clique number: 25
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 9m 45s 138ms

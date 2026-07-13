@@ -1,0 +1,41 @@
+******************** Computing graph: p-hat300-3.txt
+Start time: 2026-05-31 19:37:24
+================== lb: 36 ub: 41 ================== at time: 1m 26s 46ms
+[struction:start] n=300 m=33390 clique_reduced=0 lb=36 ub=41
+Start time: 2026-05-31 19:38:50
+[struction:end] n=300 m=33390 clique_reduced=0 time_s=0.109
+
+================== lb: 36 ub: 41 ================== at time: 1m 26s 155ms
+Start time: 2026-05-31 19:38:50
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/33390
+Execute time: : 3m 43s 448ms
+[truss] d=0 n=0 m=0
+
+================== lb: 36 ub: 40 ================== at time: 5m 9s 604ms
+Start time: 2026-05-31 19:42:33
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/33390
+Execute time: : 3m 43s 453ms
+[truss] d=0 n=0 m=0
+
+================== lb: 36 ub: 39 ================== at time: 8m 53s 57ms
+Start time: 2026-05-31 19:46:17
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/33390
+Execute time: : 3m 43s 443ms
+[truss] d=0 n=0 m=0
+
+================== lb: 36 ub: 38 ================== at time: 12m 36s 501ms
+Start time: 2026-05-31 19:50:00
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/33390
+Execute time: : 3m 43s 496ms
+[truss] d=0 n=0 m=0
+
+================== lb: 36 ub: 37 ================== at time: 16m 19s 997ms
+Start time: 2026-05-31 19:53:44
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/33390
+Execute time: : 4m 6s 225ms
+[truss] d=0 n=0 m=0
+
+================== lb: 36 ub: 36 ================== at time: 20m 26s 222ms
+Clique number: 36
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 20m 26s 222ms

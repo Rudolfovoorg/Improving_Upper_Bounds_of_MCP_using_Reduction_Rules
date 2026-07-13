@@ -1,0 +1,29 @@
+******************** Computing graph: C125-9.txt
+Start time: 2026-06-01 01:50:02
+================== lb: 34 ub: 37 ================== at time: 110ms
+[struction:start] n=125 m=6963 clique_reduced=0 lb=34 ub=37
+Start time: 2026-06-01 01:50:02
+[struction:end] n=125 m=6963 clique_reduced=0 time_s=0.005
+
+================== lb: 34 ub: 37 ================== at time: 116ms
+Start time: 2026-06-01 01:50:02
+Vertex queue/removed:   0/125 - Edge queue/removed:    0/6963
+Execute time: : 1s 698ms
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 36 ================== at time: 1s 815ms
+Start time: 2026-06-01 01:50:04
+Vertex queue/removed:   0/125 - Edge queue/removed:    0/6963
+Execute time: : 1s 696ms
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 35 ================== at time: 3s 511ms
+Start time: 2026-06-01 01:50:06
+Vertex queue/removed:   0/125 - Edge queue/removed:    0/6963
+Execute time: : 31s 801ms
+[truss] d=0 n=0 m=0
+
+================== lb: 34 ub: 34 ================== at time: 35s 314ms
+Clique number: 34
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 35s 314ms

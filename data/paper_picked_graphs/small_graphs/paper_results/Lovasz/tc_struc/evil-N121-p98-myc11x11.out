@@ -1,0 +1,55 @@
+******************** Computing graph: evil-N121-p98-myc11x11.txt
+Start time: 2026-06-01 01:25:02
+================== lb: 22 ub: 26 ================== at time: 59ms
+[struction:start] n=121 m=6752 clique_reduced=0 lb=22 ub=26
+Start time: 2026-06-01 01:25:02
+Start time: 2026-06-01 01:25:02
+Start time: 2026-06-01 01:25:02
+Start time: 2026-06-01 01:25:02
+Start time: 2026-06-01 01:25:02
+Start time: 2026-06-01 01:25:02
+Start time: 2026-06-01 01:25:02
+Start time: 2026-06-01 01:25:02
+Start time: 2026-06-01 01:25:02
+Start time: 2026-06-01 01:25:02
+Start time: 2026-06-01 01:25:02
+Start time: 2026-06-01 01:25:02
+Start time: 2026-06-01 01:25:02
+Start time: 2026-06-01 01:25:02
+Start time: 2026-06-01 01:25:02
+Start time: 2026-06-01 01:25:02
+Start time: 2026-06-01 01:25:02
+Start time: 2026-06-01 01:25:02
+Start time: 2026-06-01 01:25:02
+Start time: 2026-06-01 01:25:02
+Start time: 2026-06-01 01:25:02
+[struction:end] n=10 m=0 clique_reduced=21 time_s=0.031
+
+================== lb: 22 ub: 26 ================== at time: 91ms
+Start time: 2026-06-01 01:25:02
+Vertex queue/removed:  0/10 - Edge queue/removed: 0/0
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 22 ub: 25 ================== at time: 91ms
+Start time: 2026-06-01 01:25:02
+Vertex queue/removed:  0/10 - Edge queue/removed: 0/0
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 22 ub: 24 ================== at time: 91ms
+Start time: 2026-06-01 01:25:02
+Vertex queue/removed:  0/10 - Edge queue/removed: 0/0
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 22 ub: 23 ================== at time: 91ms
+Start time: 2026-06-01 01:25:02
+Vertex queue/removed:  0/10 - Edge queue/removed: 0/0
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 22 ub: 22 ================== at time: 91ms
+Clique number: 22
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 91ms

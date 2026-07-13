@@ -1,0 +1,15 @@
+******************** Computing graph: evil-N154-p98-myc11x14.txt
+Start time: 2026-06-01 00:21:44
+-------------->Current upperbound is: 33 at d: 0 (lowerbound: 28) at time: 118ms
+Start time: 2026-06-01 00:21:44
+Vertex queue/removed:   0/154 - Edge queue/removed:     0/11080
+Execute time: : 3s 853ms
+-------------->Current upperbound is: 32 at d: 0 (lowerbound: 28) at time: 3s 972ms
+Start time: 2026-06-01 00:21:48
+Vertex queue/removed:   0/154 - Edge queue/removed:     0/11080
+Execute time: : 18m 55s 609ms
+-------------->Current upperbound is: 31 at d: 0 (lowerbound: 28) at time: 18m 59s 582ms
+Start time: 2026-06-01 00:40:44
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-06-01 00:46:44

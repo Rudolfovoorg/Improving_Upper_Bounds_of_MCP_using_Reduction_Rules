@@ -1,0 +1,14 @@
+******************** Computing graph: 1zc.256.txt
+Start time: 2026-05-31 11:38:47
+-------------->Current upperbound is: 38 at d: 0 (lowerbound: 36) at time: 1s 830ms
+Start time: 2026-05-31 11:38:49
+Vertex queue/removed:   0/256 - Edge queue/removed:     0/29824
+Execute time: : 1m 18s 681ms
+-------------->Current upperbound is: 37 at d: 0 (lowerbound: 36) at time: 1m 20s 511ms
+Start time: 2026-05-31 11:40:07
+Vertex queue/removed:   0/256 - Edge queue/removed:     0/29824
+Execute time: : 1m 18s 569ms
+-------------->Current upperbound is: 36 at d: 0 (lowerbound: 36) at time: 2m 39s 81ms
+Clique number: 36
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 2m 39s 81ms

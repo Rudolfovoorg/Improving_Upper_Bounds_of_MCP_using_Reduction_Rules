@@ -1,0 +1,11 @@
+******************** Computing graph: johnson16-2-4.txt
+Start time: 2026-06-01 01:25:01
+================== lb: 8 ub: 8 ================== at time: 246ms
+[struction:start] n=120 m=5460 clique_reduced=0 lb=8 ub=8
+Start time: 2026-06-01 01:25:01
+[struction:end] n=120 m=5460 clique_reduced=0 time_s=0.005
+
+================== lb: 8 ub: 8 ================== at time: 252ms
+Clique number: 8
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 252ms

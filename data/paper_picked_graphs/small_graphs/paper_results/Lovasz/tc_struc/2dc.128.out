@@ -1,0 +1,14 @@
+******************** Computing graph: 2dc.128.txt
+Start time: 2026-06-01 01:24:49
+================== lb: 5 ub: 5 ================== at time: 2s 667ms
+[struction:start] n=128 m=2955 clique_reduced=0 lb=5 ub=5
+Start time: 2026-06-01 01:24:51
+Start time: 2026-06-01 01:24:51
+Start time: 2026-06-01 01:24:51
+Start time: 2026-06-01 01:24:51
+[struction:end] n=23 m=0 clique_reduced=4 time_s=0.016
+
+================== lb: 5 ub: 5 ================== at time: 2s 683ms
+Clique number: 5
+Clique vertices (starting with 1): [1, 1, 1, 1, 1]
+Execute time: : 2s 683ms

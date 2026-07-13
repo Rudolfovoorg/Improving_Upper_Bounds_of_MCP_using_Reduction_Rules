@@ -1,0 +1,53 @@
+******************** Computing graph: c-fat500-1.txt
+Start time: 2026-05-05 09:36:21
+================== lb: 14 ub: 21 ================== at time: 
+[struction:start] n=500 m=4459 clique_reduced=0 lb=14 ub=21
+Start time: 2026-05-05 09:36:21
+[struction:end] n=500 m=4459 clique_reduced=0 time_s=0.054
+
+================== lb: 14 ub: 21 ================== at time: 54ms
+Start time: 2026-05-05 09:36:21
+Vertex queue/removed:   0/500 - Edge queue/removed:    0/4459
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 14 ub: 20 ================== at time: 55ms
+Start time: 2026-05-05 09:36:21
+Vertex queue/removed:   0/500 - Edge queue/removed:    0/4459
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 14 ub: 19 ================== at time: 55ms
+Start time: 2026-05-05 09:36:21
+Vertex queue/removed:   0/500 - Edge queue/removed:    0/4459
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 14 ub: 18 ================== at time: 56ms
+Start time: 2026-05-05 09:36:21
+Vertex queue/removed:   0/500 - Edge queue/removed:    0/4459
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 14 ub: 17 ================== at time: 56ms
+Start time: 2026-05-05 09:36:21
+Vertex queue/removed:   0/500 - Edge queue/removed:    0/4459
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 14 ub: 16 ================== at time: 57ms
+Start time: 2026-05-05 09:36:21
+Vertex queue/removed:   0/500 - Edge queue/removed:    0/4459
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 14 ub: 15 ================== at time: 57ms
+Start time: 2026-05-05 09:36:21
+Vertex queue/removed:   0/500 - Edge queue/removed:    0/4459
+Execute time: : 4ms
+[truss] d=0 n=0 m=0
+
+================== lb: 14 ub: 14 ================== at time: 62ms
+Clique number: 14
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 62ms

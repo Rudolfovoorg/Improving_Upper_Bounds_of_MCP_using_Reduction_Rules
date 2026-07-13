@@ -1,0 +1,30 @@
+******************** Computing graph: evil-N120-p98-chv12x10.txt
+Start time: 2026-05-31 21:17:06
+-------------->Current upperbound is: 24 at d: 0 (lowerbound: 20) at time: 61ms
+Start time: 2026-05-31 21:17:06
+Vertex queue/removed:   0/120 - Edge queue/removed:    0/6595
+Execute time: : 1s 342ms
+-------------->Current upperbound is: 23 at d: 0 (lowerbound: 20) at time: 1s 403ms
+Start time: 2026-05-31 21:17:07
+Vertex queue/removed:   0/120 - Edge queue/removed:    0/6595
+Execute time: : 32s 572ms
+-------------->Current upperbound is: 22 at d: 0 (lowerbound: 20) at time: 33s 976ms
+Start time: 2026-05-31 21:17:40
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 3m 29s 613ms
+==============> Incrementing d to 1
+-------------->Current upperbound is: 22 at d: 1 (lowerbound: 20) at time: 4m 3s 643ms
+Start time: 2026-05-31 21:21:10
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 5m 56s 234ms
+==============> Incrementing d to 2
+-------------->Current upperbound is: 22 at d: 2 (lowerbound: 20) at time: 9m 59s 930ms
+Start time: 2026-05-31 21:27:06
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 8m 58s 258ms
+==============> Incrementing d to 3
+-------------->Current upperbound is: 22 at d: 3 (lowerbound: 20) at time: 18m 58s 242ms
+Start time: 2026-05-31 21:36:04
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-05-31 21:42:06

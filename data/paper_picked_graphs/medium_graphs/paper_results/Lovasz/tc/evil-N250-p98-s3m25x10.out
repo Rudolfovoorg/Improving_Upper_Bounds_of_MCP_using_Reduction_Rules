@@ -1,0 +1,19 @@
+******************** Computing graph: evil-N250-p98-s3m25x10.txt
+Start time: 2026-05-31 11:13:47
+-------------->Current upperbound is: 50 at d: 0 (lowerbound: 40) at time: 957ms
+Start time: 2026-05-31 11:13:48
+Vertex queue/removed:   0/250 - Edge queue/removed:     0/29075
+Execute time: : 35s 72ms
+-------------->Current upperbound is: 49 at d: 0 (lowerbound: 40) at time: 36s 30ms
+Start time: 2026-05-31 11:14:23
+Vertex queue/removed:   0/250 - Edge queue/removed:     0/29075
+Execute time: : 35s 40ms
+-------------->Current upperbound is: 48 at d: 0 (lowerbound: 40) at time: 1m 11s 70ms
+Start time: 2026-05-31 11:14:58
+Vertex queue/removed:   0/250 - Edge queue/removed:     0/29075
+Execute time: : 23m 39s 565ms
+-------------->Current upperbound is: 47 at d: 0 (lowerbound: 40) at time: 24m 50s 637ms
+Start time: 2026-05-31 11:38:37
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-05-31 11:38:47

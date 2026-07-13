@@ -1,0 +1,11 @@
+******************** Computing graph: gen200-p0-9-44.txt
+Start time: 2026-05-31 15:51:42
+================== lb: 44 ub: 44 ================== at time: 817ms
+[struction:start] n=200 m=17910 clique_reduced=0 lb=44 ub=44
+Start time: 2026-05-31 15:51:42
+[struction:end] n=200 m=17910 clique_reduced=0 time_s=0.02
+
+================== lb: 44 ub: 44 ================== at time: 838ms
+Clique number: 44
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 838ms

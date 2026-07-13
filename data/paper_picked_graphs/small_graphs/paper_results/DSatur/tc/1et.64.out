@@ -1,0 +1,13 @@
+******************** Computing graph: 1et.64.txt
+Start time: 2026-05-05 13:12:56
+-------------->Current upperbound is: 20 at d: 0 (lowerbound: 18) at time: 
+Start time: 2026-05-05 13:12:56
+Vertex queue/removed:  0/64 - Edge queue/removed:    0/1752
+Execute time: : 1ms
+-------------->Current upperbound is: 19 at d: 0 (lowerbound: 18) at time: 1ms
+Start time: 2026-05-05 13:12:56
+Vertex queue/removed:  0/64 - Edge queue/removed:    0/1752
+Execute time: : 8ms
+Clique number: 18
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 10ms

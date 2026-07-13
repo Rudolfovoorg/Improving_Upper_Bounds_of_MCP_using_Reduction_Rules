@@ -1,0 +1,22 @@
+******************** Computing graph: brock200-4.txt
+Start time: 2026-06-01 00:48:58
+-------------->Current upperbound is: 21 at d: 0 (lowerbound: 17) at time: 17s 533ms
+Start time: 2026-06-01 00:49:15
+Vertex queue/removed:   0/200 - Edge queue/removed:     0/13089
+Execute time: : 39s 501ms
+-------------->Current upperbound is: 20 at d: 0 (lowerbound: 17) at time: 57s 35ms
+Start time: 2026-06-01 00:49:55
+Vertex queue/removed:   0/200 - Edge queue/removed:     0/13089
+Execute time: : 39s 673ms
+-------------->Current upperbound is: 19 at d: 0 (lowerbound: 17) at time: 1m 36s 709ms
+Start time: 2026-06-01 00:50:35
+Vertex queue/removed:   0/200 - Edge queue/removed:     0/13089
+Execute time: : 39s 505ms
+-------------->Current upperbound is: 18 at d: 0 (lowerbound: 17) at time: 2m 16s 214ms
+Start time: 2026-06-01 00:51:14
+Vertex queue/removed:   0/200 - Edge queue/removed:     0/13089
+Execute time: : 39s 496ms
+-------------->Current upperbound is: 17 at d: 0 (lowerbound: 17) at time: 2m 55s 711ms
+Clique number: 17
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 2m 55s 711ms

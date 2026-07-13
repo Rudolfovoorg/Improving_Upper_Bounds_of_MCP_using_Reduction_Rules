@@ -1,0 +1,30 @@
+******************** Computing graph: evil-N200-p98-s3m25x8.txt
+Start time: 2026-05-31 15:51:46
+================== lb: 32 ub: 40 ================== at time: 420ms
+[struction:start] n=200 m=18350 clique_reduced=0 lb=32 ub=40
+Start time: 2026-05-31 15:51:46
+[struction:end] n=200 m=18350 clique_reduced=0 time_s=0.018
+
+================== lb: 32 ub: 40 ================== at time: 439ms
+Start time: 2026-05-31 15:51:46
+Vertex queue/removed:   0/200 - Edge queue/removed:     0/18350
+Execute time: : 13s 92ms
+[truss] d=0 n=0 m=0
+
+================== lb: 32 ub: 39 ================== at time: 13s 531ms
+Start time: 2026-05-31 15:51:59
+Vertex queue/removed:   0/200 - Edge queue/removed:     0/18350
+Execute time: : 13s 82ms
+[truss] d=0 n=0 m=0
+
+================== lb: 32 ub: 38 ================== at time: 26s 614ms
+Start time: 2026-05-31 15:52:12
+Vertex queue/removed:   0/200 - Edge queue/removed:     0/18350
+Execute time: : 7m 25s 390ms
+[truss] d=0 n=0 m=0
+
+================== lb: 32 ub: 37 ================== at time: 7m 52s 5ms
+Start time: 2026-05-31 15:59:38
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-05-31 16:16:46

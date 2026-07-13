@@ -1,0 +1,35 @@
+******************** Computing graph: brock200-4.txt
+Start time: 2026-06-01 02:49:43
+================== lb: 17 ub: 21 ================== at time: 17s 455ms
+[struction:start] n=200 m=13089 clique_reduced=0 lb=17 ub=21
+Start time: 2026-06-01 02:50:01
+[struction:end] n=200 m=13089 clique_reduced=0 time_s=0.04
+
+================== lb: 17 ub: 21 ================== at time: 17s 496ms
+Start time: 2026-06-01 02:50:01
+Vertex queue/removed:   0/200 - Edge queue/removed:     0/13089
+Execute time: : 39s 541ms
+[truss] d=0 n=0 m=0
+
+================== lb: 17 ub: 20 ================== at time: 57s 37ms
+Start time: 2026-06-01 02:50:40
+Vertex queue/removed:   0/200 - Edge queue/removed:     0/13089
+Execute time: : 39s 498ms
+[truss] d=0 n=0 m=0
+
+================== lb: 17 ub: 19 ================== at time: 1m 36s 535ms
+Start time: 2026-06-01 02:51:20
+Vertex queue/removed:   0/200 - Edge queue/removed:     0/13089
+Execute time: : 39s 480ms
+[truss] d=0 n=0 m=0
+
+================== lb: 17 ub: 18 ================== at time: 2m 16s 16ms
+Start time: 2026-06-01 02:51:59
+Vertex queue/removed:   0/200 - Edge queue/removed:     0/13089
+Execute time: : 39s 479ms
+[truss] d=0 n=0 m=0
+
+================== lb: 17 ub: 17 ================== at time: 2m 55s 495ms
+Clique number: 17
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 2m 55s 495ms

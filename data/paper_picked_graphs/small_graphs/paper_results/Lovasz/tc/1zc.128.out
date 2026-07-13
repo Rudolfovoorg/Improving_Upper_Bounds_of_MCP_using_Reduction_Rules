@@ -1,0 +1,14 @@
+******************** Computing graph: 1zc.128.txt
+Start time: 2026-05-31 22:57:42
+-------------->Current upperbound is: 20 at d: 0 (lowerbound: 18) at time: 167ms
+Start time: 2026-05-31 22:57:42
+Vertex queue/removed:   0/128 - Edge queue/removed:    0/7008
+Execute time: : 3s 304ms
+-------------->Current upperbound is: 19 at d: 0 (lowerbound: 18) at time: 3s 472ms
+Start time: 2026-05-31 22:57:45
+Vertex queue/removed:   0/128 - Edge queue/removed:    0/7008
+Execute time: : 3m 37s 715ms
+-------------->Current upperbound is: 18 at d: 0 (lowerbound: 18) at time: 3m 41s 188ms
+Clique number: 18
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 3m 41s 188ms

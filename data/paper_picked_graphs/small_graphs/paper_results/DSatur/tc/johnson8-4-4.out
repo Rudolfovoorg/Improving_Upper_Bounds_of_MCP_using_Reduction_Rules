@@ -1,0 +1,17 @@
+******************** Computing graph: johnson8-4-4.txt
+Start time: 2026-05-05 13:12:56
+-------------->Current upperbound is: 17 at d: 0 (lowerbound: 14) at time: 
+Start time: 2026-05-05 13:12:56
+Vertex queue/removed:  0/70 - Edge queue/removed:    0/1855
+Execute time: : 1ms
+-------------->Current upperbound is: 16 at d: 0 (lowerbound: 14) at time: 1ms
+Start time: 2026-05-05 13:12:56
+Vertex queue/removed:  0/70 - Edge queue/removed:    0/1855
+Execute time: : 1ms
+-------------->Current upperbound is: 15 at d: 0 (lowerbound: 14) at time: 3ms
+Start time: 2026-05-05 13:12:56
+Vertex queue/removed:  0/70 - Edge queue/removed:    0/1855
+Execute time: : 3ms
+Clique number: 14
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 7ms

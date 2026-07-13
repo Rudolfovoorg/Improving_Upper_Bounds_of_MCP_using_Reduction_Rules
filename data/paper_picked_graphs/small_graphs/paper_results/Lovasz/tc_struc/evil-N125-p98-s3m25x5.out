@@ -1,0 +1,39 @@
+******************** Computing graph: evil-N125-p98-s3m25x5.txt
+Start time: 2026-06-01 01:25:02
+================== lb: 20 ub: 25 ================== at time: 109ms
+[struction:start] n=125 m=6877 clique_reduced=0 lb=20 ub=25
+Start time: 2026-06-01 01:25:02
+[struction:end] n=125 m=6877 clique_reduced=0 time_s=0.005
+
+================== lb: 20 ub: 25 ================== at time: 115ms
+Start time: 2026-06-01 01:25:02
+Vertex queue/removed:   0/125 - Edge queue/removed:    0/6877
+Execute time: : 1s 995ms
+[truss] d=0 n=0 m=0
+
+================== lb: 20 ub: 24 ================== at time: 2s 110ms
+Start time: 2026-06-01 01:25:04
+Vertex queue/removed:   0/125 - Edge queue/removed:    0/6877
+Execute time: : 1s 987ms
+[truss] d=0 n=0 m=0
+
+================== lb: 20 ub: 23 ================== at time: 4s 97ms
+Start time: 2026-06-01 01:25:06
+Vertex queue/removed:   0/125 - Edge queue/removed:    0/6877
+Execute time: : 42s 36ms
+[truss] d=0 n=0 m=0
+
+================== lb: 20 ub: 22 ================== at time: 46s 134ms
+Start time: 2026-06-01 01:25:48
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 5m 11s 822ms
+[truss] d=0 n=125 m=6877
+
+[struction:start] n=125 m=6877 clique_reduced=0 lb=20 ub=22
+Start time: 2026-06-01 01:31:00
+[struction:end] n=148 m=9008 clique_reduced=1 time_s=0.007
+
+Start time: 2026-06-01 01:31:00
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-06-01 01:50:02

@@ -1,0 +1,15 @@
+******************** Computing graph: 1et.256.txt
+Start time: 2026-05-31 12:06:26
+-------------->Current upperbound is: 55 at d: 0 (lowerbound: 50) at time: 1s 30ms
+Start time: 2026-05-31 12:06:27
+Vertex queue/removed:   0/256 - Edge queue/removed:     0/30976
+Execute time: : 35s 68ms
+-------------->Current upperbound is: 54 at d: 0 (lowerbound: 50) at time: 36s 98ms
+Start time: 2026-05-31 12:07:02
+Vertex queue/removed:   0/256 - Edge queue/removed:     0/30976
+Execute time: : 19m 50s 75ms
+-------------->Current upperbound is: 53 at d: 0 (lowerbound: 50) at time: 20m 26s 175ms
+Start time: 2026-05-31 12:26:52
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-05-31 12:31:26

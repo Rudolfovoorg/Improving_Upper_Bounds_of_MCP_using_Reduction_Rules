@@ -1,0 +1,14 @@
+******************** Computing graph: p-hat300-1.txt
+Start time: 2026-06-01 00:20:23
+-------------->Current upperbound is: 10 at d: 0 (lowerbound: 8) at time: 1m 14s 447ms
+Start time: 2026-06-01 00:21:38
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/10933
+Execute time: : 3s 234ms
+-------------->Current upperbound is: 9 at d: 0 (lowerbound: 8) at time: 1m 17s 681ms
+Start time: 2026-06-01 00:21:41
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/10933
+Execute time: : 3s 237ms
+-------------->Current upperbound is: 8 at d: 0 (lowerbound: 8) at time: 1m 20s 919ms
+Clique number: 8
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 1m 20s 919ms

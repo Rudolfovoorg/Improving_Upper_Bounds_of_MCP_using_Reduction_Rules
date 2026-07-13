@@ -1,0 +1,136 @@
+% Requires in the LaTeX preamble:
+% \usepackage{tikz}
+\begin{figure}[ht]
+    \centering
+    \begin{tikzpicture}[
+        celltext/.style={font=\scriptsize, text=black, fill=white, fill opacity=0.86, text opacity=1, inner sep=1.1pt},
+        rowlabel/.style={font=\small, anchor=east},
+        collabel/.style={font=\scriptsize, rotate=45, anchor=west},
+        heatcell/.style={draw=white, line width=0.45pt, rounded corners=1.7pt},
+        ratiocell/.style={draw=white, line width=0.45pt, rounded corners=1.7pt, fill=white},
+    ]
+        \node[collabel] at (2.12,-0.42) {$[0.0,0.1)$};
+        \node[collabel] at (3.20,-0.42) {$[0.1,0.2)$};
+        \node[collabel] at (4.28,-0.42) {$[0.2,0.3)$};
+        \node[collabel] at (5.36,-0.42) {$[0.3,0.4)$};
+        \node[collabel] at (6.44,-0.42) {$[0.4,0.5)$};
+        \node[collabel] at (7.52,-0.42) {$[0.5,0.6)$};
+        \node[collabel] at (8.60,-0.42) {$[0.6,0.7)$};
+        \node[collabel] at (9.68,-0.42) {$[0.7,0.8)$};
+        \node[collabel] at (10.76,-0.42) {$[0.8,0.9)$};
+        \node[collabel] at (11.84,-0.42) {$[0.9,1.0]$};
+        \node[rowlabel] at (1.84,-1.08) {Small};
+        \filldraw[heatcell, fill=blue!90!white] (2.00,-0.72) rectangle (3.08,-1.44);
+        \node[celltext] at (2.54,-1.08) {3/3};
+        \filldraw[heatcell, fill=blue!90!white] (3.08,-0.72) rectangle (4.16,-1.44);
+        \node[celltext] at (3.62,-1.08) {1/1};
+        \filldraw[heatcell, fill=blue!90!white] (4.16,-0.72) rectangle (5.24,-1.44);
+        \node[celltext] at (4.70,-1.08) {1/1};
+        \filldraw[heatcell, fill=blue!90!white] (5.24,-0.72) rectangle (6.32,-1.44);
+        \node[celltext] at (5.78,-1.08) {2/2};
+        \filldraw[heatcell, fill=blue!90!white] (6.32,-0.72) rectangle (7.40,-1.44);
+        \node[celltext] at (6.86,-1.08) {2/2};
+        \filldraw[heatcell, fill=blue!90!white] (7.40,-0.72) rectangle (8.48,-1.44);
+        \node[celltext] at (7.94,-1.08) {1/1};
+        \filldraw[heatcell, fill=blue!90!white] (8.48,-0.72) rectangle (9.56,-1.44);
+        \node[celltext] at (9.02,-1.08) {4/4};
+        \filldraw[heatcell, fill=blue!67!white] (9.56,-0.72) rectangle (10.64,-1.44);
+        \node[celltext] at (10.10,-1.08) {5/7};
+        \filldraw[heatcell, fill=blue!40!white] (10.64,-0.72) rectangle (11.72,-1.44);
+        \node[celltext] at (11.18,-1.08) {3/8};
+        \filldraw[heatcell, fill=blue!61!white] (11.72,-0.72) rectangle (12.80,-1.44);
+        \node[celltext] at (12.26,-1.08) {7/11};
+        \node[font=\scriptsize, text=black] at (13.32,-1.08) {29/40};
+        \node[rowlabel] at (1.84,-1.80) {Medium};
+        \filldraw[heatcell, fill=gray!15] (2.00,-1.44) rectangle (3.08,-2.16);
+        \node[celltext] at (2.54,-1.80) {0/0};
+        \filldraw[heatcell, fill=blue!90!white] (3.08,-1.44) rectangle (4.16,-2.16);
+        \node[celltext] at (3.62,-1.80) {1/1};
+        \filldraw[heatcell, fill=blue!90!white] (4.16,-1.44) rectangle (5.24,-2.16);
+        \node[celltext] at (4.70,-1.80) {1/1};
+        \filldraw[heatcell, fill=gray!15] (5.24,-1.44) rectangle (6.32,-2.16);
+        \node[celltext] at (5.78,-1.80) {0/0};
+        \filldraw[heatcell, fill=blue!90!white] (6.32,-1.44) rectangle (7.40,-2.16);
+        \node[celltext] at (6.86,-1.80) {2/2};
+        \filldraw[heatcell, fill=blue!90!white] (7.40,-1.44) rectangle (8.48,-2.16);
+        \node[celltext] at (7.94,-1.80) {2/2};
+        \filldraw[heatcell, fill=blue!90!white] (8.48,-1.44) rectangle (9.56,-2.16);
+        \node[celltext] at (9.02,-1.80) {1/1};
+        \filldraw[heatcell, fill=blue!90!white] (9.56,-1.44) rectangle (10.64,-2.16);
+        \node[celltext] at (10.10,-1.80) {1/1};
+        \filldraw[heatcell, fill=blue!10!white] (10.64,-1.44) rectangle (11.72,-2.16);
+        \node[celltext] at (11.18,-1.80) {0/4};
+        \filldraw[heatcell, fill=blue!25!white] (11.72,-1.44) rectangle (12.80,-2.16);
+        \node[celltext] at (12.26,-1.80) {4/21};
+        \node[font=\scriptsize, text=black] at (13.32,-1.80) {12/33};
+        \node[rowlabel] at (1.84,-2.52) {Combined};
+        \filldraw[heatcell, fill=blue!90!white] (2.00,-2.16) rectangle (3.08,-2.88);
+        \node[celltext] at (2.54,-2.52) {3/3};
+        \filldraw[heatcell, fill=blue!90!white] (3.08,-2.16) rectangle (4.16,-2.88);
+        \node[celltext] at (3.62,-2.52) {2/2};
+        \filldraw[heatcell, fill=blue!90!white] (4.16,-2.16) rectangle (5.24,-2.88);
+        \node[celltext] at (4.70,-2.52) {2/2};
+        \filldraw[heatcell, fill=blue!90!white] (5.24,-2.16) rectangle (6.32,-2.88);
+        \node[celltext] at (5.78,-2.52) {2/2};
+        \filldraw[heatcell, fill=blue!90!white] (6.32,-2.16) rectangle (7.40,-2.88);
+        \node[celltext] at (6.86,-2.52) {4/4};
+        \filldraw[heatcell, fill=blue!90!white] (7.40,-2.16) rectangle (8.48,-2.88);
+        \node[celltext] at (7.94,-2.52) {3/3};
+        \filldraw[heatcell, fill=blue!90!white] (8.48,-2.16) rectangle (9.56,-2.88);
+        \node[celltext] at (9.02,-2.52) {5/5};
+        \filldraw[heatcell, fill=blue!70!white] (9.56,-2.16) rectangle (10.64,-2.88);
+        \node[celltext] at (10.10,-2.52) {6/8};
+        \filldraw[heatcell, fill=blue!30!white] (10.64,-2.16) rectangle (11.72,-2.88);
+        \node[celltext] at (11.18,-2.52) {3/12};
+        \filldraw[heatcell, fill=blue!38!white] (11.72,-2.16) rectangle (12.80,-2.88);
+        \node[celltext] at (12.26,-2.52) {11/32};
+        \node[font=\scriptsize, text=black] at (13.32,-2.52) {41/73};
+        \node[rowlabel] at (1.84,-3.24) {Avg. speedup};
+        \filldraw[ratiocell] (2.00,-2.88) rectangle (3.08,-3.60);
+        \node[celltext] at (2.54,-3.24) {14,456x};
+        \filldraw[ratiocell] (3.08,-2.88) rectangle (4.16,-3.60);
+        \node[celltext] at (3.62,-3.24) {112,574x};
+        \filldraw[ratiocell] (4.16,-2.88) rectangle (5.24,-3.60);
+        \node[celltext] at (4.70,-3.24) {$>$354x};
+        \filldraw[ratiocell] (5.24,-2.88) rectangle (6.32,-3.60);
+        \node[celltext] at (5.78,-3.24) {90x};
+        \filldraw[ratiocell] (6.32,-2.88) rectangle (7.40,-3.60);
+        \node[celltext] at (6.86,-3.24) {150x};
+        \filldraw[ratiocell] (7.40,-2.88) rectangle (8.48,-3.60);
+        \node[celltext] at (7.94,-3.24) {$>$695x};
+        \filldraw[ratiocell] (8.48,-2.88) rectangle (9.56,-3.60);
+        \node[celltext] at (9.02,-3.24) {6.1x};
+        \filldraw[ratiocell] (9.56,-2.88) rectangle (10.64,-3.60);
+        \node[celltext] at (10.10,-3.24) {24x};
+        \filldraw[ratiocell] (10.64,-2.88) rectangle (11.72,-3.60);
+        \node[celltext] at (11.18,-3.24) {9.7x};
+        \filldraw[ratiocell] (11.72,-2.88) rectangle (12.80,-3.60);
+        \node[celltext] at (12.26,-3.24) {42x};
+        \node[rowlabel] at (1.84,-3.96) {Avg. slowup};
+        \filldraw[ratiocell] (2.00,-3.60) rectangle (3.08,-4.32);
+        \node[celltext] at (2.54,-3.96) {-};
+        \filldraw[ratiocell] (3.08,-3.60) rectangle (4.16,-4.32);
+        \node[celltext] at (3.62,-3.96) {-};
+        \filldraw[ratiocell] (4.16,-3.60) rectangle (5.24,-4.32);
+        \node[celltext] at (4.70,-3.96) {-};
+        \filldraw[ratiocell] (5.24,-3.60) rectangle (6.32,-4.32);
+        \node[celltext] at (5.78,-3.96) {-};
+        \filldraw[ratiocell] (6.32,-3.60) rectangle (7.40,-4.32);
+        \node[celltext] at (6.86,-3.96) {-};
+        \filldraw[ratiocell] (7.40,-3.60) rectangle (8.48,-4.32);
+        \node[celltext] at (7.94,-3.96) {-};
+        \filldraw[ratiocell] (8.48,-3.60) rectangle (9.56,-4.32);
+        \node[celltext] at (9.02,-3.96) {-};
+        \filldraw[ratiocell] (9.56,-3.60) rectangle (10.64,-4.32);
+        \node[celltext] at (10.10,-3.96) {1,181x};
+        \filldraw[ratiocell] (10.64,-3.60) rectangle (11.72,-4.32);
+        \node[celltext] at (11.18,-3.96) {$>$756x};
+        \filldraw[ratiocell] (11.72,-3.60) rectangle (12.80,-4.32);
+        \node[celltext] at (12.26,-3.96) {$>$1,299x};
+        \filldraw[heatcell, fill=blue!10!white] (2.00,-4.64) rectangle (2.55,-4.84);
+        \filldraw[heatcell, fill=blue!90!white] (2.65,-4.64) rectangle (3.20,-4.84);
+        \node[anchor=west, font=\scriptsize] at (3.34,-4.74) {larger fraction of wins};
+    \end{tikzpicture}
+    \caption{DSatur tc+rs wins over Lovasz initial-bound computation by edge-density bucket. The bottom rows give arithmetic mean speedup and slowup factors over the combined data. A leading \textgreater{} indicates a lower bound: for speedups, the Lovasz run did not produce an initial bound; for slowups, the DSatur tc+rs run did not reach the target bound.}
+    \label{plot:heatmap}
+\end{figure}

@@ -1,0 +1,51 @@
+srun -u -p rome -N 1 -n 1 -c 48 --cpu-bind=cores ./ub_improve_48thr C1000-9.txt trivial sdp tc 121 122
+MOSEK cores: 48
+Start time: 2026-05-24 15:18:09
+-------------->Current upperbound is: 122 at d: 0 (lowerbound: 121) at time:
+Start time: 2026-05-24 15:18:09
+Vertex queue/removed:    0/1000 - Edge queue/removed:      0/450079
+Execute time: : 15h 36m 46s 872ms
+
+Start time: 2026-05-24 15:19:17
+-------------->Current upperbound is: 121 at d: 0 (lowerbound: 120) at time:
+Start time: 2026-05-24 15:19:17
+Vertex queue/removed:    0/1000 - Edge queue/removed:      0/450079
+Execute time: : 15h 35m 50s 59ms
+
+Start time: 2026-05-24 15:19:51
+-------------->Current upperbound is: 120 at d: 0 (lowerbound: 119) at time:
+Start time: 2026-05-24 15:19:51
+Vertex queue/removed:    0/1000 - Edge queue/removed:      0/450079
+Execute time: : 15h 36m 28s 874ms
+
+Start time: 2026-05-24 15:20:04
+-------------->Current upperbound is: 119 at d: 0 (lowerbound: 118) at time:
+Start time: 2026-05-24 15:20:04
+Vertex queue/removed:    0/1000 - Edge queue/removed:      0/450079
+Execute time: : 15h 52m 31s 98ms
+
+Start time: 2026-05-24 15:20:20
+-------------->Current upperbound is: 118 at d: 0 (lowerbound: 117) at time:
+Start time: 2026-05-24 15:20:20
+Vertex queue/removed:    0/1000 - Edge queue/removed:      0/450079
+Execute time: : 15h 54m 47s 882ms
+
+Start time: 2026-05-24 15:20:52
+-------------->Current upperbound is: 117 at d: 0 (lowerbound: 116) at time:
+Start time: 2026-05-24 15:20:52
+Vertex queue/removed:    0/1000 - Edge queue/removed:      0/450079
+Execute time: : 15h 56m 7s 792ms
+
+Start time: 2026-05-24 15:21:06
+-------------->Current upperbound is: 116 at d: 0 (lowerbound: 115) at time:
+Start time: 2026-05-24 15:21:06
+Vertex queue/removed:    0/1000 - Edge queue/removed:      0/450079
+Execute time: : 16h 13m 12s 303ms
+
+Start time: 2026-05-26 08:46:32
+-------------->Current upperbound is: 115 at d: 0 (lowerbound: 114) at time:
+Start time: 2026-05-26 08:46:32
+1Vertex queue/removed:  315/   0 - Edge queue/removed:      0/     0          srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+[2026-05-29T08:51:47.020] error: *** STEP 1922.0 ON cn42 CANCELLED AT 2026-05-29T08:51:47 DUE TO TIME LIMIT ***
+srun: error: cn42: task 0: Terminated
+srun: Terminating StepId=1922.0

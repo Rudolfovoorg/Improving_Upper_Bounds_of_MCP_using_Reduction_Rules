@@ -1,0 +1,11 @@
+******************** Computing graph: c-fat200-1.txt
+Start time: 2026-06-01 01:24:48
+================== lb: 12 ub: 12 ================== at time: 481ms
+[struction:start] n=200 m=1534 clique_reduced=0 lb=12 ub=12
+Start time: 2026-06-01 01:24:49
+[struction:end] n=200 m=1534 clique_reduced=0 time_s=0.008
+
+================== lb: 12 ub: 12 ================== at time: 489ms
+Clique number: 12
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 489ms

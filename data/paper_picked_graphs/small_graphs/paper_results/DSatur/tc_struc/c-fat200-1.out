@@ -1,0 +1,29 @@
+******************** Computing graph: c-fat200-1.txt
+Start time: 2026-05-05 18:42:22
+================== lb: 12 ub: 15 ================== at time: 
+[struction:start] n=200 m=1534 clique_reduced=0 lb=12 ub=15
+Start time: 2026-05-05 18:42:22
+[struction:end] n=200 m=1534 clique_reduced=0 time_s=0.007
+
+================== lb: 12 ub: 15 ================== at time: 7ms
+Start time: 2026-05-05 18:42:22
+Vertex queue/removed:   0/200 - Edge queue/removed:    0/1534
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 12 ub: 14 ================== at time: 8ms
+Start time: 2026-05-05 18:42:22
+Vertex queue/removed:   0/200 - Edge queue/removed:    0/1534
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 12 ub: 13 ================== at time: 9ms
+Start time: 2026-05-05 18:42:22
+Vertex queue/removed:   0/200 - Edge queue/removed:    0/1534
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 12 ub: 12 ================== at time: 9ms
+Clique number: 12
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 9ms

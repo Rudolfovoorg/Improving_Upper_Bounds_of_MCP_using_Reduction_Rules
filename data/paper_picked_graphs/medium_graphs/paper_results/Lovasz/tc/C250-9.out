@@ -1,0 +1,27 @@
+******************** Computing graph: C250-9.txt
+Start time: 2026-05-31 10:48:42
+-------------->Current upperbound is: 56 at d: 0 (lowerbound: 44) at time: 2s 463ms
+Start time: 2026-05-31 10:48:45
+Vertex queue/removed:   0/250 - Edge queue/removed:     0/27984
+Execute time: : 48s 98ms
+-------------->Current upperbound is: 55 at d: 0 (lowerbound: 44) at time: 50s 562ms
+Start time: 2026-05-31 10:49:33
+Vertex queue/removed:   0/250 - Edge queue/removed:     0/27984
+Execute time: : 48s 483ms
+-------------->Current upperbound is: 54 at d: 0 (lowerbound: 44) at time: 1m 39s 45ms
+Start time: 2026-05-31 10:50:21
+Vertex queue/removed:   0/250 - Edge queue/removed:     0/27984
+Execute time: : 48s 95ms
+-------------->Current upperbound is: 53 at d: 0 (lowerbound: 44) at time: 2m 27s 141ms
+Start time: 2026-05-31 10:51:09
+Vertex queue/removed:   0/250 - Edge queue/removed:     0/27984
+Execute time: : 48s 134ms
+-------------->Current upperbound is: 52 at d: 0 (lowerbound: 44) at time: 3m 15s 275ms
+Start time: 2026-05-31 10:51:57
+Vertex queue/removed:   0/250 - Edge queue/removed:     0/27984
+Execute time: : 20m 44s 984ms
+-------------->Current upperbound is: 51 at d: 0 (lowerbound: 44) at time: 24m 261ms
+Start time: 2026-05-31 11:12:42
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-05-31 11:13:42

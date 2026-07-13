@@ -1,0 +1,82 @@
+******************** Computing graph: evil-N300-p98-myc5x60.txt
+Start time: 2026-05-30 22:59:01
+-------------->Current upperbound is: 149 at d: 0 (lowerbound: 120) at time: 2ms
+Start time: 2026-05-30 22:59:01
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/43817
+Execute time: : 161ms
+-------------->Current upperbound is: 148 at d: 0 (lowerbound: 120) at time: 164ms
+Start time: 2026-05-30 22:59:01
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/43817
+Execute time: : 160ms
+-------------->Current upperbound is: 147 at d: 0 (lowerbound: 120) at time: 324ms
+Start time: 2026-05-30 22:59:01
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/43817
+Execute time: : 160ms
+-------------->Current upperbound is: 146 at d: 0 (lowerbound: 120) at time: 484ms
+Start time: 2026-05-30 22:59:01
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/43817
+Execute time: : 161ms
+-------------->Current upperbound is: 145 at d: 0 (lowerbound: 120) at time: 645ms
+Start time: 2026-05-30 22:59:01
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/43817
+Execute time: : 159ms
+-------------->Current upperbound is: 144 at d: 0 (lowerbound: 120) at time: 805ms
+Start time: 2026-05-30 22:59:02
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/43817
+Execute time: : 157ms
+-------------->Current upperbound is: 143 at d: 0 (lowerbound: 120) at time: 963ms
+Start time: 2026-05-30 22:59:02
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/43817
+Execute time: : 161ms
+-------------->Current upperbound is: 142 at d: 0 (lowerbound: 120) at time: 1s 124ms
+Start time: 2026-05-30 22:59:02
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/43817
+Execute time: : 15s 299ms
+-------------->Current upperbound is: 141 at d: 0 (lowerbound: 120) at time: 16s 424ms
+Start time: 2026-05-30 22:59:17
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/43817
+Execute time: : 14s 998ms
+-------------->Current upperbound is: 140 at d: 0 (lowerbound: 120) at time: 31s 424ms
+Start time: 2026-05-30 22:59:32
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/43817
+Execute time: : 15s 196ms
+-------------->Current upperbound is: 139 at d: 0 (lowerbound: 120) at time: 46s 622ms
+Start time: 2026-05-30 22:59:47
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/43817
+Execute time: : 15s 212ms
+-------------->Current upperbound is: 138 at d: 0 (lowerbound: 120) at time: 1m 1s 835ms
+Start time: 2026-05-30 23:00:03
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/43817
+Execute time: : 15s 288ms
+-------------->Current upperbound is: 137 at d: 0 (lowerbound: 120) at time: 1m 17s 125ms
+Start time: 2026-05-30 23:00:18
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/43817
+Execute time: : 15s 257ms
+-------------->Current upperbound is: 136 at d: 0 (lowerbound: 120) at time: 1m 32s 383ms
+Start time: 2026-05-30 23:00:33
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/43817
+Execute time: : 15s 461ms
+-------------->Current upperbound is: 135 at d: 0 (lowerbound: 120) at time: 1m 47s 845ms
+Start time: 2026-05-30 23:00:49
+Vertex queue/removed:   0/  2 - Edge queue/removed:     0/  572
+Execute time: : 1m 3s 824ms
+==============> Incrementing d to 1
+-------------->Current upperbound is: 135 at d: 1 (lowerbound: 120) at time: 2m 51s 682ms
+Start time: 2026-05-30 23:01:52
+Vertex queue/removed:   0/298 - Edge queue/removed:     0/43245
+Execute time: : 2m 1s 911ms
+-------------->Current upperbound is: 134 at d: 1 (lowerbound: 120) at time: 4m 53s 596ms
+Start time: 2026-05-30 23:03:54
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/    0
+Execute time: : 1m 57s 248ms
+==============> Incrementing d to 2
+-------------->Current upperbound is: 134 at d: 2 (lowerbound: 120) at time: 6m 50s 857ms
+Start time: 2026-05-30 23:05:52
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/    0
+Execute time: : 9m 16s 125ms
+==============> Incrementing d to 3
+-------------->Current upperbound is: 134 at d: 3 (lowerbound: 120) at time: 16m 6s 995ms
+Start time: 2026-05-30 23:15:08
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-05-30 23:24:01

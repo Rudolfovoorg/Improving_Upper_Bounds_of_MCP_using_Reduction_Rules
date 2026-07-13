@@ -1,0 +1,17 @@
+******************** Computing graph: hamming6-4.txt
+Start time: 2026-06-01 01:24:48
+================== lb: 4 ub: 5 ================== at time: 45ms
+[struction:start] n=64 m=704 clique_reduced=0 lb=4 ub=5
+Start time: 2026-06-01 01:24:48
+[struction:end] n=64 m=704 clique_reduced=0 time_s=0.003
+
+================== lb: 4 ub: 5 ================== at time: 48ms
+Start time: 2026-06-01 01:24:48
+Vertex queue/removed:  0/64 - Edge queue/removed:   0/704
+Execute time: : 29ms
+[truss] d=0 n=0 m=0
+
+================== lb: 4 ub: 4 ================== at time: 78ms
+Clique number: 4
+Clique vertices (starting with 1): [1, 1, 1, 1]
+Execute time: : 78ms

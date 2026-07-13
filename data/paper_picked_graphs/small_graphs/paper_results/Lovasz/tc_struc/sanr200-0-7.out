@@ -1,0 +1,41 @@
+******************** Computing graph: sanr200-0-7.txt
+Start time: 2026-06-01 02:52:39
+================== lb: 18 ub: 23 ================== at time: 13s 648ms
+[struction:start] n=200 m=13868 clique_reduced=0 lb=18 ub=23
+Start time: 2026-06-01 02:52:52
+[struction:end] n=200 m=13868 clique_reduced=0 time_s=0.037
+
+================== lb: 18 ub: 23 ================== at time: 13s 685ms
+Start time: 2026-06-01 02:52:52
+Vertex queue/removed:   0/200 - Edge queue/removed:     0/13868
+Execute time: : 40s 2ms
+[truss] d=0 n=0 m=0
+
+================== lb: 18 ub: 22 ================== at time: 53s 688ms
+Start time: 2026-06-01 02:53:32
+Vertex queue/removed:   0/200 - Edge queue/removed:     0/13868
+Execute time: : 39s 937ms
+[truss] d=0 n=0 m=0
+
+================== lb: 18 ub: 21 ================== at time: 1m 33s 625ms
+Start time: 2026-06-01 02:54:12
+Vertex queue/removed:   0/200 - Edge queue/removed:     0/13868
+Execute time: : 39s 924ms
+[truss] d=0 n=0 m=0
+
+================== lb: 18 ub: 20 ================== at time: 2m 13s 550ms
+Start time: 2026-06-01 02:54:52
+Vertex queue/removed:   0/200 - Edge queue/removed:     0/13868
+Execute time: : 1m 25s 890ms
+[truss] d=0 n=0 m=0
+
+================== lb: 18 ub: 19 ================== at time: 3m 39s 441ms
+Start time: 2026-06-01 02:56:18
+Vertex queue/removed:   0/200 - Edge queue/removed:     0/13868
+Execute time: : 8m 33s 138ms
+[truss] d=0 n=0 m=0
+
+================== lb: 18 ub: 18 ================== at time: 12m 12s 580ms
+Clique number: 18
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 12m 12s 580ms

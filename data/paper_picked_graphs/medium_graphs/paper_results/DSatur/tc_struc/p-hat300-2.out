@@ -1,0 +1,113 @@
+******************** Computing graph: p-hat300-2.txt
+Start time: 2026-05-31 02:13:00
+================== lb: 25 ub: 42 ================== at time: 1ms
+[struction:start] n=300 m=21928 clique_reduced=0 lb=25 ub=42
+Start time: 2026-05-31 02:13:00
+[struction:end] n=300 m=21928 clique_reduced=0 time_s=0.143
+
+================== lb: 25 ub: 42 ================== at time: 144ms
+Start time: 2026-05-31 02:13:00
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/21928
+Execute time: : 44ms
+[truss] d=0 n=0 m=0
+
+================== lb: 25 ub: 41 ================== at time: 188ms
+Start time: 2026-05-31 02:13:00
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/21928
+Execute time: : 43ms
+[truss] d=0 n=0 m=0
+
+================== lb: 25 ub: 40 ================== at time: 232ms
+Start time: 2026-05-31 02:13:00
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/21928
+Execute time: : 43ms
+[truss] d=0 n=0 m=0
+
+================== lb: 25 ub: 39 ================== at time: 276ms
+Start time: 2026-05-31 02:13:00
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/21928
+Execute time: : 43ms
+[truss] d=0 n=0 m=0
+
+================== lb: 25 ub: 38 ================== at time: 320ms
+Start time: 2026-05-31 02:13:00
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/21928
+Execute time: : 44ms
+[truss] d=0 n=0 m=0
+
+================== lb: 25 ub: 37 ================== at time: 365ms
+Start time: 2026-05-31 02:13:00
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/21928
+Execute time: : 43ms
+[truss] d=0 n=0 m=0
+
+================== lb: 25 ub: 36 ================== at time: 409ms
+Start time: 2026-05-31 02:13:01
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/21928
+Execute time: : 43ms
+[truss] d=0 n=0 m=0
+
+================== lb: 25 ub: 35 ================== at time: 452ms
+Start time: 2026-05-31 02:13:01
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/21928
+Execute time: : 44ms
+[truss] d=0 n=0 m=0
+
+================== lb: 25 ub: 34 ================== at time: 497ms
+Start time: 2026-05-31 02:13:01
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/21928
+Execute time: : 44ms
+[truss] d=0 n=0 m=0
+
+================== lb: 25 ub: 33 ================== at time: 541ms
+Start time: 2026-05-31 02:13:01
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/21928
+Execute time: : 43ms
+[truss] d=0 n=0 m=0
+
+================== lb: 25 ub: 32 ================== at time: 585ms
+Start time: 2026-05-31 02:13:01
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/21928
+Execute time: : 44ms
+[truss] d=0 n=0 m=0
+
+================== lb: 25 ub: 31 ================== at time: 629ms
+Start time: 2026-05-31 02:13:01
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/21928
+Execute time: : 47ms
+[truss] d=0 n=0 m=0
+
+================== lb: 25 ub: 30 ================== at time: 676ms
+Start time: 2026-05-31 02:13:01
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/21928
+Execute time: : 57ms
+[truss] d=0 n=0 m=0
+
+================== lb: 25 ub: 29 ================== at time: 734ms
+Start time: 2026-05-31 02:13:01
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/21928
+Execute time: : 456ms
+[truss] d=0 n=0 m=0
+
+================== lb: 25 ub: 28 ================== at time: 1s 191ms
+Start time: 2026-05-31 02:13:01
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/21928
+Execute time: : 605ms
+[truss] d=0 n=0 m=0
+
+================== lb: 25 ub: 27 ================== at time: 1s 796ms
+Start time: 2026-05-31 02:13:02
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/21928
+Execute time: : 725ms
+[truss] d=0 n=0 m=0
+
+================== lb: 25 ub: 26 ================== at time: 2s 522ms
+Start time: 2026-05-31 02:13:03
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/21928
+Execute time: : 897ms
+[truss] d=0 n=0 m=0
+
+================== lb: 25 ub: 25 ================== at time: 3s 420ms
+Clique number: 25
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 3s 420ms

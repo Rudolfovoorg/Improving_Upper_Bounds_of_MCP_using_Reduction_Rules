@@ -1,0 +1,31 @@
+******************** Computing graph: 1dc.64.txt
+Start time: 2026-05-05 18:42:22
+================== lb: 10 ub: 12 ================== at time: 
+[struction:start] n=64 m=1473 clique_reduced=0 lb=10 ub=12
+Start time: 2026-05-05 18:42:22
+Start time: 2026-05-05 18:42:22
+Start time: 2026-05-05 18:42:22
+Start time: 2026-05-05 18:42:22
+Start time: 2026-05-05 18:42:22
+Start time: 2026-05-05 18:42:22
+Start time: 2026-05-05 18:42:22
+Start time: 2026-05-05 18:42:22
+Start time: 2026-05-05 18:42:22
+[struction:end] n=1 m=0 clique_reduced=9 time_s=0.009
+
+================== lb: 10 ub: 12 ================== at time: 9ms
+Start time: 2026-05-05 18:42:22
+Vertex queue/removed: 0/1 - Edge queue/removed: 0/0
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 10 ub: 11 ================== at time: 9ms
+Start time: 2026-05-05 18:42:22
+Vertex queue/removed: 0/1 - Edge queue/removed: 0/0
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 10 ub: 10 ================== at time: 9ms
+Clique number: 10
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 9ms

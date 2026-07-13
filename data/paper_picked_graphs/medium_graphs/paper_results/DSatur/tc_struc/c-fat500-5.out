@@ -1,0 +1,11 @@
+******************** Computing graph: c-fat500-5.txt
+Start time: 2026-05-31 02:38:04
+================== lb: 64 ub: 64 ================== at time: 2ms
+[struction:start] n=500 m=23191 clique_reduced=0 lb=64 ub=64
+Start time: 2026-05-31 02:38:04
+[struction:end] n=500 m=23191 clique_reduced=0 time_s=0.183
+
+================== lb: 64 ub: 64 ================== at time: 185ms
+Clique number: 64
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 185ms

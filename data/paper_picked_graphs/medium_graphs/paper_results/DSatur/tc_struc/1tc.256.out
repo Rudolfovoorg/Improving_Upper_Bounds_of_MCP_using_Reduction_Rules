@@ -1,0 +1,108 @@
+******************** Computing graph: 1tc.256.txt
+Start time: 2026-05-31 05:35:09
+================== lb: 63 ub: 69 ================== at time: 1ms
+[struction:start] n=256 m=31328 clique_reduced=0 lb=63 ub=69
+Start time: 2026-05-31 05:35:09
+Start time: 2026-05-31 05:35:09
+Start time: 2026-05-31 05:35:09
+Start time: 2026-05-31 05:35:09
+Start time: 2026-05-31 05:35:09
+Start time: 2026-05-31 05:35:09
+Start time: 2026-05-31 05:35:09
+Start time: 2026-05-31 05:35:09
+Start time: 2026-05-31 05:35:09
+Start time: 2026-05-31 05:35:09
+Start time: 2026-05-31 05:35:09
+Start time: 2026-05-31 05:35:09
+Start time: 2026-05-31 05:35:10
+Start time: 2026-05-31 05:35:10
+Start time: 2026-05-31 05:35:10
+Start time: 2026-05-31 05:35:10
+Start time: 2026-05-31 05:35:10
+Start time: 2026-05-31 05:35:10
+Start time: 2026-05-31 05:35:10
+Start time: 2026-05-31 05:35:10
+Start time: 2026-05-31 05:35:10
+Start time: 2026-05-31 05:35:10
+Start time: 2026-05-31 05:35:10
+Start time: 2026-05-31 05:35:10
+Start time: 2026-05-31 05:35:10
+Start time: 2026-05-31 05:35:10
+Start time: 2026-05-31 05:35:10
+Start time: 2026-05-31 05:35:10
+Start time: 2026-05-31 05:35:10
+Start time: 2026-05-31 05:35:10
+Start time: 2026-05-31 05:35:10
+Start time: 2026-05-31 05:35:10
+Start time: 2026-05-31 05:35:10
+Start time: 2026-05-31 05:35:10
+Start time: 2026-05-31 05:35:10
+Start time: 2026-05-31 05:35:10
+Start time: 2026-05-31 05:35:10
+Start time: 2026-05-31 05:35:10
+Start time: 2026-05-31 05:35:10
+Start time: 2026-05-31 05:35:10
+Start time: 2026-05-31 05:35:10
+Start time: 2026-05-31 05:35:10
+Start time: 2026-05-31 05:35:10
+Start time: 2026-05-31 05:35:10
+Start time: 2026-05-31 05:35:10
+Start time: 2026-05-31 05:35:10
+Start time: 2026-05-31 05:35:10
+Start time: 2026-05-31 05:35:10
+Start time: 2026-05-31 05:35:10
+Start time: 2026-05-31 05:35:10
+Start time: 2026-05-31 05:35:10
+Start time: 2026-05-31 05:35:10
+Start time: 2026-05-31 05:35:10
+Start time: 2026-05-31 05:35:10
+Start time: 2026-05-31 05:35:10
+Start time: 2026-05-31 05:35:10
+Start time: 2026-05-31 05:35:10
+Start time: 2026-05-31 05:35:10
+Start time: 2026-05-31 05:35:10
+Start time: 2026-05-31 05:35:10
+Start time: 2026-05-31 05:35:10
+Start time: 2026-05-31 05:35:10
+[struction:end] n=1 m=0 clique_reduced=62 time_s=0.529
+
+================== lb: 63 ub: 69 ================== at time: 530ms
+Start time: 2026-05-31 05:35:10
+Vertex queue/removed: 0/1 - Edge queue/removed: 0/0
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 63 ub: 68 ================== at time: 530ms
+Start time: 2026-05-31 05:35:10
+Vertex queue/removed: 0/1 - Edge queue/removed: 0/0
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 63 ub: 67 ================== at time: 530ms
+Start time: 2026-05-31 05:35:10
+Vertex queue/removed: 0/1 - Edge queue/removed: 0/0
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 63 ub: 66 ================== at time: 530ms
+Start time: 2026-05-31 05:35:10
+Vertex queue/removed: 0/1 - Edge queue/removed: 0/0
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 63 ub: 65 ================== at time: 530ms
+Start time: 2026-05-31 05:35:10
+Vertex queue/removed: 0/1 - Edge queue/removed: 0/0
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 63 ub: 64 ================== at time: 530ms
+Start time: 2026-05-31 05:35:10
+Vertex queue/removed: 0/1 - Edge queue/removed: 0/0
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 63 ub: 63 ================== at time: 530ms
+Clique number: 63
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 530ms

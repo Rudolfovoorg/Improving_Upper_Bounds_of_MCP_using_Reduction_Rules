@@ -1,0 +1,11 @@
+******************** Computing graph: san200-0-7-1.txt
+Start time: 2026-06-01 03:04:51
+================== lb: 30 ub: 30 ================== at time: 9s 562ms
+[struction:start] n=200 m=13930 clique_reduced=0 lb=30 ub=30
+Start time: 2026-06-01 03:05:01
+[struction:end] n=200 m=13930 clique_reduced=0 time_s=0.03
+
+================== lb: 30 ub: 30 ================== at time: 9s 593ms
+Clique number: 30
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 9s 593ms

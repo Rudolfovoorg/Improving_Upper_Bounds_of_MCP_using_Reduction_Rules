@@ -1,0 +1,18 @@
+******************** Computing graph: C125-9.txt
+Start time: 2026-05-31 22:57:06
+-------------->Current upperbound is: 37 at d: 0 (lowerbound: 34) at time: 115ms
+Start time: 2026-05-31 22:57:07
+Vertex queue/removed:   0/125 - Edge queue/removed:    0/6963
+Execute time: : 1s 698ms
+-------------->Current upperbound is: 36 at d: 0 (lowerbound: 34) at time: 1s 813ms
+Start time: 2026-05-31 22:57:08
+Vertex queue/removed:   0/125 - Edge queue/removed:    0/6963
+Execute time: : 1s 701ms
+-------------->Current upperbound is: 35 at d: 0 (lowerbound: 34) at time: 3s 514ms
+Start time: 2026-05-31 22:57:10
+Vertex queue/removed:   0/125 - Edge queue/removed:    0/6963
+Execute time: : 31s 864ms
+-------------->Current upperbound is: 34 at d: 0 (lowerbound: 34) at time: 35s 379ms
+Clique number: 34
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 35s 379ms

@@ -1,0 +1,53 @@
+******************** Computing graph: sanr200-0-9.txt
+Start time: 2026-05-31 15:28:05
+================== lb: 42 ub: 49 ================== at time: 863ms
+[struction:start] n=200 m=17863 clique_reduced=0 lb=42 ub=49
+Start time: 2026-05-31 15:28:06
+[struction:end] n=200 m=17863 clique_reduced=0 time_s=0.021
+
+================== lb: 42 ub: 49 ================== at time: 884ms
+Start time: 2026-05-31 15:28:06
+Vertex queue/removed:   0/200 - Edge queue/removed:     0/17863
+Execute time: : 14s 382ms
+[truss] d=0 n=0 m=0
+
+================== lb: 42 ub: 48 ================== at time: 15s 266ms
+Start time: 2026-05-31 15:28:21
+Vertex queue/removed:   0/200 - Edge queue/removed:     0/17863
+Execute time: : 14s 380ms
+[truss] d=0 n=0 m=0
+
+================== lb: 42 ub: 47 ================== at time: 29s 647ms
+Start time: 2026-05-31 15:28:35
+Vertex queue/removed:   0/200 - Edge queue/removed:     0/17863
+Execute time: : 14s 377ms
+[truss] d=0 n=0 m=0
+
+================== lb: 42 ub: 46 ================== at time: 44s 24ms
+Start time: 2026-05-31 15:28:49
+Vertex queue/removed:   0/200 - Edge queue/removed:     0/17863
+Execute time: : 16s 403ms
+[truss] d=0 n=0 m=0
+
+================== lb: 42 ub: 45 ================== at time: 1m 428ms
+Start time: 2026-05-31 15:29:06
+Vertex queue/removed:   0/200 - Edge queue/removed:     0/17863
+Execute time: : 6m 38s 764ms
+[truss] d=0 n=0 m=0
+
+================== lb: 42 ub: 44 ================== at time: 7m 39s 194ms
+Start time: 2026-05-31 15:35:45
+Vertex queue/removed:   0/200 - Edge queue/removed:     0/17863
+Execute time: : 6m 39s 448ms
+[truss] d=0 n=0 m=0
+
+================== lb: 42 ub: 43 ================== at time: 14m 18s 643ms
+Start time: 2026-05-31 15:42:24
+Vertex queue/removed:   0/200 - Edge queue/removed:     0/17863
+Execute time: : 9m 17s 482ms
+[truss] d=0 n=0 m=0
+
+================== lb: 42 ub: 42 ================== at time: 23m 36s 127ms
+Clique number: 42
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 23m 36s 127ms

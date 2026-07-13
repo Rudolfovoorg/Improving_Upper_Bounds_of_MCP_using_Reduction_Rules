@@ -1,0 +1,62 @@
+srun -u -p rome -N 1 -n 1 -c 24 --cpu-bind=cores ./ub_improve_24thr C500-9.txt trivial sdp tc 78 83
+MOSEK cores: 24
+******************** Computing graph: C500-9.txt
+Start time: 2026-05-24 18:30:36
+-------------->Current upperbound is: 83 at d: 0 (lowerbound: 78) at time:
+Start time: 2026-05-24 18:30:36
+Vertex queue/removed:   0/500 - Edge queue/removed:      0/112332
+Execute time: : 21m 40s 946ms
+-------------->Current upperbound is: 82 at d: 0 (lowerbound: 78) at time: 21m 40s 946ms
+Start time: 2026-05-24 18:52:17
+Vertex queue/removed:   0/500 - Edge queue/removed:      0/112332
+Execute time: : 21m 41s 149ms
+-------------->Current upperbound is: 81 at d: 0 (lowerbound: 78) at time: 43m 22s 95ms
+Start time: 2026-05-24 19:13:58
+Vertex queue/removed:   0/500 - Edge queue/removed:      0/112332
+Execute time: : 21m 41s 269ms
+-------------->Current upperbound is: 80 at d: 0 (lowerbound: 78) at time: 1h 5m 3s 365ms
+Start time: 2026-05-24 19:35:39
+Vertex queue/removed:   0/500 - Edge queue/removed:      0/112332
+Execute time: : 21m 41s 185ms
+-------------->Current upperbound is: 79 at d: 0 (lowerbound: 78) at time: 1h 26m 44s 551ms
+Start time: 2026-05-24 19:57:20
+Vertex queue/removed:   0/500 - Edge queue/removed:      0/112332
+Execute time: : 23m 19s 28ms
+
+Start time: 2026-05-24 18:30:47
+-------------->Current upperbound is: 78 at d: 0 (lowerbound: 77) at time:
+Start time: 2026-05-24 18:30:47
+Vertex queue/removed:   0/500 - Edge queue/removed:      0/112332
+Execute time: : 20h 8m 3s 172ms
+
+Start time: 2026-05-24 18:30:56
+-------------->Current upperbound is: 77 at d: 0 (lowerbound: 76) at time:
+Start time: 2026-05-24 18:30:56
+Vertex queue/removed:   0/500 - Edge queue/removed:      0/112332
+Execute time: : 20h 9m 5s 981ms
+
+Start time: 2026-05-24 20:20:40
+-------------->Current upperbound is: 76 at d: 0 (lowerbound: 75) at time:
+Start time: 2026-05-24 20:20:40
+Vertex queue/removed:   0/500 - Edge queue/removed:      0/112332
+Execute time: : 20h 25s 599ms
+
+Start time: 2026-05-24 22:51:27
+-------------->Current upperbound is: 75 at d: 0 (lowerbound: 74) at time:
+Start time: 2026-05-24 22:51:27
+Vertex queue/removed:   0/500 - Edge queue/removed:      0/112332
+Execute time: : 20h 5m 41s 126ms
+
+Start time: 2026-05-24 22:51:27
+-------------->Current upperbound is: 74 at d: 0 (lowerbound: 73) at time:
+Start time: 2026-05-24 22:51:27
+Vertex queue/removed:   0/500 - Edge queue/removed:      0/112332
+Execute time: : 23h 37s 617ms
+
+Start time: 2026-05-25 06:54:57
+-------------->Current upperbound is: 73 at d: 0 (lowerbound: 72) at time:
+Start time: 2026-05-25 06:54:57
+2Vertex queue/removed: 489/  0 - Edge queue/removed:  83818/   419          srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+[2026-05-28T07:00:06.020] error: *** STEP 1914.0 ON cn50 CANCELLED AT 2026-05-28T07:00:06 DUE TO TIME LIMIT ***
+srun: error: cn50: task 0: Terminated
+srun: Terminating StepId=1914.0

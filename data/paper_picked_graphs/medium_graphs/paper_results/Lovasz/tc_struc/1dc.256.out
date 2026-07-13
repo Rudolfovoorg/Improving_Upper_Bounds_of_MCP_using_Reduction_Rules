@@ -1,0 +1,14 @@
+******************** Computing graph: 1dc.256.txt
+Start time: 2026-05-31 18:20:24
+================== lb: 30 ub: 30 ================== at time: 4s 550ms
+[struction:start] n=256 m=28801 clique_reduced=0 lb=30 ub=30
+Start time: 2026-05-31 18:20:29
+Start time: 2026-05-31 18:20:29
+Start time: 2026-05-31 18:20:29
+Start time: 2026-05-31 18:20:29
+[struction:end] n=250 m=26767 clique_reduced=3 time_s=0.173
+
+================== lb: 30 ub: 30 ================== at time: 4s 724ms
+Clique number: 30
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 4s 724ms

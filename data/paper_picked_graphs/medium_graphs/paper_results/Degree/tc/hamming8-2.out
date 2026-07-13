@@ -1,0 +1,130 @@
+******************** Computing graph: hamming8-2.txt
+Start time: 2026-05-30 02:08:33
+-------------->Current upperbound is: 248 at d: 0 (lowerbound: 128) at time: 
+Start time: 2026-05-30 02:08:33
+Vertex queue/removed:   0/256 - Edge queue/removed:     0/31616
+Execute time: : 3ms
+-------------->Current upperbound is: 247 at d: 0 (lowerbound: 128) at time: 3ms
+Start time: 2026-05-30 02:08:33
+Vertex queue/removed:   0/256 - Edge queue/removed:     0/31616
+Execute time: : 2ms
+-------------->Current upperbound is: 246 at d: 0 (lowerbound: 128) at time: 6ms
+Start time: 2026-05-30 02:08:33
+Vertex queue/removed:   0/256 - Edge queue/removed:     0/31616
+Execute time: : 2ms
+-------------->Current upperbound is: 245 at d: 0 (lowerbound: 128) at time: 9ms
+Start time: 2026-05-30 02:08:33
+Vertex queue/removed:   0/256 - Edge queue/removed:     0/31616
+Execute time: : 2ms
+-------------->Current upperbound is: 244 at d: 0 (lowerbound: 128) at time: 11ms
+Start time: 2026-05-30 02:08:33
+Vertex queue/removed:   0/256 - Edge queue/removed:     0/31616
+Execute time: : 2ms
+-------------->Current upperbound is: 243 at d: 0 (lowerbound: 128) at time: 14ms
+Start time: 2026-05-30 02:08:33
+Vertex queue/removed:   0/256 - Edge queue/removed:     0/31616
+Execute time: : 2ms
+-------------->Current upperbound is: 242 at d: 0 (lowerbound: 128) at time: 16ms
+Start time: 2026-05-30 02:08:33
+Vertex queue/removed:   0/256 - Edge queue/removed:     0/31616
+Execute time: : 992ms
+-------------->Current upperbound is: 241 at d: 0 (lowerbound: 128) at time: 1s 9ms
+Start time: 2026-05-30 02:08:34
+Vertex queue/removed:   0/256 - Edge queue/removed:     0/31616
+Execute time: : 984ms
+-------------->Current upperbound is: 240 at d: 0 (lowerbound: 128) at time: 1s 995ms
+Start time: 2026-05-30 02:08:35
+Vertex queue/removed:   0/256 - Edge queue/removed:     0/31616
+Execute time: : 983ms
+-------------->Current upperbound is: 239 at d: 0 (lowerbound: 128) at time: 2s 979ms
+Start time: 2026-05-30 02:08:36
+Vertex queue/removed:   0/256 - Edge queue/removed:     0/31616
+Execute time: : 985ms
+-------------->Current upperbound is: 238 at d: 0 (lowerbound: 128) at time: 3s 965ms
+Start time: 2026-05-30 02:08:37
+Vertex queue/removed:   0/256 - Edge queue/removed:     0/31616
+Execute time: : 983ms
+-------------->Current upperbound is: 237 at d: 0 (lowerbound: 128) at time: 4s 949ms
+Start time: 2026-05-30 02:08:38
+Vertex queue/removed:   0/256 - Edge queue/removed:     0/31616
+Execute time: : 984ms
+-------------->Current upperbound is: 236 at d: 0 (lowerbound: 128) at time: 5s 934ms
+Start time: 2026-05-30 02:08:39
+Vertex queue/removed:   0/256 - Edge queue/removed:     0/31616
+Execute time: : 984ms
+-------------->Current upperbound is: 235 at d: 0 (lowerbound: 128) at time: 6s 919ms
+Start time: 2026-05-30 02:08:40
+Vertex queue/removed:   0/256 - Edge queue/removed:     0/31616
+Execute time: : 984ms
+-------------->Current upperbound is: 234 at d: 0 (lowerbound: 128) at time: 7s 904ms
+Start time: 2026-05-30 02:08:41
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/    0
+Execute time: : 267ms
+==============> Incrementing d to 1
+-------------->Current upperbound is: 234 at d: 1 (lowerbound: 128) at time: 8s 172ms
+Start time: 2026-05-30 02:08:41
+Vertex queue/removed:   0/256 - Edge queue/removed:     0/31616
+Execute time: : 1s 17ms
+-------------->Current upperbound is: 233 at d: 1 (lowerbound: 128) at time: 9s 190ms
+Start time: 2026-05-30 02:08:42
+Vertex queue/removed:   0/256 - Edge queue/removed:     0/31616
+Execute time: : 1s 22ms
+-------------->Current upperbound is: 232 at d: 1 (lowerbound: 128) at time: 10s 214ms
+Start time: 2026-05-30 02:08:43
+Vertex queue/removed:   0/256 - Edge queue/removed:     0/31616
+Execute time: : 1s 42ms
+-------------->Current upperbound is: 231 at d: 1 (lowerbound: 128) at time: 11s 258ms
+Start time: 2026-05-30 02:08:44
+Vertex queue/removed:   0/256 - Edge queue/removed:     0/31616
+Execute time: : 1s 64ms
+-------------->Current upperbound is: 230 at d: 1 (lowerbound: 128) at time: 12s 324ms
+Start time: 2026-05-30 02:08:45
+Vertex queue/removed:   0/256 - Edge queue/removed:     0/31616
+Execute time: : 1s 76ms
+-------------->Current upperbound is: 229 at d: 1 (lowerbound: 128) at time: 13s 400ms
+Start time: 2026-05-30 02:08:47
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/    0
+Execute time: : 1s 597ms
+==============> Incrementing d to 2
+-------------->Current upperbound is: 229 at d: 2 (lowerbound: 128) at time: 14s 999ms
+Start time: 2026-05-30 02:08:48
+Vertex queue/removed:   0/256 - Edge queue/removed:     0/31616
+Execute time: : 1s 729ms
+-------------->Current upperbound is: 228 at d: 2 (lowerbound: 128) at time: 16s 730ms
+Start time: 2026-05-30 02:08:50
+Vertex queue/removed:   0/256 - Edge queue/removed:     0/31616
+Execute time: : 2s 636ms
+-------------->Current upperbound is: 227 at d: 2 (lowerbound: 128) at time: 19s 368ms
+Start time: 2026-05-30 02:08:52
+Vertex queue/removed:   0/256 - Edge queue/removed:     0/31616
+Execute time: : 3s 566ms
+-------------->Current upperbound is: 226 at d: 2 (lowerbound: 128) at time: 22s 935ms
+Start time: 2026-05-30 02:08:56
+Vertex queue/removed:   0/256 - Edge queue/removed:     0/31616
+Execute time: : 5s 53ms
+-------------->Current upperbound is: 225 at d: 2 (lowerbound: 128) at time: 27s 989ms
+Start time: 2026-05-30 02:09:01
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/    0
+Execute time: : 3m 15s 170ms
+==============> Incrementing d to 3
+-------------->Current upperbound is: 225 at d: 3 (lowerbound: 128) at time: 3m 43s 168ms
+Start time: 2026-05-30 02:12:16
+Vertex queue/removed:   0/256 - Edge queue/removed:     0/31616
+Execute time: : 11s 118ms
+-------------->Current upperbound is: 224 at d: 3 (lowerbound: 128) at time: 3m 54s 287ms
+Start time: 2026-05-30 02:12:27
+Vertex queue/removed:   0/256 - Edge queue/removed:     0/31616
+Execute time: : 17s 975ms
+-------------->Current upperbound is: 223 at d: 3 (lowerbound: 128) at time: 4m 12s 263ms
+Start time: 2026-05-30 02:12:45
+Vertex queue/removed:   0/256 - Edge queue/removed:     0/31616
+Execute time: : 30s 181ms
+-------------->Current upperbound is: 222 at d: 3 (lowerbound: 128) at time: 4m 42s 445ms
+Start time: 2026-05-30 02:13:16
+Vertex queue/removed:   0/256 - Edge queue/removed:     0/31616
+Execute time: : 1m 6s 792ms
+-------------->Current upperbound is: 221 at d: 3 (lowerbound: 128) at time: 5m 49s 238ms
+Start time: 2026-05-30 02:14:22
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-05-30 02:33:33

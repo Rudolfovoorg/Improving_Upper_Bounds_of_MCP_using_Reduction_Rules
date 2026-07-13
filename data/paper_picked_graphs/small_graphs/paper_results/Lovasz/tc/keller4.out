@@ -1,0 +1,18 @@
+******************** Computing graph: keller4.txt
+Start time: 2026-05-31 23:27:40
+-------------->Current upperbound is: 14 at d: 0 (lowerbound: 11) at time: 7s 728ms
+Start time: 2026-05-31 23:27:48
+Vertex queue/removed:   0/171 - Edge queue/removed:    0/9435
+Execute time: : 20s 902ms
+-------------->Current upperbound is: 13 at d: 0 (lowerbound: 11) at time: 28s 631ms
+Start time: 2026-05-31 23:28:09
+Vertex queue/removed:   0/171 - Edge queue/removed:    0/9435
+Execute time: : 20s 877ms
+-------------->Current upperbound is: 12 at d: 0 (lowerbound: 11) at time: 49s 509ms
+Start time: 2026-05-31 23:28:29
+Vertex queue/removed:   0/171 - Edge queue/removed:    0/9435
+Execute time: : 22s 538ms
+-------------->Current upperbound is: 11 at d: 0 (lowerbound: 11) at time: 1m 12s 48ms
+Clique number: 11
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 1m 12s 48ms

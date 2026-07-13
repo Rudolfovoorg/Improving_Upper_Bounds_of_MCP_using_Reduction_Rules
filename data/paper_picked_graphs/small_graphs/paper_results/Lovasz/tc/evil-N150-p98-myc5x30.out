@@ -1,0 +1,28 @@
+******************** Computing graph: evil-N150-p98-myc5x30.txt
+Start time: 2026-05-31 23:55:23
+-------------->Current upperbound is: 65 at d: 0 (lowerbound: 60) at time: 91ms
+Start time: 2026-05-31 23:55:23
+Vertex queue/removed:   0/150 - Edge queue/removed:     0/10837
+Execute time: : 3s 207ms
+-------------->Current upperbound is: 64 at d: 0 (lowerbound: 60) at time: 3s 299ms
+Start time: 2026-05-31 23:55:26
+Vertex queue/removed:   0/150 - Edge queue/removed:     0/10837
+Execute time: : 3s 205ms
+-------------->Current upperbound is: 63 at d: 0 (lowerbound: 60) at time: 6s 504ms
+Start time: 2026-05-31 23:55:30
+Vertex queue/removed:   0/150 - Edge queue/removed:     0/10837
+Execute time: : 1m 39s 202ms
+-------------->Current upperbound is: 62 at d: 0 (lowerbound: 60) at time: 1m 45s 707ms
+Start time: 2026-05-31 23:57:09
+Vertex queue/removed:   0/150 - Edge queue/removed:     0/10837
+Execute time: : 1m 42s 334ms
+-------------->Current upperbound is: 61 at d: 0 (lowerbound: 60) at time: 3m 28s 42ms
+Start time: 2026-05-31 23:58:51
+Vertex queue/removed:   0/  1 - Edge queue/removed:     0/  140
+Execute time: : 12m 16s 750ms
+==============> Incrementing d to 1
+-------------->Current upperbound is: 61 at d: 1 (lowerbound: 60) at time: 15m 44s 872ms
+Start time: 2026-06-01 00:11:08
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-06-01 00:20:23

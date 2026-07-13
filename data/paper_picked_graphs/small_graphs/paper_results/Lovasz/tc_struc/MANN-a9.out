@@ -1,0 +1,31 @@
+******************** Computing graph: MANN-a9.txt
+Start time: 2026-06-01 01:24:48
+================== lb: 16 ub: 17 ================== at time: 11ms
+[struction:start] n=45 m=918 clique_reduced=0 lb=16 ub=17
+Start time: 2026-06-01 01:24:48
+Start time: 2026-06-01 01:24:48
+Start time: 2026-06-01 01:24:48
+Start time: 2026-06-01 01:24:48
+Start time: 2026-06-01 01:24:48
+Start time: 2026-06-01 01:24:48
+Start time: 2026-06-01 01:24:48
+Start time: 2026-06-01 01:24:48
+Start time: 2026-06-01 01:24:48
+Start time: 2026-06-01 01:24:48
+Start time: 2026-06-01 01:24:48
+Start time: 2026-06-01 01:24:48
+Start time: 2026-06-01 01:24:48
+Start time: 2026-06-01 01:24:48
+Start time: 2026-06-01 01:24:48
+[struction:end] n=42 m=0 clique_reduced=15 time_s=0.002
+
+================== lb: 16 ub: 17 ================== at time: 13ms
+Start time: 2026-06-01 01:24:48
+Vertex queue/removed:  0/42 - Edge queue/removed: 0/0
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 16 ub: 16 ================== at time: 13ms
+Clique number: 16
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 13ms

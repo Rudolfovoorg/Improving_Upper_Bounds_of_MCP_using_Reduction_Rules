@@ -1,0 +1,59 @@
+******************** Computing graph: hamming8-4.txt
+Start time: 2026-05-31 02:12:52
+================== lb: 16 ub: 24 ================== at time: 
+[struction:start] n=256 m=20864 clique_reduced=0 lb=16 ub=24
+Start time: 2026-05-31 02:12:52
+[struction:end] n=256 m=20864 clique_reduced=0 time_s=0.086
+
+================== lb: 16 ub: 24 ================== at time: 87ms
+Start time: 2026-05-31 02:12:52
+Vertex queue/removed:   0/256 - Edge queue/removed:     0/20864
+Execute time: : 37ms
+[truss] d=0 n=0 m=0
+
+================== lb: 16 ub: 23 ================== at time: 124ms
+Start time: 2026-05-31 02:12:52
+Vertex queue/removed:   0/256 - Edge queue/removed:     0/20864
+Execute time: : 37ms
+[truss] d=0 n=0 m=0
+
+================== lb: 16 ub: 22 ================== at time: 161ms
+Start time: 2026-05-31 02:12:52
+Vertex queue/removed:   0/256 - Edge queue/removed:     0/20864
+Execute time: : 37ms
+[truss] d=0 n=0 m=0
+
+================== lb: 16 ub: 21 ================== at time: 198ms
+Start time: 2026-05-31 02:12:52
+Vertex queue/removed:   0/256 - Edge queue/removed:     0/20864
+Execute time: : 73ms
+[truss] d=0 n=0 m=0
+
+================== lb: 16 ub: 20 ================== at time: 272ms
+Start time: 2026-05-31 02:12:52
+Vertex queue/removed:   0/256 - Edge queue/removed:     0/20864
+Execute time: : 115ms
+[truss] d=0 n=0 m=0
+
+================== lb: 16 ub: 19 ================== at time: 388ms
+Start time: 2026-05-31 02:12:52
+Vertex queue/removed:   0/256 - Edge queue/removed:     0/20864
+Execute time: : 164ms
+[truss] d=0 n=0 m=0
+
+================== lb: 16 ub: 18 ================== at time: 552ms
+Start time: 2026-05-31 02:12:52
+Vertex queue/removed:   0/256 - Edge queue/removed:     0/20864
+Execute time: : 281ms
+[truss] d=0 n=0 m=0
+
+================== lb: 16 ub: 17 ================== at time: 833ms
+Start time: 2026-05-31 02:12:53
+Vertex queue/removed:   0/256 - Edge queue/removed:     0/20864
+Execute time: : 5s 75ms
+[truss] d=0 n=0 m=0
+
+================== lb: 16 ub: 16 ================== at time: 5s 909ms
+Clique number: 16
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 5s 909ms

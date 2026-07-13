@@ -1,0 +1,27 @@
+******************** Computing graph: evil-N210-p98-myc5x42.txt
+Start time: 2026-05-31 08:35:32
+-------------->Current upperbound is: 90 at d: 0 (lowerbound: 84) at time: 289ms
+Start time: 2026-05-31 08:35:32
+Vertex queue/removed:   0/210 - Edge queue/removed:     0/21404
+Execute time: : 11s 85ms
+-------------->Current upperbound is: 89 at d: 0 (lowerbound: 84) at time: 11s 374ms
+Start time: 2026-05-31 08:35:43
+Vertex queue/removed:   0/210 - Edge queue/removed:     0/21404
+Execute time: : 11s 89ms
+-------------->Current upperbound is: 88 at d: 0 (lowerbound: 84) at time: 22s 464ms
+Start time: 2026-05-31 08:35:54
+Vertex queue/removed:   0/210 - Edge queue/removed:     0/21404
+Execute time: : 11s 917ms
+-------------->Current upperbound is: 87 at d: 0 (lowerbound: 84) at time: 34s 382ms
+Start time: 2026-05-31 08:36:06
+Vertex queue/removed:   0/210 - Edge queue/removed:     0/21404
+Execute time: : 7m 56s 378ms
+-------------->Current upperbound is: 86 at d: 0 (lowerbound: 84) at time: 8m 30s 761ms
+Start time: 2026-05-31 08:44:03
+Vertex queue/removed:   0/210 - Edge queue/removed:     0/21404
+Execute time: : 8m 10s 789ms
+-------------->Current upperbound is: 85 at d: 0 (lowerbound: 84) at time: 16m 41s 552ms
+Start time: 2026-05-31 08:52:13
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-05-31 09:00:32

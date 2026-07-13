@@ -1,0 +1,29 @@
+******************** Computing graph: san200-0-9-1.txt
+Start time: 2026-05-31 01:22:43
+================== lb: 70 ub: 73 ================== at time: 1ms
+[struction:start] n=200 m=17910 clique_reduced=0 lb=70 ub=73
+Start time: 2026-05-31 01:22:43
+[struction:end] n=200 m=17910 clique_reduced=0 time_s=0.021
+
+================== lb: 70 ub: 73 ================== at time: 22ms
+Start time: 2026-05-31 01:22:43
+Vertex queue/removed:   0/200 - Edge queue/removed:     0/17910
+Execute time: : 38ms
+[truss] d=0 n=0 m=0
+
+================== lb: 70 ub: 72 ================== at time: 60ms
+Start time: 2026-05-31 01:22:43
+Vertex queue/removed:   0/200 - Edge queue/removed:     0/17910
+Execute time: : 37ms
+[truss] d=0 n=0 m=0
+
+================== lb: 70 ub: 71 ================== at time: 98ms
+Start time: 2026-05-31 01:22:44
+Vertex queue/removed:   0/200 - Edge queue/removed:     0/17910
+Execute time: : 37ms
+[truss] d=0 n=0 m=0
+
+================== lb: 70 ub: 70 ================== at time: 136ms
+Clique number: 70
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 136ms

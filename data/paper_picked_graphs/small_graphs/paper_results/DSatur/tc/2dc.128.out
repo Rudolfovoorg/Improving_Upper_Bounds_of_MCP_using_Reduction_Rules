@@ -1,0 +1,9 @@
+******************** Computing graph: 2dc.128.txt
+Start time: 2026-05-05 13:12:57
+-------------->Current upperbound is: 6 at d: 0 (lowerbound: 5) at time: 
+Start time: 2026-05-05 13:12:57
+Vertex queue/removed:   0/128 - Edge queue/removed:    0/2955
+Execute time: : 1ms
+Clique number: 5
+Clique vertices (starting with 1): [1, 1, 1, 1, 1]
+Execute time: : 2ms

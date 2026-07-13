@@ -1,0 +1,91 @@
+******************** Computing graph: evil-N180-p98-myc5x36.txt
+Start time: 2026-05-31 15:02:27
+================== lb: 72 ub: 77 ================== at time: 138ms
+[struction:start] n=180 m=15671 clique_reduced=0 lb=72 ub=77
+Start time: 2026-05-31 15:02:27
+Start time: 2026-05-31 15:02:27
+Start time: 2026-05-31 15:02:27
+Start time: 2026-05-31 15:02:27
+Start time: 2026-05-31 15:02:27
+Start time: 2026-05-31 15:02:27
+Start time: 2026-05-31 15:02:27
+Start time: 2026-05-31 15:02:27
+Start time: 2026-05-31 15:02:27
+Start time: 2026-05-31 15:02:27
+Start time: 2026-05-31 15:02:27
+Start time: 2026-05-31 15:02:27
+Start time: 2026-05-31 15:02:27
+Start time: 2026-05-31 15:02:27
+Start time: 2026-05-31 15:02:27
+Start time: 2026-05-31 15:02:27
+Start time: 2026-05-31 15:02:27
+Start time: 2026-05-31 15:02:27
+Start time: 2026-05-31 15:02:27
+Start time: 2026-05-31 15:02:27
+Start time: 2026-05-31 15:02:27
+Start time: 2026-05-31 15:02:27
+Start time: 2026-05-31 15:02:27
+Start time: 2026-05-31 15:02:27
+Start time: 2026-05-31 15:02:27
+Start time: 2026-05-31 15:02:27
+Start time: 2026-05-31 15:02:27
+Start time: 2026-05-31 15:02:27
+Start time: 2026-05-31 15:02:27
+Start time: 2026-05-31 15:02:27
+Start time: 2026-05-31 15:02:27
+Start time: 2026-05-31 15:02:27
+Start time: 2026-05-31 15:02:27
+Start time: 2026-05-31 15:02:27
+Start time: 2026-05-31 15:02:27
+Start time: 2026-05-31 15:02:27
+Start time: 2026-05-31 15:02:27
+Start time: 2026-05-31 15:02:27
+Start time: 2026-05-31 15:02:27
+Start time: 2026-05-31 15:02:27
+Start time: 2026-05-31 15:02:27
+Start time: 2026-05-31 15:02:27
+Start time: 2026-05-31 15:02:27
+Start time: 2026-05-31 15:02:27
+Start time: 2026-05-31 15:02:28
+Start time: 2026-05-31 15:02:28
+Start time: 2026-05-31 15:02:28
+Start time: 2026-05-31 15:02:28
+Start time: 2026-05-31 15:02:28
+Start time: 2026-05-31 15:02:28
+Start time: 2026-05-31 15:02:28
+[struction:end] n=254 m=14368 clique_reduced=50 time_s=0.513
+
+================== lb: 72 ub: 77 ================== at time: 651ms
+Start time: 2026-05-31 15:02:28
+Vertex queue/removed:   0/254 - Edge queue/removed:     0/14368
+Execute time: : 7s 544ms
+[truss] d=0 n=0 m=0
+
+================== lb: 72 ub: 76 ================== at time: 8s 195ms
+Start time: 2026-05-31 15:02:35
+Vertex queue/removed:   0/254 - Edge queue/removed:     0/14368
+Execute time: : 7s 524ms
+[truss] d=0 n=0 m=0
+
+================== lb: 72 ub: 75 ================== at time: 15s 720ms
+Start time: 2026-05-31 15:02:43
+Vertex queue/removed:   0/254 - Edge queue/removed:     0/14368
+Execute time: : 7s 489ms
+[truss] d=0 n=0 m=0
+
+================== lb: 72 ub: 74 ================== at time: 23s 210ms
+Start time: 2026-05-31 15:02:50
+Vertex queue/removed:   0/254 - Edge queue/removed:     0/14368
+Execute time: : 7s 503ms
+[truss] d=0 n=0 m=0
+
+================== lb: 72 ub: 73 ================== at time: 30s 713ms
+Start time: 2026-05-31 15:02:58
+Vertex queue/removed:   0/254 - Edge queue/removed:     0/14368
+Execute time: : 7s 505ms
+[truss] d=0 n=0 m=0
+
+================== lb: 72 ub: 72 ================== at time: 38s 219ms
+Clique number: 72
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 38s 219ms

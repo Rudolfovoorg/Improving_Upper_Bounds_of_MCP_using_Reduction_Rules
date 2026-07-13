@@ -1,0 +1,10 @@
+******************** Computing graph: 1et.128.txt
+Start time: 2026-05-31 23:01:23
+-------------->Current upperbound is: 29 at d: 0 (lowerbound: 28) at time: 105ms
+Start time: 2026-05-31 23:01:23
+Vertex queue/removed:   0/128 - Edge queue/removed:    0/7456
+Execute time: : 20s 271ms
+-------------->Current upperbound is: 28 at d: 0 (lowerbound: 28) at time: 20s 376ms
+Clique number: 28
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 20s 376ms

@@ -1,0 +1,18 @@
+******************** Computing graph: evil-N230-p98-myc23x10.txt
+Start time: 2026-05-31 17:02:52
+================== lb: 20 ub: 25 ================== at time: 935ms
+[struction:start] n=230 m=24072 clique_reduced=0 lb=20 ub=25
+Start time: 2026-05-31 17:02:53
+[struction:end] n=230 m=24072 clique_reduced=0 time_s=0.029
+
+================== lb: 20 ub: 25 ================== at time: 964ms
+Start time: 2026-05-31 17:02:53
+Vertex queue/removed:   0/230 - Edge queue/removed:     0/24072
+Execute time: : 32s 243ms
+[truss] d=0 n=0 m=0
+
+================== lb: 20 ub: 24 ================== at time: 33s 208ms
+Start time: 2026-05-31 17:03:25
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-05-31 17:27:52

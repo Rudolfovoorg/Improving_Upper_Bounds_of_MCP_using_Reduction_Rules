@@ -1,0 +1,14 @@
+******************** Computing graph: evil-N300-p98-myc5x60.txt
+Start time: 2026-05-31 14:06:55
+-------------->Current upperbound is: 122 at d: 0 (lowerbound: 120) at time: 681ms
+Start time: 2026-05-31 14:06:56
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/43817
+Execute time: : 44s 73ms
+-------------->Current upperbound is: 121 at d: 0 (lowerbound: 120) at time: 44s 755ms
+Start time: 2026-05-31 14:07:40
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/43817
+Execute time: : 46s 361ms
+-------------->Current upperbound is: 120 at d: 0 (lowerbound: 120) at time: 1m 31s 117ms
+Clique number: 120
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 1m 31s 117ms

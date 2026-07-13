@@ -1,0 +1,38 @@
+******************** Computing graph: san400-0-5-1.txt
+Start time: 2026-05-30 22:53:34
+-------------->Current upperbound is: 21 at d: 0 (lowerbound: 13) at time: 1ms
+Start time: 2026-05-30 22:53:34
+Vertex queue/removed:   0/400 - Edge queue/removed:     0/39900
+Execute time: : 60ms
+-------------->Current upperbound is: 20 at d: 0 (lowerbound: 13) at time: 61ms
+Start time: 2026-05-30 22:53:34
+Vertex queue/removed:   0/400 - Edge queue/removed:     0/39900
+Execute time: : 60ms
+-------------->Current upperbound is: 19 at d: 0 (lowerbound: 13) at time: 122ms
+Start time: 2026-05-30 22:53:34
+Vertex queue/removed:   0/400 - Edge queue/removed:     0/39900
+Execute time: : 60ms
+-------------->Current upperbound is: 18 at d: 0 (lowerbound: 13) at time: 182ms
+Start time: 2026-05-30 22:53:34
+Vertex queue/removed:   0/400 - Edge queue/removed:     0/39900
+Execute time: : 60ms
+-------------->Current upperbound is: 17 at d: 0 (lowerbound: 13) at time: 243ms
+Start time: 2026-05-30 22:53:35
+Vertex queue/removed:   0/400 - Edge queue/removed:     0/39900
+Execute time: : 60ms
+-------------->Current upperbound is: 16 at d: 0 (lowerbound: 13) at time: 303ms
+Start time: 2026-05-30 22:53:35
+Vertex queue/removed:   0/400 - Edge queue/removed:     0/39900
+Execute time: : 60ms
+-------------->Current upperbound is: 15 at d: 0 (lowerbound: 13) at time: 363ms
+Start time: 2026-05-30 22:53:35
+Vertex queue/removed:   0/400 - Edge queue/removed:     0/39900
+Execute time: : 61ms
+-------------->Current upperbound is: 14 at d: 0 (lowerbound: 13) at time: 425ms
+Start time: 2026-05-30 22:53:35
+Vertex queue/removed:   0/400 - Edge queue/removed:     0/39900
+Execute time: : 73ms
+-------------->Current upperbound is: 13 at d: 0 (lowerbound: 13) at time: 499ms
+Clique number: 13
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 499ms

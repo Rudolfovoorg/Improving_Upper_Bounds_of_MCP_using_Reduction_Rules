@@ -1,0 +1,65 @@
+******************** Computing graph: 1tc.16.txt
+Start time: 2026-05-04 22:06:19
+================== lb: 8 ub: 16 ================== at time: 
+[struction:start] n=16 m=98 clique_reduced=0 lb=8 ub=16
+Start time: 2026-05-04 22:06:19
+Start time: 2026-05-04 22:06:19
+Start time: 2026-05-04 22:06:19
+Start time: 2026-05-04 22:06:19
+Start time: 2026-05-04 22:06:19
+Start time: 2026-05-04 22:06:19
+Start time: 2026-05-04 22:06:19
+[struction:end] n=1 m=0 clique_reduced=7 time_s=0
+
+================== lb: 8 ub: 16 ================== at time: 
+Start time: 2026-05-04 22:06:19
+Vertex queue/removed: 0/1 - Edge queue/removed: 0/0
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 8 ub: 15 ================== at time: 
+Start time: 2026-05-04 22:06:19
+Vertex queue/removed: 0/1 - Edge queue/removed: 0/0
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 8 ub: 14 ================== at time: 
+Start time: 2026-05-04 22:06:19
+Vertex queue/removed: 0/1 - Edge queue/removed: 0/0
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 8 ub: 13 ================== at time: 
+Start time: 2026-05-04 22:06:19
+Vertex queue/removed: 0/1 - Edge queue/removed: 0/0
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 8 ub: 12 ================== at time: 
+Start time: 2026-05-04 22:06:19
+Vertex queue/removed: 0/1 - Edge queue/removed: 0/0
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 8 ub: 11 ================== at time: 
+Start time: 2026-05-04 22:06:19
+Vertex queue/removed: 0/1 - Edge queue/removed: 0/0
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 8 ub: 10 ================== at time: 
+Start time: 2026-05-04 22:06:19
+Vertex queue/removed: 0/1 - Edge queue/removed: 0/0
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 8 ub: 9 ================== at time: 
+Start time: 2026-05-04 22:06:19
+Vertex queue/removed: 0/1 - Edge queue/removed: 0/0
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 8 ub: 8 ================== at time: 
+Clique number: 8
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 

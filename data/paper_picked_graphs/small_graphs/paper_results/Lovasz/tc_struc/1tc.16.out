@@ -1,0 +1,17 @@
+******************** Computing graph: 1tc.16.txt
+Start time: 2026-06-01 01:24:48
+================== lb: 8 ub: 8 ================== at time: 7ms
+[struction:start] n=16 m=98 clique_reduced=0 lb=8 ub=8
+Start time: 2026-06-01 01:24:48
+Start time: 2026-06-01 01:24:48
+Start time: 2026-06-01 01:24:48
+Start time: 2026-06-01 01:24:48
+Start time: 2026-06-01 01:24:48
+Start time: 2026-06-01 01:24:48
+Start time: 2026-06-01 01:24:48
+[struction:end] n=1 m=0 clique_reduced=7 time_s=0
+
+================== lb: 8 ub: 8 ================== at time: 7ms
+Clique number: 8
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 7ms

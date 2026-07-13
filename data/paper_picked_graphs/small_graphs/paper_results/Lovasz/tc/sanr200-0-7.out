@@ -1,0 +1,26 @@
+******************** Computing graph: sanr200-0-7.txt
+Start time: 2026-06-01 00:51:54
+-------------->Current upperbound is: 23 at d: 0 (lowerbound: 18) at time: 13s 598ms
+Start time: 2026-06-01 00:52:07
+Vertex queue/removed:   0/200 - Edge queue/removed:     0/13868
+Execute time: : 39s 933ms
+-------------->Current upperbound is: 22 at d: 0 (lowerbound: 18) at time: 53s 532ms
+Start time: 2026-06-01 00:52:47
+Vertex queue/removed:   0/200 - Edge queue/removed:     0/13868
+Execute time: : 39s 939ms
+-------------->Current upperbound is: 21 at d: 0 (lowerbound: 18) at time: 1m 33s 471ms
+Start time: 2026-06-01 00:53:27
+Vertex queue/removed:   0/200 - Edge queue/removed:     0/13868
+Execute time: : 39s 938ms
+-------------->Current upperbound is: 20 at d: 0 (lowerbound: 18) at time: 2m 13s 409ms
+Start time: 2026-06-01 00:54:07
+Vertex queue/removed:   0/200 - Edge queue/removed:     0/13868
+Execute time: : 1m 25s 893ms
+-------------->Current upperbound is: 19 at d: 0 (lowerbound: 18) at time: 3m 39s 303ms
+Start time: 2026-06-01 00:55:33
+Vertex queue/removed:   0/200 - Edge queue/removed:     0/13868
+Execute time: : 8m 32s 482ms
+-------------->Current upperbound is: 18 at d: 0 (lowerbound: 18) at time: 12m 11s 786ms
+Clique number: 18
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 12m 11s 786ms

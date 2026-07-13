@@ -1,0 +1,25 @@
+******************** Computing graph: 1dc.128.txt
+Start time: 2026-05-05 13:39:17
+-------------->Current upperbound is: 21 at d: 0 (lowerbound: 16) at time: 
+Start time: 2026-05-05 13:39:17
+Vertex queue/removed:   0/128 - Edge queue/removed:    0/6657
+Execute time: : 9ms
+-------------->Current upperbound is: 20 at d: 0 (lowerbound: 16) at time: 10ms
+Start time: 2026-05-05 13:39:17
+Vertex queue/removed:   0/128 - Edge queue/removed:    0/6657
+Execute time: : 10ms
+-------------->Current upperbound is: 19 at d: 0 (lowerbound: 16) at time: 20ms
+Start time: 2026-05-05 13:39:17
+Vertex queue/removed:   0/128 - Edge queue/removed:    0/6657
+Execute time: : 26ms
+-------------->Current upperbound is: 18 at d: 0 (lowerbound: 16) at time: 47ms
+Start time: 2026-05-05 13:39:17
+Vertex queue/removed:   0/128 - Edge queue/removed:    0/6657
+Execute time: : 316ms
+-------------->Current upperbound is: 17 at d: 0 (lowerbound: 16) at time: 363ms
+Start time: 2026-05-05 13:39:17
+Vertex queue/removed:   0/128 - Edge queue/removed:    0/6657
+Execute time: : 1s 684ms
+Clique number: 16
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 2s 48ms

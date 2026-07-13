@@ -1,0 +1,34 @@
+******************** Computing graph: evil-N253-p98-myc11x23.txt
+Start time: 2026-05-31 18:47:20
+================== lb: 46 ub: 55 ================== at time: 603ms
+[struction:start] n=253 m=30422 clique_reduced=0 lb=46 ub=55
+Start time: 2026-05-31 18:47:20
+Start time: 2026-05-31 18:47:20
+Start time: 2026-05-31 18:47:21
+Start time: 2026-05-31 18:47:21
+Start time: 2026-05-31 18:47:21
+[struction:end] n=253 m=30061 clique_reduced=4 time_s=0.155
+
+================== lb: 46 ub: 55 ================== at time: 758ms
+Start time: 2026-05-31 18:47:21
+Vertex queue/removed:   0/253 - Edge queue/removed:     0/30061
+Execute time: : 27s 80ms
+[truss] d=0 n=0 m=0
+
+================== lb: 46 ub: 54 ================== at time: 27s 839ms
+Start time: 2026-05-31 18:47:48
+Vertex queue/removed:   0/253 - Edge queue/removed:     0/30061
+Execute time: : 26s 977ms
+[truss] d=0 n=0 m=0
+
+================== lb: 46 ub: 53 ================== at time: 54s 817ms
+Start time: 2026-05-31 18:48:15
+Vertex queue/removed:   0/253 - Edge queue/removed:     0/30061
+Execute time: : 19m 34s 425ms
+[truss] d=0 n=0 m=0
+
+================== lb: 46 ub: 52 ================== at time: 20m 29s 244ms
+Start time: 2026-05-31 19:07:49
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-05-31 19:12:20

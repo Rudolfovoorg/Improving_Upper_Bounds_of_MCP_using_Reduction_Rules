@@ -1,0 +1,42 @@
+******************** Computing graph: C250-9.txt
+Start time: 2026-05-31 17:55:24
+================== lb: 44 ub: 56 ================== at time: 2s 435ms
+[struction:start] n=250 m=27984 clique_reduced=0 lb=44 ub=56
+Start time: 2026-05-31 17:55:27
+[struction:end] n=250 m=27984 clique_reduced=0 time_s=0.04
+
+================== lb: 44 ub: 56 ================== at time: 2s 476ms
+Start time: 2026-05-31 17:55:27
+Vertex queue/removed:   0/250 - Edge queue/removed:     0/27984
+Execute time: : 48s 198ms
+[truss] d=0 n=0 m=0
+
+================== lb: 44 ub: 55 ================== at time: 50s 674ms
+Start time: 2026-05-31 17:56:15
+Vertex queue/removed:   0/250 - Edge queue/removed:     0/27984
+Execute time: : 48s 192ms
+[truss] d=0 n=0 m=0
+
+================== lb: 44 ub: 54 ================== at time: 1m 38s 867ms
+Start time: 2026-05-31 17:57:03
+Vertex queue/removed:   0/250 - Edge queue/removed:     0/27984
+Execute time: : 48s 145ms
+[truss] d=0 n=0 m=0
+
+================== lb: 44 ub: 53 ================== at time: 2m 27s 13ms
+Start time: 2026-05-31 17:57:51
+Vertex queue/removed:   0/250 - Edge queue/removed:     0/27984
+Execute time: : 48s 168ms
+[truss] d=0 n=0 m=0
+
+================== lb: 44 ub: 52 ================== at time: 3m 15s 181ms
+Start time: 2026-05-31 17:58:39
+Vertex queue/removed:   0/250 - Edge queue/removed:     0/27984
+Execute time: : 20m 45s 599ms
+[truss] d=0 n=0 m=0
+
+================== lb: 44 ub: 51 ================== at time: 24m 782ms
+Start time: 2026-05-31 18:19:25
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-05-31 18:20:24

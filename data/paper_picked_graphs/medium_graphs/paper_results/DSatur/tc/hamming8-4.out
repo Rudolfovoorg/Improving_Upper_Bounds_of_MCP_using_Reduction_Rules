@@ -1,0 +1,38 @@
+******************** Computing graph: hamming8-4.txt
+Start time: 2026-05-30 17:51:30
+-------------->Current upperbound is: 24 at d: 0 (lowerbound: 16) at time: 
+Start time: 2026-05-30 17:51:30
+Vertex queue/removed:   0/256 - Edge queue/removed:     0/20864
+Execute time: : 37ms
+-------------->Current upperbound is: 23 at d: 0 (lowerbound: 16) at time: 38ms
+Start time: 2026-05-30 17:51:30
+Vertex queue/removed:   0/256 - Edge queue/removed:     0/20864
+Execute time: : 37ms
+-------------->Current upperbound is: 22 at d: 0 (lowerbound: 16) at time: 75ms
+Start time: 2026-05-30 17:51:30
+Vertex queue/removed:   0/256 - Edge queue/removed:     0/20864
+Execute time: : 37ms
+-------------->Current upperbound is: 21 at d: 0 (lowerbound: 16) at time: 112ms
+Start time: 2026-05-30 17:51:30
+Vertex queue/removed:   0/256 - Edge queue/removed:     0/20864
+Execute time: : 74ms
+-------------->Current upperbound is: 20 at d: 0 (lowerbound: 16) at time: 186ms
+Start time: 2026-05-30 17:51:30
+Vertex queue/removed:   0/256 - Edge queue/removed:     0/20864
+Execute time: : 115ms
+-------------->Current upperbound is: 19 at d: 0 (lowerbound: 16) at time: 302ms
+Start time: 2026-05-30 17:51:30
+Vertex queue/removed:   0/256 - Edge queue/removed:     0/20864
+Execute time: : 164ms
+-------------->Current upperbound is: 18 at d: 0 (lowerbound: 16) at time: 467ms
+Start time: 2026-05-30 17:51:30
+Vertex queue/removed:   0/256 - Edge queue/removed:     0/20864
+Execute time: : 281ms
+-------------->Current upperbound is: 17 at d: 0 (lowerbound: 16) at time: 749ms
+Start time: 2026-05-30 17:51:31
+Vertex queue/removed:   0/256 - Edge queue/removed:     0/20864
+Execute time: : 5s 76ms
+-------------->Current upperbound is: 16 at d: 0 (lowerbound: 16) at time: 5s 826ms
+Clique number: 16
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 5s 826ms

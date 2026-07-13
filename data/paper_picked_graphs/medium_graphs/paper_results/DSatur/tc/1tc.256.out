@@ -1,0 +1,30 @@
+******************** Computing graph: 1tc.256.txt
+Start time: 2026-05-30 22:26:39
+-------------->Current upperbound is: 69 at d: 0 (lowerbound: 63) at time: 1ms
+Start time: 2026-05-30 22:26:39
+Vertex queue/removed:   0/256 - Edge queue/removed:     0/31328
+Execute time: : 85ms
+-------------->Current upperbound is: 68 at d: 0 (lowerbound: 63) at time: 86ms
+Start time: 2026-05-30 22:26:40
+Vertex queue/removed:   0/256 - Edge queue/removed:     0/31328
+Execute time: : 116ms
+-------------->Current upperbound is: 67 at d: 0 (lowerbound: 63) at time: 202ms
+Start time: 2026-05-30 22:26:40
+Vertex queue/removed:   0/256 - Edge queue/removed:     0/31328
+Execute time: : 120ms
+-------------->Current upperbound is: 66 at d: 0 (lowerbound: 63) at time: 323ms
+Start time: 2026-05-30 22:26:40
+Vertex queue/removed:   0/256 - Edge queue/removed:     0/31328
+Execute time: : 457ms
+-------------->Current upperbound is: 65 at d: 0 (lowerbound: 63) at time: 781ms
+Start time: 2026-05-30 22:26:40
+Vertex queue/removed:   0/256 - Edge queue/removed:     0/31328
+Execute time: : 10s 56ms
+-------------->Current upperbound is: 64 at d: 0 (lowerbound: 63) at time: 10s 838ms
+Start time: 2026-05-30 22:26:50
+Vertex queue/removed:   0/256 - Edge queue/removed:     0/31328
+Execute time: : 1m 40s 796ms
+-------------->Current upperbound is: 63 at d: 0 (lowerbound: 63) at time: 1m 51s 635ms
+Clique number: 63
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 1m 51s 635ms

@@ -1,0 +1,29 @@
+******************** Computing graph: keller4.txt
+Start time: 2026-06-01 02:18:24
+================== lb: 11 ub: 14 ================== at time: 7s 734ms
+[struction:start] n=171 m=9435 clique_reduced=0 lb=11 ub=14
+Start time: 2026-06-01 02:18:32
+[struction:end] n=171 m=9435 clique_reduced=0 time_s=0.023
+
+================== lb: 11 ub: 14 ================== at time: 7s 758ms
+Start time: 2026-06-01 02:18:32
+Vertex queue/removed:   0/171 - Edge queue/removed:    0/9435
+Execute time: : 20s 885ms
+[truss] d=0 n=0 m=0
+
+================== lb: 11 ub: 13 ================== at time: 28s 644ms
+Start time: 2026-06-01 02:18:53
+Vertex queue/removed:   0/171 - Edge queue/removed:    0/9435
+Execute time: : 20s 897ms
+[truss] d=0 n=0 m=0
+
+================== lb: 11 ub: 12 ================== at time: 49s 541ms
+Start time: 2026-06-01 02:19:14
+Vertex queue/removed:   0/171 - Edge queue/removed:    0/9435
+Execute time: : 22s 585ms
+[truss] d=0 n=0 m=0
+
+================== lb: 11 ub: 11 ================== at time: 1m 12s 127ms
+Clique number: 11
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 1m 12s 127ms

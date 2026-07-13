@@ -1,0 +1,32 @@
+******************** Computing graph: evil-N240-p98-chv12x20.txt
+Start time: 2026-05-31 17:27:52
+================== lb: 40 ub: 49 ================== at time: 429ms
+[struction:start] n=240 m=27328 clique_reduced=0 lb=40 ub=49
+Start time: 2026-05-31 17:27:53
+Start time: 2026-05-31 17:27:53
+Start time: 2026-05-31 17:27:53
+[struction:end] n=240 m=27191 clique_reduced=2 time_s=0.08
+
+================== lb: 40 ub: 49 ================== at time: 509ms
+Start time: 2026-05-31 17:27:53
+Vertex queue/removed:   0/240 - Edge queue/removed:     0/27191
+Execute time: : 19s 782ms
+[truss] d=0 n=0 m=0
+
+================== lb: 40 ub: 48 ================== at time: 20s 292ms
+Start time: 2026-05-31 17:28:13
+Vertex queue/removed:   0/240 - Edge queue/removed:     0/27191
+Execute time: : 19s 729ms
+[truss] d=0 n=0 m=0
+
+================== lb: 40 ub: 47 ================== at time: 40s 21ms
+Start time: 2026-05-31 17:28:32
+Vertex queue/removed:   0/240 - Edge queue/removed:     0/27191
+Execute time: : 15m 19s 943ms
+[truss] d=0 n=0 m=0
+
+================== lb: 40 ub: 46 ================== at time: 15m 59s 967ms
+Start time: 2026-05-31 17:43:52
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-05-31 17:52:52

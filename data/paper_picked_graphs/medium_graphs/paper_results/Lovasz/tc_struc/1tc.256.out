@@ -1,0 +1,72 @@
+******************** Computing graph: 1tc.256.txt
+Start time: 2026-05-31 19:12:22
+================== lb: 63 ub: 63 ================== at time: 787ms
+[struction:start] n=256 m=31328 clique_reduced=0 lb=63 ub=63
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+Start time: 2026-05-31 19:12:23
+[struction:end] n=1 m=0 clique_reduced=62 time_s=0.53
+
+================== lb: 63 ub: 63 ================== at time: 1s 317ms
+Clique number: 63
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 1s 317ms

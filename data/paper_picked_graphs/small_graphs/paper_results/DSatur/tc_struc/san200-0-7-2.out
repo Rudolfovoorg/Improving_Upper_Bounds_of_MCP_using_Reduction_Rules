@@ -1,0 +1,41 @@
+******************** Computing graph: san200-0-7-2.txt
+Start time: 2026-05-05 19:39:28
+================== lb: 18 ub: 23 ================== at time: 
+[struction:start] n=200 m=13930 clique_reduced=0 lb=18 ub=23
+Start time: 2026-05-05 19:39:28
+[struction:end] n=200 m=13930 clique_reduced=0 time_s=0.033
+
+================== lb: 18 ub: 23 ================== at time: 33ms
+Start time: 2026-05-05 19:39:28
+Vertex queue/removed:   0/200 - Edge queue/removed:     0/13930
+Execute time: : 19ms
+[truss] d=0 n=0 m=0
+
+================== lb: 18 ub: 22 ================== at time: 53ms
+Start time: 2026-05-05 19:39:28
+Vertex queue/removed:   0/200 - Edge queue/removed:     0/13930
+Execute time: : 19ms
+[truss] d=0 n=0 m=0
+
+================== lb: 18 ub: 21 ================== at time: 73ms
+Start time: 2026-05-05 19:39:28
+Vertex queue/removed:   0/200 - Edge queue/removed:     0/13930
+Execute time: : 20ms
+[truss] d=0 n=0 m=0
+
+================== lb: 18 ub: 20 ================== at time: 93ms
+Start time: 2026-05-05 19:39:28
+Vertex queue/removed:   0/200 - Edge queue/removed:     0/13930
+Execute time: : 27ms
+[truss] d=0 n=0 m=0
+
+================== lb: 18 ub: 19 ================== at time: 121ms
+Start time: 2026-05-05 19:39:28
+Vertex queue/removed:   0/200 - Edge queue/removed:     0/13930
+Execute time: : 49ms
+[truss] d=0 n=0 m=0
+
+================== lb: 18 ub: 18 ================== at time: 171ms
+Clique number: 18
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 171ms

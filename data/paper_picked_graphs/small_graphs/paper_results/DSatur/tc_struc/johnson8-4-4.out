@@ -1,0 +1,29 @@
+******************** Computing graph: johnson8-4-4.txt
+Start time: 2026-05-05 18:42:23
+================== lb: 14 ub: 17 ================== at time: 
+[struction:start] n=70 m=1855 clique_reduced=0 lb=14 ub=17
+Start time: 2026-05-05 18:42:23
+[struction:end] n=70 m=1855 clique_reduced=0 time_s=0.001
+
+================== lb: 14 ub: 17 ================== at time: 1ms
+Start time: 2026-05-05 18:42:23
+Vertex queue/removed:  0/70 - Edge queue/removed:    0/1855
+Execute time: : 1ms
+[truss] d=0 n=0 m=0
+
+================== lb: 14 ub: 16 ================== at time: 3ms
+Start time: 2026-05-05 18:42:23
+Vertex queue/removed:  0/70 - Edge queue/removed:    0/1855
+Execute time: : 1ms
+[truss] d=0 n=0 m=0
+
+================== lb: 14 ub: 15 ================== at time: 5ms
+Start time: 2026-05-05 18:42:23
+Vertex queue/removed:  0/70 - Edge queue/removed:    0/1855
+Execute time: : 3ms
+[truss] d=0 n=0 m=0
+
+================== lb: 14 ub: 14 ================== at time: 8ms
+Clique number: 14
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 8ms

@@ -1,0 +1,11 @@
+******************** Computing graph: evil-N184-p98-myc23x8.txt
+Start time: 2026-05-31 06:18:27
+-------------->Current upperbound is: 20 at d: 0 (lowerbound: 16) at time: 612ms
+Start time: 2026-05-31 06:18:28
+Vertex queue/removed:   0/184 - Edge queue/removed:     0/15072
+Execute time: : 12s 491ms
+-------------->Current upperbound is: 19 at d: 0 (lowerbound: 16) at time: 13s 104ms
+Start time: 2026-05-31 06:18:40
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-05-31 06:43:27

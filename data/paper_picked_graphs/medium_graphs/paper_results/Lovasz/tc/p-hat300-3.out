@@ -1,0 +1,26 @@
+******************** Computing graph: p-hat300-3.txt
+Start time: 2026-05-31 12:56:27
+-------------->Current upperbound is: 41 at d: 0 (lowerbound: 36) at time: 1m 26s 104ms
+Start time: 2026-05-31 12:57:54
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/33390
+Execute time: : 3m 43s 689ms
+-------------->Current upperbound is: 40 at d: 0 (lowerbound: 36) at time: 5m 9s 793ms
+Start time: 2026-05-31 13:01:37
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/33390
+Execute time: : 3m 43s 674ms
+-------------->Current upperbound is: 39 at d: 0 (lowerbound: 36) at time: 8m 53s 468ms
+Start time: 2026-05-31 13:05:21
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/33390
+Execute time: : 3m 43s 582ms
+-------------->Current upperbound is: 38 at d: 0 (lowerbound: 36) at time: 12m 37s 50ms
+Start time: 2026-05-31 13:09:05
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/33390
+Execute time: : 3m 43s 806ms
+-------------->Current upperbound is: 37 at d: 0 (lowerbound: 36) at time: 16m 20s 856ms
+Start time: 2026-05-31 13:12:48
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/33390
+Execute time: : 4m 6s 429ms
+-------------->Current upperbound is: 36 at d: 0 (lowerbound: 36) at time: 20m 27s 286ms
+Clique number: 36
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 20m 27s 286ms

@@ -1,0 +1,67 @@
+******************** Computing graph: evil-N154-p98-myc11x14.txt
+Start time: 2026-06-01 02:47:29
+================== lb: 28 ub: 33 ================== at time: 120ms
+[struction:start] n=154 m=11080 clique_reduced=0 lb=28 ub=33
+Start time: 2026-06-01 02:47:29
+Start time: 2026-06-01 02:47:29
+Start time: 2026-06-01 02:47:29
+Start time: 2026-06-01 02:47:29
+Start time: 2026-06-01 02:47:29
+Start time: 2026-06-01 02:47:29
+Start time: 2026-06-01 02:47:29
+Start time: 2026-06-01 02:47:29
+Start time: 2026-06-01 02:47:29
+Start time: 2026-06-01 02:47:29
+Start time: 2026-06-01 02:47:29
+Start time: 2026-06-01 02:47:29
+Start time: 2026-06-01 02:47:29
+Start time: 2026-06-01 02:47:29
+Start time: 2026-06-01 02:47:29
+Start time: 2026-06-01 02:47:29
+Start time: 2026-06-01 02:47:29
+Start time: 2026-06-01 02:47:29
+Start time: 2026-06-01 02:47:29
+Start time: 2026-06-01 02:47:29
+Start time: 2026-06-01 02:47:29
+Start time: 2026-06-01 02:47:29
+Start time: 2026-06-01 02:47:29
+Start time: 2026-06-01 02:47:29
+Start time: 2026-06-01 02:47:29
+Start time: 2026-06-01 02:47:29
+Start time: 2026-06-01 02:47:29
+[struction:end] n=10 m=0 clique_reduced=27 time_s=0.16
+
+================== lb: 28 ub: 33 ================== at time: 280ms
+Start time: 2026-06-01 02:47:29
+Vertex queue/removed:  0/10 - Edge queue/removed: 0/0
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 28 ub: 32 ================== at time: 280ms
+Start time: 2026-06-01 02:47:29
+Vertex queue/removed:  0/10 - Edge queue/removed: 0/0
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 28 ub: 31 ================== at time: 280ms
+Start time: 2026-06-01 02:47:29
+Vertex queue/removed:  0/10 - Edge queue/removed: 0/0
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 28 ub: 30 ================== at time: 280ms
+Start time: 2026-06-01 02:47:29
+Vertex queue/removed:  0/10 - Edge queue/removed: 0/0
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 28 ub: 29 ================== at time: 280ms
+Start time: 2026-06-01 02:47:29
+Vertex queue/removed:  0/10 - Edge queue/removed: 0/0
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 28 ub: 28 ================== at time: 280ms
+Clique number: 28
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 280ms

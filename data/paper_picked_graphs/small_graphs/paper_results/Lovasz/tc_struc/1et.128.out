@@ -1,0 +1,43 @@
+******************** Computing graph: 1et.128.txt
+Start time: 2026-06-01 01:52:28
+================== lb: 28 ub: 29 ================== at time: 95ms
+[struction:start] n=128 m=7456 clique_reduced=0 lb=28 ub=29
+Start time: 2026-06-01 01:52:28
+Start time: 2026-06-01 01:52:28
+Start time: 2026-06-01 01:52:28
+Start time: 2026-06-01 01:52:28
+Start time: 2026-06-01 01:52:28
+Start time: 2026-06-01 01:52:28
+Start time: 2026-06-01 01:52:28
+Start time: 2026-06-01 01:52:28
+Start time: 2026-06-01 01:52:28
+Start time: 2026-06-01 01:52:28
+Start time: 2026-06-01 01:52:28
+Start time: 2026-06-01 01:52:28
+Start time: 2026-06-01 01:52:28
+Start time: 2026-06-01 01:52:28
+Start time: 2026-06-01 01:52:28
+Start time: 2026-06-01 01:52:28
+Start time: 2026-06-01 01:52:28
+Start time: 2026-06-01 01:52:28
+Start time: 2026-06-01 01:52:28
+Start time: 2026-06-01 01:52:28
+Start time: 2026-06-01 01:52:28
+Start time: 2026-06-01 01:52:28
+Start time: 2026-06-01 01:52:28
+Start time: 2026-06-01 01:52:28
+Start time: 2026-06-01 01:52:28
+Start time: 2026-06-01 01:52:28
+Start time: 2026-06-01 01:52:28
+[struction:end] n=11 m=0 clique_reduced=27 time_s=0.051
+
+================== lb: 28 ub: 29 ================== at time: 147ms
+Start time: 2026-06-01 01:52:28
+Vertex queue/removed:  0/11 - Edge queue/removed: 0/0
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 28 ub: 28 ================== at time: 147ms
+Clique number: 28
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 147ms

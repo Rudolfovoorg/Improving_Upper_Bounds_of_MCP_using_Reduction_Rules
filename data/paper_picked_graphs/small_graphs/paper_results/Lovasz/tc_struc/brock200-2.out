@@ -1,0 +1,23 @@
+******************** Computing graph: brock200-2.txt
+Start time: 2026-06-01 02:19:36
+================== lb: 12 ub: 14 ================== at time: 48s 848ms
+[struction:start] n=200 m=9876 clique_reduced=0 lb=12 ub=14
+Start time: 2026-06-01 02:20:25
+[struction:end] n=200 m=9876 clique_reduced=0 time_s=0.05
+
+================== lb: 12 ub: 14 ================== at time: 48s 898ms
+Start time: 2026-06-01 02:20:25
+Vertex queue/removed:   0/200 - Edge queue/removed:    0/9876
+Execute time: : 21s 29ms
+[truss] d=0 n=0 m=0
+
+================== lb: 12 ub: 13 ================== at time: 1m 9s 928ms
+Start time: 2026-06-01 02:20:46
+Vertex queue/removed:   0/200 - Edge queue/removed:    0/9876
+Execute time: : 21s 19ms
+[truss] d=0 n=0 m=0
+
+================== lb: 12 ub: 12 ================== at time: 1m 30s 948ms
+Clique number: 12
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 1m 30s 948ms

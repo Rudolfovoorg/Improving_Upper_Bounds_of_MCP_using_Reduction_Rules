@@ -1,0 +1,26 @@
+******************** Computing graph: evil-N180-p98-myc5x36.txt
+Start time: 2026-05-31 07:12:26
+-------------->Current upperbound is: 77 at d: 0 (lowerbound: 72) at time: 218ms
+Start time: 2026-05-31 07:12:26
+Vertex queue/removed:   0/180 - Edge queue/removed:     0/15671
+Execute time: : 6s 154ms
+-------------->Current upperbound is: 76 at d: 0 (lowerbound: 72) at time: 6s 372ms
+Start time: 2026-05-31 07:12:32
+Vertex queue/removed:   0/180 - Edge queue/removed:     0/15671
+Execute time: : 6s 148ms
+-------------->Current upperbound is: 75 at d: 0 (lowerbound: 72) at time: 12s 521ms
+Start time: 2026-05-31 07:12:38
+Vertex queue/removed:   0/180 - Edge queue/removed:     0/15671
+Execute time: : 7s 398ms
+-------------->Current upperbound is: 74 at d: 0 (lowerbound: 72) at time: 19s 919ms
+Start time: 2026-05-31 07:12:46
+Vertex queue/removed:   0/180 - Edge queue/removed:     0/15671
+Execute time: : 3m 54s 257ms
+-------------->Current upperbound is: 73 at d: 0 (lowerbound: 72) at time: 4m 14s 178ms
+Start time: 2026-05-31 07:16:40
+Vertex queue/removed:   0/180 - Edge queue/removed:     0/15671
+Execute time: : 4m 23s 367ms
+-------------->Current upperbound is: 72 at d: 0 (lowerbound: 72) at time: 8m 37s 546ms
+Clique number: 72
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 8m 37s 546ms

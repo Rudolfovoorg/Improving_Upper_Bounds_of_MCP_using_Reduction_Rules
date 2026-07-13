@@ -1,0 +1,53 @@
+******************** Computing graph: evil-N120-p98-chv12x10.txt
+Start time: 2026-06-01 01:25:01
+================== lb: 20 ub: 24 ================== at time: 64ms
+[struction:start] n=120 m=6595 clique_reduced=0 lb=20 ub=24
+Start time: 2026-06-01 01:25:01
+Start time: 2026-06-01 01:25:01
+Start time: 2026-06-01 01:25:01
+Start time: 2026-06-01 01:25:01
+Start time: 2026-06-01 01:25:01
+Start time: 2026-06-01 01:25:01
+Start time: 2026-06-01 01:25:01
+Start time: 2026-06-01 01:25:01
+Start time: 2026-06-01 01:25:01
+Start time: 2026-06-01 01:25:01
+Start time: 2026-06-01 01:25:01
+Start time: 2026-06-01 01:25:01
+Start time: 2026-06-01 01:25:01
+Start time: 2026-06-01 01:25:01
+Start time: 2026-06-01 01:25:01
+Start time: 2026-06-01 01:25:01
+Start time: 2026-06-01 01:25:01
+Start time: 2026-06-01 01:25:01
+Start time: 2026-06-01 01:25:01
+[struction:end] n=12 m=0 clique_reduced=19 time_s=0.045
+
+================== lb: 20 ub: 24 ================== at time: 110ms
+Start time: 2026-06-01 01:25:01
+Vertex queue/removed:  0/12 - Edge queue/removed: 0/0
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 20 ub: 23 ================== at time: 110ms
+Start time: 2026-06-01 01:25:01
+Vertex queue/removed:  0/12 - Edge queue/removed: 0/0
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 20 ub: 22 ================== at time: 110ms
+Start time: 2026-06-01 01:25:01
+Vertex queue/removed:  0/12 - Edge queue/removed: 0/0
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 20 ub: 21 ================== at time: 110ms
+Start time: 2026-06-01 01:25:01
+Vertex queue/removed:  0/12 - Edge queue/removed: 0/0
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 20 ub: 20 ================== at time: 110ms
+Clique number: 20
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 110ms

@@ -1,0 +1,106 @@
+******************** Computing graph: johnson8-2-4.txt
+Start time: 2026-05-04 14:08:07
+-------------->Current upperbound is: 28 at d: 0 (lowerbound: 4) at time: 
+Start time: 2026-05-04 14:08:07
+Vertex queue/removed:  0/28 - Edge queue/removed:   0/210
+Execute time: : 
+-------------->Current upperbound is: 27 at d: 0 (lowerbound: 4) at time: 
+Start time: 2026-05-04 14:08:07
+Vertex queue/removed:  0/28 - Edge queue/removed:   0/210
+Execute time: : 
+-------------->Current upperbound is: 26 at d: 0 (lowerbound: 4) at time: 
+Start time: 2026-05-04 14:08:07
+Vertex queue/removed:  0/28 - Edge queue/removed:   0/210
+Execute time: : 
+-------------->Current upperbound is: 25 at d: 0 (lowerbound: 4) at time: 
+Start time: 2026-05-04 14:08:07
+Vertex queue/removed:  0/28 - Edge queue/removed:   0/210
+Execute time: : 
+-------------->Current upperbound is: 24 at d: 0 (lowerbound: 4) at time: 
+Start time: 2026-05-04 14:08:07
+Vertex queue/removed:  0/28 - Edge queue/removed:   0/210
+Execute time: : 
+-------------->Current upperbound is: 23 at d: 0 (lowerbound: 4) at time: 
+Start time: 2026-05-04 14:08:07
+Vertex queue/removed:  0/28 - Edge queue/removed:   0/210
+Execute time: : 
+-------------->Current upperbound is: 22 at d: 0 (lowerbound: 4) at time: 
+Start time: 2026-05-04 14:08:07
+Vertex queue/removed:  0/28 - Edge queue/removed:   0/210
+Execute time: : 
+-------------->Current upperbound is: 21 at d: 0 (lowerbound: 4) at time: 
+Start time: 2026-05-04 14:08:07
+Vertex queue/removed:  0/28 - Edge queue/removed:   0/210
+Execute time: : 
+-------------->Current upperbound is: 20 at d: 0 (lowerbound: 4) at time: 
+Start time: 2026-05-04 14:08:07
+Vertex queue/removed:  0/28 - Edge queue/removed:   0/210
+Execute time: : 
+-------------->Current upperbound is: 19 at d: 0 (lowerbound: 4) at time: 
+Start time: 2026-05-04 14:08:07
+Vertex queue/removed:  0/28 - Edge queue/removed:   0/210
+Execute time: : 
+-------------->Current upperbound is: 18 at d: 0 (lowerbound: 4) at time: 
+Start time: 2026-05-04 14:08:07
+Vertex queue/removed:  0/28 - Edge queue/removed:   0/210
+Execute time: : 
+-------------->Current upperbound is: 17 at d: 0 (lowerbound: 4) at time: 
+Start time: 2026-05-04 14:08:07
+Vertex queue/removed:  0/28 - Edge queue/removed:   0/210
+Execute time: : 
+-------------->Current upperbound is: 16 at d: 0 (lowerbound: 4) at time: 
+Start time: 2026-05-04 14:08:07
+Vertex queue/removed:  0/28 - Edge queue/removed:   0/210
+Execute time: : 
+-------------->Current upperbound is: 15 at d: 0 (lowerbound: 4) at time: 
+Start time: 2026-05-04 14:08:07
+Vertex queue/removed:  0/28 - Edge queue/removed:   0/210
+Execute time: : 
+-------------->Current upperbound is: 14 at d: 0 (lowerbound: 4) at time: 
+Start time: 2026-05-04 14:08:07
+Vertex queue/removed:  0/28 - Edge queue/removed:   0/210
+Execute time: : 
+-------------->Current upperbound is: 13 at d: 0 (lowerbound: 4) at time: 1ms
+Start time: 2026-05-04 14:08:07
+Vertex queue/removed:  0/28 - Edge queue/removed:   0/210
+Execute time: : 
+-------------->Current upperbound is: 12 at d: 0 (lowerbound: 4) at time: 1ms
+Start time: 2026-05-04 14:08:07
+Vertex queue/removed:  0/28 - Edge queue/removed:   0/210
+Execute time: : 
+-------------->Current upperbound is: 11 at d: 0 (lowerbound: 4) at time: 1ms
+Start time: 2026-05-04 14:08:07
+Vertex queue/removed:  0/28 - Edge queue/removed:   0/210
+Execute time: : 
+-------------->Current upperbound is: 10 at d: 0 (lowerbound: 4) at time: 1ms
+Start time: 2026-05-04 14:08:07
+Vertex queue/removed:  0/28 - Edge queue/removed:   0/210
+Execute time: : 
+-------------->Current upperbound is: 9 at d: 0 (lowerbound: 4) at time: 1ms
+Start time: 2026-05-04 14:08:07
+Vertex queue/removed:  0/28 - Edge queue/removed:   0/210
+Execute time: : 
+-------------->Current upperbound is: 8 at d: 0 (lowerbound: 4) at time: 1ms
+Start time: 2026-05-04 14:08:07
+Vertex queue/removed:  0/ 0 - Edge queue/removed:   0/  0
+Execute time: : 
+==============> Incrementing d to 1
+-------------->Current upperbound is: 8 at d: 1 (lowerbound: 4) at time: 1ms
+Start time: 2026-05-04 14:08:07
+Vertex queue/removed:  0/28 - Edge queue/removed:   0/210
+Execute time: : 
+-------------->Current upperbound is: 7 at d: 1 (lowerbound: 4) at time: 2ms
+Start time: 2026-05-04 14:08:07
+Vertex queue/removed:  0/28 - Edge queue/removed:   0/210
+Execute time: : 
+-------------->Current upperbound is: 6 at d: 1 (lowerbound: 4) at time: 2ms
+Start time: 2026-05-04 14:08:07
+Vertex queue/removed:  0/28 - Edge queue/removed:   0/210
+Execute time: : 
+-------------->Current upperbound is: 5 at d: 1 (lowerbound: 4) at time: 2ms
+Start time: 2026-05-04 14:08:07
+Vertex queue/removed:  0/28 - Edge queue/removed:   0/210
+Execute time: : 
+Clique number: 4
+Clique vertices (starting with 1): [1, 1, 1, 1]
+Execute time: : 2ms

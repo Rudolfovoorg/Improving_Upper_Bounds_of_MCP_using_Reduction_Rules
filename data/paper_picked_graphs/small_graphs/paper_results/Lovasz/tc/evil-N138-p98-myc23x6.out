@@ -1,0 +1,15 @@
+******************** Computing graph: evil-N138-p98-myc23x6.txt
+Start time: 2026-05-31 23:01:44
+-------------->Current upperbound is: 15 at d: 0 (lowerbound: 12) at time: 236ms
+Start time: 2026-05-31 23:01:44
+Vertex queue/removed:   0/138 - Edge queue/removed:    0/8211
+Execute time: : 3s 627ms
+-------------->Current upperbound is: 14 at d: 0 (lowerbound: 12) at time: 3s 863ms
+Start time: 2026-05-31 23:01:48
+Vertex queue/removed:   0/138 - Edge queue/removed:    0/8211
+Execute time: : 19m 2s 996ms
+-------------->Current upperbound is: 13 at d: 0 (lowerbound: 12) at time: 19m 6s 860ms
+Start time: 2026-05-31 23:20:51
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-05-31 23:26:44

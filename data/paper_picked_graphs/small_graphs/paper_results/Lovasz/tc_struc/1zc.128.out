@@ -1,0 +1,25 @@
+******************** Computing graph: 1zc.128.txt
+Start time: 2026-06-01 01:50:37
+================== lb: 18 ub: 20 ================== at time: 168ms
+[struction:start] n=128 m=7008 clique_reduced=0 lb=18 ub=20
+Start time: 2026-06-01 01:50:38
+Start time: 2026-06-01 01:50:38
+Start time: 2026-06-01 01:50:38
+[struction:end] n=112 m=5236 clique_reduced=2 time_s=0.019
+
+================== lb: 18 ub: 20 ================== at time: 188ms
+Start time: 2026-06-01 01:50:38
+Vertex queue/removed:   0/112 - Edge queue/removed:    0/5236
+Execute time: : 1s 838ms
+[truss] d=0 n=0 m=0
+
+================== lb: 18 ub: 19 ================== at time: 2s 26ms
+Start time: 2026-06-01 01:50:39
+Vertex queue/removed:   0/112 - Edge queue/removed:    0/5236
+Execute time: : 1m 48s 349ms
+[truss] d=0 n=0 m=0
+
+================== lb: 18 ub: 18 ================== at time: 1m 50s 376ms
+Clique number: 18
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 1m 50s 376ms

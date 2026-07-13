@@ -1,0 +1,11 @@
+******************** Computing graph: hamming8-4.txt
+Start time: 2026-05-31 16:16:46
+================== lb: 16 ub: 16 ================== at time: 46s 59ms
+[struction:start] n=256 m=20864 clique_reduced=0 lb=16 ub=16
+Start time: 2026-05-31 16:17:32
+[struction:end] n=256 m=20864 clique_reduced=0 time_s=0.084
+
+================== lb: 16 ub: 16 ================== at time: 46s 144ms
+Clique number: 16
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 46s 144ms

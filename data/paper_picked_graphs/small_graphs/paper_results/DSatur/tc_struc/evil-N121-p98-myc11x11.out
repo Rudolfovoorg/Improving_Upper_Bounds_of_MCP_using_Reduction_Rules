@@ -1,0 +1,139 @@
+******************** Computing graph: evil-N121-p98-myc11x11.txt
+Start time: 2026-05-05 18:51:54
+================== lb: 22 ub: 40 ================== at time: 
+[struction:start] n=121 m=6752 clique_reduced=0 lb=22 ub=40
+Start time: 2026-05-05 18:51:54
+Start time: 2026-05-05 18:51:54
+Start time: 2026-05-05 18:51:54
+Start time: 2026-05-05 18:51:54
+Start time: 2026-05-05 18:51:54
+Start time: 2026-05-05 18:51:54
+Start time: 2026-05-05 18:51:54
+Start time: 2026-05-05 18:51:54
+Start time: 2026-05-05 18:51:54
+Start time: 2026-05-05 18:51:54
+Start time: 2026-05-05 18:51:54
+Start time: 2026-05-05 18:51:54
+Start time: 2026-05-05 18:51:54
+Start time: 2026-05-05 18:51:54
+Start time: 2026-05-05 18:51:54
+Start time: 2026-05-05 18:51:54
+Start time: 2026-05-05 18:51:54
+Start time: 2026-05-05 18:51:54
+Start time: 2026-05-05 18:51:54
+Start time: 2026-05-05 18:51:54
+Start time: 2026-05-05 18:51:54
+[struction:end] n=10 m=0 clique_reduced=21 time_s=0.031
+
+================== lb: 22 ub: 40 ================== at time: 31ms
+Start time: 2026-05-05 18:51:54
+Vertex queue/removed:  0/10 - Edge queue/removed: 0/0
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 22 ub: 39 ================== at time: 31ms
+Start time: 2026-05-05 18:51:54
+Vertex queue/removed:  0/10 - Edge queue/removed: 0/0
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 22 ub: 38 ================== at time: 31ms
+Start time: 2026-05-05 18:51:54
+Vertex queue/removed:  0/10 - Edge queue/removed: 0/0
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 22 ub: 37 ================== at time: 31ms
+Start time: 2026-05-05 18:51:54
+Vertex queue/removed:  0/10 - Edge queue/removed: 0/0
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 22 ub: 36 ================== at time: 31ms
+Start time: 2026-05-05 18:51:54
+Vertex queue/removed:  0/10 - Edge queue/removed: 0/0
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 22 ub: 35 ================== at time: 31ms
+Start time: 2026-05-05 18:51:54
+Vertex queue/removed:  0/10 - Edge queue/removed: 0/0
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 22 ub: 34 ================== at time: 31ms
+Start time: 2026-05-05 18:51:54
+Vertex queue/removed:  0/10 - Edge queue/removed: 0/0
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 22 ub: 33 ================== at time: 31ms
+Start time: 2026-05-05 18:51:54
+Vertex queue/removed:  0/10 - Edge queue/removed: 0/0
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 22 ub: 32 ================== at time: 31ms
+Start time: 2026-05-05 18:51:54
+Vertex queue/removed:  0/10 - Edge queue/removed: 0/0
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 22 ub: 31 ================== at time: 31ms
+Start time: 2026-05-05 18:51:54
+Vertex queue/removed:  0/10 - Edge queue/removed: 0/0
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 22 ub: 30 ================== at time: 31ms
+Start time: 2026-05-05 18:51:54
+Vertex queue/removed:  0/10 - Edge queue/removed: 0/0
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 22 ub: 29 ================== at time: 31ms
+Start time: 2026-05-05 18:51:54
+Vertex queue/removed:  0/10 - Edge queue/removed: 0/0
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 22 ub: 28 ================== at time: 31ms
+Start time: 2026-05-05 18:51:54
+Vertex queue/removed:  0/10 - Edge queue/removed: 0/0
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 22 ub: 27 ================== at time: 32ms
+Start time: 2026-05-05 18:51:54
+Vertex queue/removed:  0/10 - Edge queue/removed: 0/0
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 22 ub: 26 ================== at time: 32ms
+Start time: 2026-05-05 18:51:54
+Vertex queue/removed:  0/10 - Edge queue/removed: 0/0
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 22 ub: 25 ================== at time: 32ms
+Start time: 2026-05-05 18:51:54
+Vertex queue/removed:  0/10 - Edge queue/removed: 0/0
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 22 ub: 24 ================== at time: 32ms
+Start time: 2026-05-05 18:51:54
+Vertex queue/removed:  0/10 - Edge queue/removed: 0/0
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 22 ub: 23 ================== at time: 32ms
+Start time: 2026-05-05 18:51:54
+Vertex queue/removed:  0/10 - Edge queue/removed: 0/0
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 22 ub: 22 ================== at time: 32ms
+Clique number: 22
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 32ms

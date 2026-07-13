@@ -1,0 +1,29 @@
+******************** Computing graph: c-fat200-1.txt
+Start time: 2026-05-05 01:23:22
+-------------->Current upperbound is: 18 at d: 0 (lowerbound: 12) at time: 
+Start time: 2026-05-05 01:23:22
+Vertex queue/removed:   0/200 - Edge queue/removed:    0/1534
+Execute time: : 
+-------------->Current upperbound is: 17 at d: 0 (lowerbound: 12) at time: 
+Start time: 2026-05-05 01:23:22
+Vertex queue/removed:   0/200 - Edge queue/removed:    0/1534
+Execute time: : 
+-------------->Current upperbound is: 16 at d: 0 (lowerbound: 12) at time: 
+Start time: 2026-05-05 01:23:22
+Vertex queue/removed:   0/200 - Edge queue/removed:    0/1534
+Execute time: : 
+-------------->Current upperbound is: 15 at d: 0 (lowerbound: 12) at time: 
+Start time: 2026-05-05 01:23:22
+Vertex queue/removed:   0/200 - Edge queue/removed:    0/1534
+Execute time: : 
+-------------->Current upperbound is: 14 at d: 0 (lowerbound: 12) at time: 1ms
+Start time: 2026-05-05 01:23:22
+Vertex queue/removed:   0/200 - Edge queue/removed:    0/1534
+Execute time: : 
+-------------->Current upperbound is: 13 at d: 0 (lowerbound: 12) at time: 1ms
+Start time: 2026-05-05 01:23:22
+Vertex queue/removed:   0/200 - Edge queue/removed:    0/1534
+Execute time: : 1ms
+Clique number: 12
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 2ms

@@ -1,0 +1,47 @@
+******************** Computing graph: brock200-1.txt
+Start time: 2026-06-01 03:05:18
+================== lb: 21 ub: 27 ================== at time: 7s 567ms
+[struction:start] n=200 m=14834 clique_reduced=0 lb=21 ub=27
+Start time: 2026-06-01 03:05:26
+[struction:end] n=200 m=14834 clique_reduced=0 time_s=0.033
+
+================== lb: 21 ub: 27 ================== at time: 7s 601ms
+Start time: 2026-06-01 03:05:26
+Vertex queue/removed:   0/200 - Edge queue/removed:     0/14834
+Execute time: : 37s 479ms
+[truss] d=0 n=0 m=0
+
+================== lb: 21 ub: 26 ================== at time: 45s 80ms
+Start time: 2026-06-01 03:06:03
+Vertex queue/removed:   0/200 - Edge queue/removed:     0/14834
+Execute time: : 37s 472ms
+[truss] d=0 n=0 m=0
+
+================== lb: 21 ub: 25 ================== at time: 1m 22s 553ms
+Start time: 2026-06-01 03:06:41
+Vertex queue/removed:   0/200 - Edge queue/removed:     0/14834
+Execute time: : 37s 482ms
+[truss] d=0 n=0 m=0
+
+================== lb: 21 ub: 24 ================== at time: 2m 35ms
+Start time: 2026-06-01 03:07:18
+Vertex queue/removed:   0/200 - Edge queue/removed:     0/14834
+Execute time: : 37s 479ms
+[truss] d=0 n=0 m=0
+
+================== lb: 21 ub: 23 ================== at time: 2m 37s 514ms
+Start time: 2026-06-01 03:07:56
+Vertex queue/removed:   0/200 - Edge queue/removed:     0/14834
+Execute time: : 8m 41s 424ms
+[truss] d=0 n=0 m=0
+
+================== lb: 21 ub: 22 ================== at time: 11m 18s 940ms
+Start time: 2026-06-01 03:16:37
+Vertex queue/removed:   0/200 - Edge queue/removed:     0/14834
+Execute time: : 8m 56s 382ms
+[truss] d=0 n=0 m=0
+
+================== lb: 21 ub: 21 ================== at time: 20m 15s 323ms
+Clique number: 21
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 20m 15s 323ms

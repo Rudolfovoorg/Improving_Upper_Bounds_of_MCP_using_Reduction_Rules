@@ -1,0 +1,29 @@
+******************** Computing graph: evil-N120-p98-myc5x24.txt
+Start time: 2026-05-31 22:32:06
+-------------->Current upperbound is: 52 at d: 0 (lowerbound: 48) at time: 53ms
+Start time: 2026-05-31 22:32:06
+Vertex queue/removed:   0/120 - Edge queue/removed:    0/6904
+Execute time: : 1s 397ms
+-------------->Current upperbound is: 51 at d: 0 (lowerbound: 48) at time: 1s 451ms
+Start time: 2026-05-31 22:32:08
+Vertex queue/removed:   0/120 - Edge queue/removed:    0/6904
+Execute time: : 2s 13ms
+-------------->Current upperbound is: 50 at d: 0 (lowerbound: 48) at time: 3s 464ms
+Start time: 2026-05-31 22:32:10
+Vertex queue/removed:   0/120 - Edge queue/removed:    0/6904
+Execute time: : 38s 260ms
+-------------->Current upperbound is: 49 at d: 0 (lowerbound: 48) at time: 41s 725ms
+Start time: 2026-05-31 22:32:48
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 4m 19s 687ms
+==============> Incrementing d to 1
+-------------->Current upperbound is: 49 at d: 1 (lowerbound: 48) at time: 5m 1s 457ms
+Start time: 2026-05-31 22:37:08
+Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
+Execute time: : 8m 34s 1ms
+==============> Incrementing d to 2
+-------------->Current upperbound is: 49 at d: 2 (lowerbound: 48) at time: 13m 35s 504ms
+Start time: 2026-05-31 22:45:42
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-05-31 22:57:06

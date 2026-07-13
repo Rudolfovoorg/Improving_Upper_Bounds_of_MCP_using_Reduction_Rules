@@ -1,0 +1,23 @@
+******************** Computing graph: johnson8-2-4.txt
+Start time: 2026-05-05 18:42:22
+================== lb: 4 ub: 6 ================== at time: 
+[struction:start] n=28 m=210 clique_reduced=0 lb=4 ub=6
+Start time: 2026-05-05 18:42:22
+[struction:end] n=28 m=210 clique_reduced=0 time_s=0
+
+================== lb: 4 ub: 6 ================== at time: 
+Start time: 2026-05-05 18:42:22
+Vertex queue/removed:  0/28 - Edge queue/removed:   0/210
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 4 ub: 5 ================== at time: 
+Start time: 2026-05-05 18:42:22
+Vertex queue/removed:  0/28 - Edge queue/removed:   0/210
+Execute time: : 
+[truss] d=0 n=0 m=0
+
+================== lb: 4 ub: 4 ================== at time: 
+Clique number: 4
+Clique vertices (starting with 1): [1, 1, 1, 1]
+Execute time: : 

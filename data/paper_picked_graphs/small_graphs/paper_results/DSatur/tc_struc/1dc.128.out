@@ -1,0 +1,46 @@
+******************** Computing graph: 1dc.128.txt
+Start time: 2026-05-05 18:51:54
+================== lb: 16 ub: 21 ================== at time: 
+[struction:start] n=128 m=6657 clique_reduced=0 lb=16 ub=21
+Start time: 2026-05-05 18:51:54
+Start time: 2026-05-05 18:51:54
+Start time: 2026-05-05 18:51:54
+Start time: 2026-05-05 18:51:54
+Start time: 2026-05-05 18:51:54
+Start time: 2026-05-05 18:51:54
+[struction:end] n=136 m=6396 clique_reduced=5 time_s=0.048
+
+================== lb: 16 ub: 21 ================== at time: 49ms
+Start time: 2026-05-05 18:51:54
+Vertex queue/removed:   0/136 - Edge queue/removed:    0/6396
+Execute time: : 7ms
+[truss] d=0 n=0 m=0
+
+================== lb: 16 ub: 20 ================== at time: 57ms
+Start time: 2026-05-05 18:51:54
+Vertex queue/removed:   0/136 - Edge queue/removed:    0/6396
+Execute time: : 8ms
+[truss] d=0 n=0 m=0
+
+================== lb: 16 ub: 19 ================== at time: 65ms
+Start time: 2026-05-05 18:51:54
+Vertex queue/removed:   0/136 - Edge queue/removed:    0/6396
+Execute time: : 18ms
+[truss] d=0 n=0 m=0
+
+================== lb: 16 ub: 18 ================== at time: 83ms
+Start time: 2026-05-05 18:51:54
+Vertex queue/removed:   0/136 - Edge queue/removed:    0/6396
+Execute time: : 185ms
+[truss] d=0 n=0 m=0
+
+================== lb: 16 ub: 17 ================== at time: 269ms
+Start time: 2026-05-05 18:51:54
+Vertex queue/removed:   0/136 - Edge queue/removed:    0/6396
+Execute time: : 433ms
+[truss] d=0 n=0 m=0
+
+================== lb: 16 ub: 16 ================== at time: 702ms
+Clique number: 16
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 702ms

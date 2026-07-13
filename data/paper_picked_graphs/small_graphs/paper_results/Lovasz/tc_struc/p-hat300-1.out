@@ -1,0 +1,23 @@
+******************** Computing graph: p-hat300-1.txt
+Start time: 2026-06-01 02:46:08
+================== lb: 8 ub: 10 ================== at time: 1m 14s 364ms
+[struction:start] n=300 m=10933 clique_reduced=0 lb=8 ub=10
+Start time: 2026-06-01 02:47:22
+[struction:end] n=300 m=10933 clique_reduced=0 time_s=0.117
+
+================== lb: 8 ub: 10 ================== at time: 1m 14s 481ms
+Start time: 2026-06-01 02:47:22
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/10933
+Execute time: : 3s 239ms
+[truss] d=0 n=0 m=0
+
+================== lb: 8 ub: 9 ================== at time: 1m 17s 721ms
+Start time: 2026-06-01 02:47:26
+Vertex queue/removed:   0/300 - Edge queue/removed:     0/10933
+Execute time: : 3s 235ms
+[truss] d=0 n=0 m=0
+
+================== lb: 8 ub: 8 ================== at time: 1m 20s 956ms
+Clique number: 8
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 1m 20s 956ms

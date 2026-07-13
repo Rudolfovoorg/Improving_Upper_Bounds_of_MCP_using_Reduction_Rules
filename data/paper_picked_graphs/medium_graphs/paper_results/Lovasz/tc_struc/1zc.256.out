@@ -1,0 +1,25 @@
+******************** Computing graph: 1zc.256.txt
+Start time: 2026-05-31 18:45:29
+================== lb: 36 ub: 38 ================== at time: 1s 755ms
+[struction:start] n=256 m=29824 clique_reduced=0 lb=36 ub=38
+Start time: 2026-05-31 18:45:31
+Start time: 2026-05-31 18:45:31
+Start time: 2026-05-31 18:45:31
+[struction:end] n=238 m=25571 clique_reduced=2 time_s=0.11
+
+================== lb: 36 ub: 38 ================== at time: 1s 865ms
+Start time: 2026-05-31 18:45:31
+Vertex queue/removed:   0/238 - Edge queue/removed:     0/25571
+Execute time: : 54s 471ms
+[truss] d=0 n=0 m=0
+
+================== lb: 36 ub: 37 ================== at time: 56s 336ms
+Start time: 2026-05-31 18:46:25
+Vertex queue/removed:   0/238 - Edge queue/removed:     0/25571
+Execute time: : 54s 466ms
+[truss] d=0 n=0 m=0
+
+================== lb: 36 ub: 36 ================== at time: 1m 50s 803ms
+Clique number: 36
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 1m 50s 803ms

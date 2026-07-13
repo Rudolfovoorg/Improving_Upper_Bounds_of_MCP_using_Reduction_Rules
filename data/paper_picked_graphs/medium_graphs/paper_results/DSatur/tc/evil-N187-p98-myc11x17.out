@@ -1,0 +1,71 @@
+******************** Computing graph: evil-N187-p98-myc11x17.txt
+Start time: 2026-05-30 15:46:09
+-------------->Current upperbound is: 63 at d: 0 (lowerbound: 34) at time: 
+Start time: 2026-05-30 15:46:09
+Vertex queue/removed:   0/187 - Edge queue/removed:     0/16490
+Execute time: : 34ms
+-------------->Current upperbound is: 62 at d: 0 (lowerbound: 34) at time: 35ms
+Start time: 2026-05-30 15:46:09
+Vertex queue/removed:   0/187 - Edge queue/removed:     0/16490
+Execute time: : 34ms
+-------------->Current upperbound is: 61 at d: 0 (lowerbound: 34) at time: 70ms
+Start time: 2026-05-30 15:46:09
+Vertex queue/removed:   0/187 - Edge queue/removed:     0/16490
+Execute time: : 34ms
+-------------->Current upperbound is: 60 at d: 0 (lowerbound: 34) at time: 105ms
+Start time: 2026-05-30 15:46:09
+Vertex queue/removed:   0/187 - Edge queue/removed:     0/16490
+Execute time: : 34ms
+-------------->Current upperbound is: 59 at d: 0 (lowerbound: 34) at time: 139ms
+Start time: 2026-05-30 15:46:09
+Vertex queue/removed:   0/187 - Edge queue/removed:     0/16490
+Execute time: : 35ms
+-------------->Current upperbound is: 58 at d: 0 (lowerbound: 34) at time: 174ms
+Start time: 2026-05-30 15:46:09
+Vertex queue/removed:   0/187 - Edge queue/removed:     0/16490
+Execute time: : 37ms
+-------------->Current upperbound is: 57 at d: 0 (lowerbound: 34) at time: 212ms
+Start time: 2026-05-30 15:46:09
+Vertex queue/removed:   0/187 - Edge queue/removed:     0/16490
+Execute time: : 53ms
+-------------->Current upperbound is: 56 at d: 0 (lowerbound: 34) at time: 265ms
+Start time: 2026-05-30 15:46:09
+Vertex queue/removed:   0/187 - Edge queue/removed:     0/16490
+Execute time: : 2s 127ms
+-------------->Current upperbound is: 55 at d: 0 (lowerbound: 34) at time: 2s 392ms
+Start time: 2026-05-30 15:46:11
+Vertex queue/removed:   0/187 - Edge queue/removed:     0/16490
+Execute time: : 2s 136ms
+-------------->Current upperbound is: 54 at d: 0 (lowerbound: 34) at time: 4s 529ms
+Start time: 2026-05-30 15:46:13
+Vertex queue/removed:   0/187 - Edge queue/removed:     0/16490
+Execute time: : 2s 169ms
+-------------->Current upperbound is: 53 at d: 0 (lowerbound: 34) at time: 6s 699ms
+Start time: 2026-05-30 15:46:15
+Vertex queue/removed:   0/187 - Edge queue/removed:     0/16490
+Execute time: : 2s 284ms
+-------------->Current upperbound is: 52 at d: 0 (lowerbound: 34) at time: 8s 983ms
+Start time: 2026-05-30 15:46:18
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/    0
+Execute time: : 7s 545ms
+==============> Incrementing d to 1
+-------------->Current upperbound is: 52 at d: 1 (lowerbound: 34) at time: 16s 532ms
+Start time: 2026-05-30 15:46:25
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/    0
+Execute time: : 17s 641ms
+==============> Incrementing d to 2
+-------------->Current upperbound is: 52 at d: 2 (lowerbound: 34) at time: 34s 177ms
+Start time: 2026-05-30 15:46:43
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/    0
+Execute time: : 2m 33s 991ms
+==============> Incrementing d to 3
+-------------->Current upperbound is: 52 at d: 3 (lowerbound: 34) at time: 3m 8s 173ms
+Start time: 2026-05-30 15:49:17
+Vertex queue/removed:   0/  0 - Edge queue/removed:     0/    0
+Execute time: : 10m 15s 895ms
+==============> Incrementing d to 4
+-------------->Current upperbound is: 52 at d: 4 (lowerbound: 34) at time: 13m 24s 72ms
+Start time: 2026-05-30 15:59:33
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-05-30 16:11:09
