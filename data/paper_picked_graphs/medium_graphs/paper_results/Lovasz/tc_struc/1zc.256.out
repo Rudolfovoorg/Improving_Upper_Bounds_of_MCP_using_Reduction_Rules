@@ -1,25 +1,25 @@
 ******************** Computing graph: 1zc.256.txt
-Start time: 2026-05-31 18:45:29
-================== lb: 36 ub: 38 ================== at time: 1s 755ms
+Start time: 2026-11-14 19:01:25
+================== lb: 36 ub: 38 ================== at time: 1s 741ms
 [struction:start] n=256 m=29824 clique_reduced=0 lb=36 ub=38
-Start time: 2026-05-31 18:45:31
-Start time: 2026-05-31 18:45:31
-Start time: 2026-05-31 18:45:31
-[struction:end] n=238 m=25571 clique_reduced=2 time_s=0.11
+Start time: 2026-11-14 19:01:27
+Start time: 2026-11-14 19:01:27
+Start time: 2026-11-14 19:01:27
+[struction:end] n=238 m=25571 clique_reduced=2 time_s=0.111
 
-================== lb: 36 ub: 38 ================== at time: 1s 865ms
-Start time: 2026-05-31 18:45:31
+================== lb: 36 ub: 38 ================== at time: 1s 852ms
+Start time: 2026-11-14 19:01:27
 Vertex queue/removed:   0/238 - Edge queue/removed:     0/25571
-Execute time: : 54s 471ms
+Execute time: : 54s 403ms
 [truss] d=0 n=0 m=0
 
-================== lb: 36 ub: 37 ================== at time: 56s 336ms
-Start time: 2026-05-31 18:46:25
+================== lb: 36 ub: 37 ================== at time: 56s 255ms
+Start time: 2026-11-14 19:02:21
 Vertex queue/removed:   0/238 - Edge queue/removed:     0/25571
-Execute time: : 54s 466ms
+Execute time: : 54s 439ms
 [truss] d=0 n=0 m=0
 
-================== lb: 36 ub: 36 ================== at time: 1m 50s 803ms
+================== lb: 36 ub: 36 ================== at time: 1m 50s 695ms
 Clique number: 36
 Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
-Execute time: : 1m 50s 803ms
+Execute time: : 1m 50s 695ms

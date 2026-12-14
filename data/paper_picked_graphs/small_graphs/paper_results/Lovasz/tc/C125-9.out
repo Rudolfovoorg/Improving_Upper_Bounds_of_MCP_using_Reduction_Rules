@@ -1,18 +1,18 @@
 ******************** Computing graph: C125-9.txt
-Start time: 2026-05-31 22:57:06
+Start time: 2026-11-13 03:08:38
 -------------->Current upperbound is: 37 at d: 0 (lowerbound: 34) at time: 115ms
-Start time: 2026-05-31 22:57:07
+Start time: 2026-11-13 03:08:38
 Vertex queue/removed:   0/125 - Edge queue/removed:    0/6963
-Execute time: : 1s 698ms
--------------->Current upperbound is: 36 at d: 0 (lowerbound: 34) at time: 1s 813ms
-Start time: 2026-05-31 22:57:08
+Execute time: : 1s 694ms
+-------------->Current upperbound is: 36 at d: 0 (lowerbound: 34) at time: 1s 809ms
+Start time: 2026-11-13 03:08:40
 Vertex queue/removed:   0/125 - Edge queue/removed:    0/6963
-Execute time: : 1s 701ms
--------------->Current upperbound is: 35 at d: 0 (lowerbound: 34) at time: 3s 514ms
-Start time: 2026-05-31 22:57:10
+Execute time: : 1s 693ms
+-------------->Current upperbound is: 35 at d: 0 (lowerbound: 34) at time: 3s 503ms
+Start time: 2026-11-13 03:08:42
 Vertex queue/removed:   0/125 - Edge queue/removed:    0/6963
-Execute time: : 31s 864ms
--------------->Current upperbound is: 34 at d: 0 (lowerbound: 34) at time: 35s 379ms
+Execute time: : 31s 692ms
+-------------->Current upperbound is: 34 at d: 0 (lowerbound: 34) at time: 35s 196ms
 Clique number: 34
 Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
-Execute time: : 35s 379ms
+Execute time: : 35s 196ms

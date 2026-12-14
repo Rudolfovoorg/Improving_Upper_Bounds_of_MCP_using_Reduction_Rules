@@ -1,0 +1,13 @@
+******************** Computing graph: hamming8-4.txt
+Start time: 2026-11-17 20:35:52
+Related algorithm: DISCARDING
+================== lb: 16 ub: 24 ================== at time: 0ms
+================== lb: 16 ub: 21 ================== at time: 92ms
+================== lb: 16 ub: 19 ================== at time: 161ms
+================== lb: 16 ub: 18 ================== at time: 191ms
+Final lower bound: 16
+Final upper bound: 18
+Status: completed
+Upper-bound calls: 633
+Vertex eliminations: 256
+Execute time: : 191ms

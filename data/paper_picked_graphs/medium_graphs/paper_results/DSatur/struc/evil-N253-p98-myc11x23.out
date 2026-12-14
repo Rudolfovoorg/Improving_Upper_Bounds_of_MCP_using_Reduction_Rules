@@ -1,0 +1,117 @@
+******************** Computing graph: evil-N253-p98-myc11x23.txt
+Start time: 2026-11-09 17:29:52
+================== lb: 46 ub: 84 ================== at time: 1ms
+[struction:start] n=253 m=30422 clique_reduced=0 lb=46 ub=84
+Start time: 2026-11-09 17:29:52
+Start time: 2026-11-09 17:29:52
+Start time: 2026-11-09 17:29:52
+Start time: 2026-11-09 17:29:52
+Start time: 2026-11-09 17:29:53
+[struction:end] n=253 m=30061 clique_reduced=4 time_s=0.156
+================== lb: 46 ub: 84 ================== at time: 158ms
+================== lb: 46 ub: 79 ================== at time: 159ms
+[struction:start] n=253 m=30061 clique_reduced=4 lb=46 ub=79
+Start time: 2026-11-09 17:29:53
+[struction:end] n=257 m=30873 clique_reduced=5 time_s=0.034
+================== lb: 46 ub: 79 ================== at time: 193ms
+[struction:start] n=257 m=30873 clique_reduced=5 lb=46 ub=79
+Start time: 2026-11-09 17:29:53
+[struction:end] n=261 m=31738 clique_reduced=6 time_s=0.037
+================== lb: 46 ub: 79 ================== at time: 231ms
+================== lb: 46 ub: 77 ================== at time: 232ms
+[struction:start] n=261 m=31738 clique_reduced=6 lb=46 ub=77
+Start time: 2026-11-09 17:29:53
+[struction:end] n=266 m=32815 clique_reduced=7 time_s=0.039
+================== lb: 46 ub: 77 ================== at time: 272ms
+[struction:start] n=266 m=32815 clique_reduced=7 lb=46 ub=77
+Start time: 2026-11-09 17:29:53
+[struction:end] n=271 m=33923 clique_reduced=8 time_s=0.042
+================== lb: 46 ub: 77 ================== at time: 316ms
+================== lb: 46 ub: 76 ================== at time: 317ms
+[struction:start] n=271 m=33923 clique_reduced=8 lb=46 ub=76
+Start time: 2026-11-09 17:29:53
+[struction:end] n=282 m=36459 clique_reduced=9 time_s=0.048
+================== lb: 46 ub: 76 ================== at time: 366ms
+================== lb: 46 ub: 74 ================== at time: 367ms
+[struction:start] n=282 m=36459 clique_reduced=9 lb=46 ub=74
+Start time: 2026-11-09 17:29:53
+[struction:end] n=294 m=39078 clique_reduced=10 time_s=0.055
+================== lb: 46 ub: 74 ================== at time: 423ms
+[struction:start] n=294 m=39078 clique_reduced=10 lb=46 ub=74
+Start time: 2026-11-09 17:29:53
+[struction:end] n=306 m=41934 clique_reduced=11 time_s=0.066
+================== lb: 46 ub: 74 ================== at time: 491ms
+================== lb: 46 ub: 73 ================== at time: 492ms
+[struction:start] n=306 m=41934 clique_reduced=11 lb=46 ub=73
+Start time: 2026-11-09 17:29:53
+[struction:end] n=322 m=45941 clique_reduced=12 time_s=0.079
+================== lb: 46 ub: 73 ================== at time: 571ms
+[struction:start] n=322 m=45941 clique_reduced=12 lb=46 ub=73
+Start time: 2026-11-09 17:29:53
+[struction:end] n=342 m=51229 clique_reduced=13 time_s=0.096
+================== lb: 46 ub: 73 ================== at time: 669ms
+================== lb: 46 ub: 72 ================== at time: 671ms
+[struction:start] n=342 m=51229 clique_reduced=13 lb=46 ub=72
+Start time: 2026-11-09 17:29:53
+[struction:end] n=362 m=57000 clique_reduced=14 time_s=0.12
+================== lb: 46 ub: 72 ================== at time: 791ms
+================== lb: 46 ub: 71 ================== at time: 792ms
+[struction:start] n=362 m=57000 clique_reduced=14 lb=46 ub=71
+Start time: 2026-11-09 17:29:53
+[struction:end] n=384 m=63303 clique_reduced=15 time_s=0.145
+================== lb: 46 ub: 71 ================== at time: 938ms
+================== lb: 46 ub: 69 ================== at time: 939ms
+[struction:start] n=384 m=63303 clique_reduced=15 lb=46 ub=69
+Start time: 2026-11-09 17:29:53
+[struction:end] n=409 m=71047 clique_reduced=16 time_s=0.179
+================== lb: 46 ub: 69 ================== at time: 1s 119ms
+[struction:start] n=409 m=71047 clique_reduced=16 lb=46 ub=69
+Start time: 2026-11-09 17:29:54
+[struction:end] n=448 m=83113 clique_reduced=17 time_s=0.23
+================== lb: 46 ub: 69 ================== at time: 1s 351ms
+[struction:start] n=448 m=83113 clique_reduced=17 lb=46 ub=69
+Start time: 2026-11-09 17:29:54
+[struction:end] n=487 m=97342 clique_reduced=18 time_s=0.316
+================== lb: 46 ub: 69 ================== at time: 1s 670ms
+[struction:start] n=487 m=97342 clique_reduced=18 lb=46 ub=69
+Start time: 2026-11-09 17:29:54
+[struction:end] n=575 m=125080 clique_reduced=19 time_s=0.447
+================== lb: 46 ub: 69 ================== at time: 2s 120ms
+================== lb: 46 ub: 65 ================== at time: 2s 123ms
+[struction:start] n=575 m=125080 clique_reduced=19 lb=46 ub=65
+Start time: 2026-11-09 17:29:55
+[struction:end] n=658 m=158323 clique_reduced=20 time_s=0.809
+================== lb: 46 ub: 65 ================== at time: 2s 933ms
+================== lb: 46 ub: 63 ================== at time: 2s 937ms
+[struction:start] n=658 m=158323 clique_reduced=20 lb=46 ub=63
+Start time: 2026-11-09 17:29:55
+[struction:end] n=751 m=195873 clique_reduced=21 time_s=1.252
+================== lb: 46 ub: 63 ================== at time: 4s 190ms
+================== lb: 46 ub: 62 ================== at time: 4s 194ms
+[struction:start] n=751 m=195873 clique_reduced=21 lb=46 ub=62
+Start time: 2026-11-09 17:29:57
+[struction:end] n=892 m=254007 clique_reduced=22 time_s=2.12
+================== lb: 46 ub: 62 ================== at time: 6s 315ms
+================== lb: 46 ub: 61 ================== at time: 6s 321ms
+[struction:start] n=892 m=254007 clique_reduced=22 lb=46 ub=61
+Start time: 2026-11-09 17:29:59
+[struction:end] n=1111 m=375045 clique_reduced=23 time_s=4.162
+================== lb: 46 ub: 61 ================== at time: 10s 483ms
+[struction:start] n=1111 m=375045 clique_reduced=23 lb=46 ub=61
+Start time: 2026-11-09 17:30:03
+[struction:end] n=1793 m=716357 clique_reduced=24 time_s=10.301
+================== lb: 46 ub: 61 ================== at time: 20s 793ms
+[struction:start] n=1793 m=716357 clique_reduced=24 lb=46 ub=61
+Start time: 2026-11-09 17:30:13
+[struction:end] n=3610 m=1573723 clique_reduced=25 time_s=71.262
+================== lb: 46 ub: 61 ================== at time: 1m 32s 72ms
+================== lb: 46 ub: 60 ================== at time: 1m 32s 109ms
+[struction:start] n=3610 m=1573723 clique_reduced=25 lb=46 ub=60
+Start time: 2026-11-09 17:31:25
+[struction:end] n=6268 m=3807136 clique_reduced=26 time_s=669.2
+================== lb: 46 ub: 60 ================== at time: 12m 41s 310ms
+[struction:start] n=6268 m=3807136 clique_reduced=26 lb=46 ub=60
+Start time: 2026-11-09 17:42:34
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-11-09 17:54:52

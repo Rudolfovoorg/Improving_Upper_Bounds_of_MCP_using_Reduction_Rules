@@ -1,0 +1,13 @@
+******************** Computing graph: 2dc.128.txt
+Start time: 2026-11-18 19:03:23
+Related algorithm: R-SEA
+================== lb: 5 ub: 6 ================== at time: 0ms
+[related:phase] save closed neighborhoods until the residual graph is a clique
+================== lb: 5 ub: 5 ================== at time: 83ms
+Final lower bound: 5
+Final upper bound: 5
+Status: optimal
+Clique number: 5
+Upper-bound calls: 2451
+Vertex eliminations: 74
+Execute time: : 83ms

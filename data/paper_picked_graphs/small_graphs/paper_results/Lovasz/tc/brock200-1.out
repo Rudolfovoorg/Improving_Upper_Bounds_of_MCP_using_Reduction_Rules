@@ -1,30 +1,30 @@
 ******************** Computing graph: brock200-1.txt
-Start time: 2026-06-01 01:04:32
--------------->Current upperbound is: 27 at d: 0 (lowerbound: 21) at time: 7s 596ms
-Start time: 2026-06-01 01:04:40
+Start time: 2026-11-13 05:15:59
+-------------->Current upperbound is: 27 at d: 0 (lowerbound: 21) at time: 7s 544ms
+Start time: 2026-11-13 05:16:06
 Vertex queue/removed:   0/200 - Edge queue/removed:     0/14834
-Execute time: : 37s 509ms
--------------->Current upperbound is: 26 at d: 0 (lowerbound: 21) at time: 45s 106ms
-Start time: 2026-06-01 01:05:17
+Execute time: : 37s 449ms
+-------------->Current upperbound is: 26 at d: 0 (lowerbound: 21) at time: 44s 994ms
+Start time: 2026-11-13 05:16:44
 Vertex queue/removed:   0/200 - Edge queue/removed:     0/14834
-Execute time: : 37s 526ms
--------------->Current upperbound is: 25 at d: 0 (lowerbound: 21) at time: 1m 22s 633ms
-Start time: 2026-06-01 01:05:55
+Execute time: : 37s 438ms
+-------------->Current upperbound is: 25 at d: 0 (lowerbound: 21) at time: 1m 22s 432ms
+Start time: 2026-11-13 05:17:21
 Vertex queue/removed:   0/200 - Edge queue/removed:     0/14834
-Execute time: : 37s 504ms
--------------->Current upperbound is: 24 at d: 0 (lowerbound: 21) at time: 2m 137ms
-Start time: 2026-06-01 01:06:32
+Execute time: : 37s 464ms
+-------------->Current upperbound is: 24 at d: 0 (lowerbound: 21) at time: 1m 59s 897ms
+Start time: 2026-11-13 05:17:59
 Vertex queue/removed:   0/200 - Edge queue/removed:     0/14834
-Execute time: : 37s 512ms
--------------->Current upperbound is: 23 at d: 0 (lowerbound: 21) at time: 2m 37s 649ms
-Start time: 2026-06-01 01:07:10
+Execute time: : 37s 452ms
+-------------->Current upperbound is: 23 at d: 0 (lowerbound: 21) at time: 2m 37s 349ms
+Start time: 2026-11-13 05:18:36
 Vertex queue/removed:   0/200 - Edge queue/removed:     0/14834
-Execute time: : 8m 41s 512ms
--------------->Current upperbound is: 22 at d: 0 (lowerbound: 21) at time: 11m 19s 162ms
-Start time: 2026-06-01 01:15:51
+Execute time: : 8m 40s 175ms
+-------------->Current upperbound is: 22 at d: 0 (lowerbound: 21) at time: 11m 17s 525ms
+Start time: 2026-11-13 05:27:16
 Vertex queue/removed:   0/200 - Edge queue/removed:     0/14834
-Execute time: : 8m 56s 251ms
--------------->Current upperbound is: 21 at d: 0 (lowerbound: 21) at time: 20m 15s 414ms
+Execute time: : 8m 55s 107ms
+-------------->Current upperbound is: 21 at d: 0 (lowerbound: 21) at time: 20m 12s 633ms
 Clique number: 21
 Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
-Execute time: : 20m 15s 414ms
+Execute time: : 20m 12s 633ms

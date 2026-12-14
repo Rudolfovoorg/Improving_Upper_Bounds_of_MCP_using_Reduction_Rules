@@ -1,0 +1,33 @@
+******************** Computing graph: sanr400-0-5.txt
+Start time: 2026-11-19 01:41:44
+Related algorithm: R-SEA
+================== lb: 13 ub: 56 ================== at time: 2ms
+[related:phase] save closed neighborhoods until the residual graph is a clique
+================== lb: 13 ub: 37 ================== at time: 247ms
+================== lb: 13 ub: 36 ================== at time: 460ms
+================== lb: 13 ub: 35 ================== at time: 3283ms
+================== lb: 13 ub: 34 ================== at time: 4799ms
+================== lb: 13 ub: 33 ================== at time: 7173ms
+================== lb: 13 ub: 32 ================== at time: 8224ms
+================== lb: 13 ub: 31 ================== at time: 9335ms
+================== lb: 13 ub: 30 ================== at time: 10508ms
+================== lb: 13 ub: 29 ================== at time: 11507ms
+[related:phase] apply SEA to saved subgraphs in nonincreasing bound order
+================== lb: 13 ub: 28 ================== at time: 21767ms
+================== lb: 13 ub: 27 ================== at time: 57787ms
+================== lb: 13 ub: 26 ================== at time: 78536ms
+================== lb: 13 ub: 25 ================== at time: 98421ms
+================== lb: 13 ub: 24 ================== at time: 111162ms
+================== lb: 13 ub: 23 ================== at time: 120451ms
+================== lb: 13 ub: 22 ================== at time: 128686ms
+================== lb: 13 ub: 21 ================== at time: 136426ms
+================== lb: 13 ub: 20 ================== at time: 141813ms
+================== lb: 13 ub: 19 ================== at time: 146553ms
+================== lb: 13 ub: 18 ================== at time: 149648ms
+================== lb: 13 ub: 17 ================== at time: 151722ms
+Final lower bound: 13
+Final upper bound: 17
+Status: completed
+Upper-bound calls: 1116272
+Vertex eliminations: 21336
+Execute time: : 2m 31s 785ms

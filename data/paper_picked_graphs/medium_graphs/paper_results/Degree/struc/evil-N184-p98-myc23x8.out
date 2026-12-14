@@ -1,0 +1,44 @@
+******************** Computing graph: evil-N184-p98-myc23x8.txt
+Start time: 2026-11-08 21:06:42
+================== lb: 16 ub: 173 ================== at time: 
+[struction:start] n=184 m=15072 clique_reduced=0 lb=16 ub=173
+Start time: 2026-11-08 21:06:42
+[struction:end] n=192 m=16213 clique_reduced=1 time_s=0.018
+================== lb: 16 ub: 173 ================== at time: 18ms
+[struction:start] n=192 m=16213 clique_reduced=1 lb=16 ub=173
+Start time: 2026-11-08 21:06:42
+[struction:end] n=202 m=17665 clique_reduced=2 time_s=0.021
+================== lb: 16 ub: 173 ================== at time: 40ms
+[struction:start] n=202 m=17665 clique_reduced=2 lb=16 ub=173
+Start time: 2026-11-08 21:06:42
+Start time: 2026-11-08 21:06:42
+[struction:end] n=200 m=16760 clique_reduced=3 time_s=0.048
+================== lb: 16 ub: 173 ================== at time: 88ms
+[struction:start] n=200 m=16760 clique_reduced=3 lb=16 ub=173
+Start time: 2026-11-08 21:06:43
+[struction:end] n=210 m=18244 clique_reduced=4 time_s=0.026
+================== lb: 16 ub: 173 ================== at time: 115ms
+[struction:start] n=210 m=18244 clique_reduced=4 lb=16 ub=173
+Start time: 2026-11-08 21:06:43
+Start time: 2026-11-08 21:06:43
+[struction:end] n=208 m=17024 clique_reduced=5 time_s=0.059
+================== lb: 16 ub: 173 ================== at time: 174ms
+[struction:start] n=208 m=17024 clique_reduced=5 lb=16 ub=173
+Start time: 2026-11-08 21:06:43
+[struction:end] n=218 m=18440 clique_reduced=6 time_s=0.032
+================== lb: 16 ub: 173 ================== at time: 207ms
+[struction:start] n=218 m=18440 clique_reduced=6 lb=16 ub=173
+Start time: 2026-11-08 21:06:43
+Start time: 2026-11-08 21:06:43
+Start time: 2026-11-08 21:06:43
+Start time: 2026-11-08 21:06:43
+Start time: 2026-11-08 21:06:43
+Start time: 2026-11-08 21:06:43
+Start time: 2026-11-08 21:06:43
+Start time: 2026-11-08 21:06:43
+Start time: 2026-11-08 21:06:43
+[struction:end] n=72 m=0 clique_reduced=15 time_s=1.187
+================== lb: 16 ub: 173 ================== at time: 1s 394ms
+Clique number: 16
+Clique vertices (starting with 1): [91, 108, 75, 50, 69, 126, 31, 55, 29, 152, 16, 35, 70, 83, 145, 161]
+Execute time: : 1s 394ms

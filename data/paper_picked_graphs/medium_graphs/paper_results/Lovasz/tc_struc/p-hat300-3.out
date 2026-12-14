@@ -1,41 +1,41 @@
 ******************** Computing graph: p-hat300-3.txt
-Start time: 2026-05-31 19:37:24
-================== lb: 36 ub: 41 ================== at time: 1m 26s 46ms
+Start time: 2026-11-14 19:53:19
+================== lb: 36 ub: 41 ================== at time: 1m 25s 801ms
 [struction:start] n=300 m=33390 clique_reduced=0 lb=36 ub=41
-Start time: 2026-05-31 19:38:50
-[struction:end] n=300 m=33390 clique_reduced=0 time_s=0.109
+Start time: 2026-11-14 19:54:45
+[struction:end] n=300 m=33390 clique_reduced=0 time_s=0.112
 
-================== lb: 36 ub: 41 ================== at time: 1m 26s 155ms
-Start time: 2026-05-31 19:38:50
+================== lb: 36 ub: 41 ================== at time: 1m 25s 914ms
+Start time: 2026-11-14 19:54:45
 Vertex queue/removed:   0/300 - Edge queue/removed:     0/33390
-Execute time: : 3m 43s 448ms
+Execute time: : 3m 42s 789ms
 [truss] d=0 n=0 m=0
 
-================== lb: 36 ub: 40 ================== at time: 5m 9s 604ms
-Start time: 2026-05-31 19:42:33
+================== lb: 36 ub: 40 ================== at time: 5m 8s 703ms
+Start time: 2026-11-14 19:58:28
 Vertex queue/removed:   0/300 - Edge queue/removed:     0/33390
-Execute time: : 3m 43s 453ms
+Execute time: : 3m 42s 794ms
 [truss] d=0 n=0 m=0
 
-================== lb: 36 ub: 39 ================== at time: 8m 53s 57ms
-Start time: 2026-05-31 19:46:17
+================== lb: 36 ub: 39 ================== at time: 8m 51s 497ms
+Start time: 2026-11-14 20:02:11
 Vertex queue/removed:   0/300 - Edge queue/removed:     0/33390
-Execute time: : 3m 43s 443ms
+Execute time: : 3m 42s 882ms
 [truss] d=0 n=0 m=0
 
-================== lb: 36 ub: 38 ================== at time: 12m 36s 501ms
-Start time: 2026-05-31 19:50:00
+================== lb: 36 ub: 38 ================== at time: 12m 34s 380ms
+Start time: 2026-11-14 20:05:54
 Vertex queue/removed:   0/300 - Edge queue/removed:     0/33390
-Execute time: : 3m 43s 496ms
+Execute time: : 3m 42s 830ms
 [truss] d=0 n=0 m=0
 
-================== lb: 36 ub: 37 ================== at time: 16m 19s 997ms
-Start time: 2026-05-31 19:53:44
+================== lb: 36 ub: 37 ================== at time: 16m 17s 210ms
+Start time: 2026-11-14 20:09:37
 Vertex queue/removed:   0/300 - Edge queue/removed:     0/33390
-Execute time: : 4m 6s 225ms
+Execute time: : 4m 5s 603ms
 [truss] d=0 n=0 m=0
 
-================== lb: 36 ub: 36 ================== at time: 20m 26s 222ms
+================== lb: 36 ub: 36 ================== at time: 20m 22s 814ms
 Clique number: 36
 Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
-Execute time: : 20m 26s 222ms
+Execute time: : 20m 22s 814ms

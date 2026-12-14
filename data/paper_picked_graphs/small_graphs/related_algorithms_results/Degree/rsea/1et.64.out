@@ -1,0 +1,34 @@
+******************** Computing graph: 1et.64.txt
+Start time: 2026-11-18 19:02:52
+Related algorithm: R-SEA
+================== lb: 18 ub: 59 ================== at time: 0ms
+[related:phase] save closed neighborhoods until the residual graph is a clique
+================== lb: 18 ub: 58 ================== at time: 0ms
+================== lb: 18 ub: 57 ================== at time: 0ms
+================== lb: 18 ub: 56 ================== at time: 0ms
+================== lb: 18 ub: 55 ================== at time: 0ms
+================== lb: 18 ub: 54 ================== at time: 0ms
+================== lb: 18 ub: 53 ================== at time: 0ms
+================== lb: 18 ub: 52 ================== at time: 0ms
+================== lb: 18 ub: 51 ================== at time: 0ms
+================== lb: 18 ub: 50 ================== at time: 0ms
+================== lb: 18 ub: 49 ================== at time: 0ms
+================== lb: 18 ub: 48 ================== at time: 0ms
+================== lb: 18 ub: 47 ================== at time: 0ms
+================== lb: 18 ub: 46 ================== at time: 1ms
+[related:phase] apply SEA to saved subgraphs in nonincreasing bound order
+================== lb: 18 ub: 45 ================== at time: 1ms
+================== lb: 18 ub: 44 ================== at time: 3ms
+================== lb: 18 ub: 43 ================== at time: 4ms
+================== lb: 18 ub: 42 ================== at time: 5ms
+================== lb: 18 ub: 41 ================== at time: 6ms
+================== lb: 18 ub: 40 ================== at time: 6ms
+================== lb: 18 ub: 39 ================== at time: 7ms
+================== lb: 18 ub: 38 ================== at time: 8ms
+================== lb: 18 ub: 37 ================== at time: 8ms
+Final lower bound: 18
+Final upper bound: 37
+Status: completed
+Upper-bound calls: 8498
+Vertex eliminations: 224
+Execute time: : 8ms

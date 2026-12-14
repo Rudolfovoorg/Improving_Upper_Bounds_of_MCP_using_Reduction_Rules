@@ -1,0 +1,18 @@
+******************** Computing graph: san200-0-9-3.txt
+Start time: 2026-11-19 01:04:51
+Related algorithm: SEA
+================== lb: 44 ub: 64 ================== at time: 0ms
+================== lb: 44 ub: 63 ================== at time: 2181ms
+================== lb: 44 ub: 62 ================== at time: 2663ms
+================== lb: 44 ub: 61 ================== at time: 2919ms
+================== lb: 44 ub: 60 ================== at time: 3042ms
+================== lb: 44 ub: 58 ================== at time: 3165ms
+================== lb: 44 ub: 57 ================== at time: 3449ms
+================== lb: 44 ub: 56 ================== at time: 3610ms
+================== lb: 44 ub: 54 ================== at time: 3764ms
+Final lower bound: 44
+Final upper bound: 54
+Status: completed
+Upper-bound calls: 8106
+Vertex eliminations: 51
+Execute time: : 3s 764ms

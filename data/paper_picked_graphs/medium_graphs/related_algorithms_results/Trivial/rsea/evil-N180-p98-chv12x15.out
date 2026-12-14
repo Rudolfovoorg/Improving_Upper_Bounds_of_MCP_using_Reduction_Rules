@@ -1,0 +1,36 @@
+******************** Computing graph: evil-N180-p98-chv12x15.txt
+Start time: 2026-11-19 01:03:50
+Related algorithm: R-SEA
+================== lb: 30 ub: 180 ================== at time: 0ms
+[related:phase] save closed neighborhoods until the residual graph is a clique
+================== lb: 30 ub: 173 ================== at time: 0ms
+================== lb: 30 ub: 172 ================== at time: 0ms
+================== lb: 30 ub: 171 ================== at time: 0ms
+================== lb: 30 ub: 170 ================== at time: 0ms
+================== lb: 30 ub: 169 ================== at time: 0ms
+================== lb: 30 ub: 168 ================== at time: 0ms
+================== lb: 30 ub: 167 ================== at time: 0ms
+================== lb: 30 ub: 166 ================== at time: 0ms
+================== lb: 30 ub: 165 ================== at time: 0ms
+================== lb: 30 ub: 164 ================== at time: 0ms
+[related:phase] apply SEA to saved subgraphs in nonincreasing bound order
+================== lb: 30 ub: 163 ================== at time: 0ms
+================== lb: 30 ub: 162 ================== at time: 1ms
+================== lb: 30 ub: 161 ================== at time: 1ms
+================== lb: 30 ub: 160 ================== at time: 1ms
+================== lb: 30 ub: 159 ================== at time: 1ms
+================== lb: 30 ub: 158 ================== at time: 1ms
+================== lb: 30 ub: 157 ================== at time: 1ms
+================== lb: 30 ub: 156 ================== at time: 1ms
+================== lb: 30 ub: 155 ================== at time: 1ms
+================== lb: 30 ub: 154 ================== at time: 1ms
+================== lb: 30 ub: 153 ================== at time: 1ms
+================== lb: 30 ub: 152 ================== at time: 2ms
+================== lb: 30 ub: 151 ================== at time: 2ms
+================== lb: 30 ub: 150 ================== at time: 2ms
+Final lower bound: 30
+Final upper bound: 150
+Status: completed
+Upper-bound calls: 49977
+Vertex eliminations: 381
+Execute time: : 2ms

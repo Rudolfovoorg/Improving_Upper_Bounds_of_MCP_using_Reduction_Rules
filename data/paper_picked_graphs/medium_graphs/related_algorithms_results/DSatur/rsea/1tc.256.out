@@ -1,0 +1,19 @@
+******************** Computing graph: 1tc.256.txt
+Start time: 2026-11-19 01:29:49
+Related algorithm: R-SEA
+================== lb: 63 ub: 69 ================== at time: 1ms
+[related:phase] save closed neighborhoods until the residual graph is a clique
+================== lb: 63 ub: 68 ================== at time: 3321ms
+================== lb: 63 ub: 67 ================== at time: 4552ms
+================== lb: 63 ub: 66 ================== at time: 6194ms
+================== lb: 63 ub: 65 ================== at time: 11362ms
+[related:phase] apply SEA to saved subgraphs in nonincreasing bound order
+================== lb: 63 ub: 64 ================== at time: 170278ms
+================== lb: 63 ub: 63 ================== at time: 270431ms
+Final lower bound: 63
+Final upper bound: 63
+Status: optimal
+Clique number: 63
+Upper-bound calls: 420784
+Vertex eliminations: 2263
+Execute time: : 4m 30s 431ms

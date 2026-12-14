@@ -1,0 +1,19 @@
+******************** Computing graph: C250-9.txt
+Start time: 2026-11-14 11:26:21
+================== lb: 44 ub: 56 ================== at time: 2s 429ms
+[struction:start] n=250 m=27984 clique_reduced=0 lb=44 ub=56
+Start time: 2026-11-14 11:26:26
+[struction:end] n=307 m=38846 clique_reduced=1 time_s=0.068
+================== lb: 44 ub: 56 ================== at time: 4s 908ms
+================== lb: 44 ub: 55 ================== at time: 40s 371ms
+[struction:start] n=307 m=38846 clique_reduced=1 lb=44 ub=55
+Start time: 2026-11-14 11:27:01
+[struction:end] n=386 m=56037 clique_reduced=2 time_s=0.14
+================== lb: 44 ub: 55 ================== at time: 40s 512ms
+[struction:start] n=386 m=56037 clique_reduced=2 lb=44 ub=55
+Start time: 2026-11-14 11:33:40
+[struction:end] n=467 m=76840 clique_reduced=3 time_s=0.328
+================== lb: 44 ub: 55 ================== at time: 7m 19s 988ms
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-11-14 11:51:21

@@ -1,0 +1,11 @@
+******************** Computing graph: evil-N230-p98-myc23x10.txt
+Start time: 2026-11-19 03:23:05
+Related algorithm: SEA
+================== lb: 20 ub: 25 ================== at time: 943ms
+================== lb: 20 ub: 24 ================== at time: 204111ms
+Final lower bound: 20
+Final upper bound: 24
+Status: completed
+Upper-bound calls: 231
+Vertex eliminations: 0
+Execute time: : 3m 24s 111ms

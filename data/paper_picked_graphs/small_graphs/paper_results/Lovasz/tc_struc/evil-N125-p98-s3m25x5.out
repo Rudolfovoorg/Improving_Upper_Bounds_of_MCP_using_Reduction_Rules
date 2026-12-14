@@ -1,39 +1,39 @@
 ******************** Computing graph: evil-N125-p98-s3m25x5.txt
-Start time: 2026-06-01 01:25:02
+Start time: 2026-11-13 22:00:01
 ================== lb: 20 ub: 25 ================== at time: 109ms
 [struction:start] n=125 m=6877 clique_reduced=0 lb=20 ub=25
-Start time: 2026-06-01 01:25:02
+Start time: 2026-11-13 22:00:01
 [struction:end] n=125 m=6877 clique_reduced=0 time_s=0.005
 
-================== lb: 20 ub: 25 ================== at time: 115ms
-Start time: 2026-06-01 01:25:02
+================== lb: 20 ub: 25 ================== at time: 114ms
+Start time: 2026-11-13 22:00:01
 Vertex queue/removed:   0/125 - Edge queue/removed:    0/6877
-Execute time: : 1s 995ms
+Execute time: : 1s 986ms
 [truss] d=0 n=0 m=0
 
-================== lb: 20 ub: 24 ================== at time: 2s 110ms
-Start time: 2026-06-01 01:25:04
+================== lb: 20 ub: 24 ================== at time: 2s 100ms
+Start time: 2026-11-13 22:00:03
 Vertex queue/removed:   0/125 - Edge queue/removed:    0/6877
-Execute time: : 1s 987ms
+Execute time: : 1s 977ms
 [truss] d=0 n=0 m=0
 
-================== lb: 20 ub: 23 ================== at time: 4s 97ms
-Start time: 2026-06-01 01:25:06
+================== lb: 20 ub: 23 ================== at time: 4s 78ms
+Start time: 2026-11-13 22:00:05
 Vertex queue/removed:   0/125 - Edge queue/removed:    0/6877
-Execute time: : 42s 36ms
+Execute time: : 41s 844ms
 [truss] d=0 n=0 m=0
 
-================== lb: 20 ub: 22 ================== at time: 46s 134ms
-Start time: 2026-06-01 01:25:48
+================== lb: 20 ub: 22 ================== at time: 45s 924ms
+Start time: 2026-11-13 22:00:47
 Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
-Execute time: : 5m 11s 822ms
+Execute time: : 5m 10s 981ms
 [truss] d=0 n=125 m=6877
 
 [struction:start] n=125 m=6877 clique_reduced=0 lb=20 ub=22
-Start time: 2026-06-01 01:31:00
+Start time: 2026-11-13 22:05:58
 [struction:end] n=148 m=9008 clique_reduced=1 time_s=0.007
 
-Start time: 2026-06-01 01:31:00
+Start time: 2026-11-13 22:05:58
 
 [timeout] Terminated because time limit of 1500s was exceeded.
-Timestamp: 2026-06-01 01:50:02
+Timestamp: 2026-11-13 22:25:01

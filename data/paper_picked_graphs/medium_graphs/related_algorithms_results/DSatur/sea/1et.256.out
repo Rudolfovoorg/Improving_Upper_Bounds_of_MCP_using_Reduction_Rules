@@ -1,0 +1,15 @@
+******************** Computing graph: 1et.256.txt
+Start time: 2026-11-19 01:06:04
+Related algorithm: SEA
+================== lb: 50 ub: 69 ================== at time: 1ms
+================== lb: 50 ub: 68 ================== at time: 802ms
+================== lb: 50 ub: 67 ================== at time: 3748ms
+================== lb: 50 ub: 66 ================== at time: 4780ms
+================== lb: 50 ub: 65 ================== at time: 5280ms
+================== lb: 50 ub: 64 ================== at time: 5437ms
+Final lower bound: 50
+Final upper bound: 64
+Status: completed
+Upper-bound calls: 6829
+Vertex eliminations: 29
+Execute time: : 5s 437ms

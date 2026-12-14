@@ -1,0 +1,16 @@
+******************** Computing graph: p-hat500-1.txt
+Start time: 2026-11-17 20:36:05
+Related algorithm: DISCARDING
+================== lb: 9 ub: 32 ================== at time: 1ms
+================== lb: 9 ub: 20 ================== at time: 126ms
+================== lb: 9 ub: 19 ================== at time: 295ms
+================== lb: 9 ub: 18 ================== at time: 1221ms
+================== lb: 9 ub: 17 ================== at time: 1304ms
+================== lb: 9 ub: 14 ================== at time: 1341ms
+================== lb: 9 ub: 13 ================== at time: 1341ms
+Final lower bound: 9
+Final upper bound: 13
+Status: completed
+Upper-bound calls: 5840
+Vertex eliminations: 500
+Execute time: : 1s 341ms

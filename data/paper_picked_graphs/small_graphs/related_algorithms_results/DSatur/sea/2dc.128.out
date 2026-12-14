@@ -1,0 +1,12 @@
+******************** Computing graph: 2dc.128.txt
+Start time: 2026-11-18 19:02:59
+Related algorithm: SEA
+================== lb: 5 ub: 6 ================== at time: 0ms
+================== lb: 5 ub: 5 ================== at time: 80ms
+Final lower bound: 5
+Final upper bound: 5
+Status: optimal
+Clique number: 5
+Upper-bound calls: 2451
+Vertex eliminations: 74
+Execute time: : 80ms

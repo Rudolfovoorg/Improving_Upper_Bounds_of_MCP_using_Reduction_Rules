@@ -1,0 +1,24 @@
+******************** Computing graph: 1zc.256.txt
+Start time: 2026-11-14 12:16:25
+================== lb: 36 ub: 38 ================== at time: 1s 741ms
+[struction:start] n=256 m=29824 clique_reduced=0 lb=36 ub=38
+Start time: 2026-11-14 12:16:29
+Start time: 2026-11-14 12:16:29
+Start time: 2026-11-14 12:16:29
+[struction:end] n=238 m=25571 clique_reduced=2 time_s=0.111
+================== lb: 36 ub: 38 ================== at time: 3s 575ms
+[struction:start] n=238 m=25571 clique_reduced=2 lb=36 ub=38
+Start time: 2026-11-14 12:16:31
+[struction:end] n=309 m=39350 clique_reduced=3 time_s=0.053
+================== lb: 36 ub: 38 ================== at time: 5s 233ms
+[struction:start] n=309 m=39350 clique_reduced=3 lb=36 ub=38
+Start time: 2026-11-14 12:17:04
+[struction:end] n=380 m=58170 clique_reduced=4 time_s=0.135
+================== lb: 36 ub: 38 ================== at time: 39s 97ms
+[struction:start] n=380 m=58170 clique_reduced=4 lb=36 ub=38
+Start time: 2026-11-14 12:19:35
+[struction:end] n=521 m=99953 clique_reduced=5 time_s=0.28
+================== lb: 36 ub: 38 ================== at time: 3m 9s 627ms
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-11-14 12:41:25

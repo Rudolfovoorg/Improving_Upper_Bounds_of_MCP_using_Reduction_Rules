@@ -1,0 +1,13 @@
+******************** Computing graph: brock200-3.txt
+Start time: 2026-11-17 19:46:00
+Related algorithm: DISCARDING
+================== lb: 15 ub: 18 ================== at time: 28416ms
+================== lb: 15 ub: 16 ================== at time: 355448ms
+================== lb: 15 ub: 15 ================== at time: 1296534ms
+Final lower bound: 15
+Final upper bound: 15
+Status: optimal
+Clique number: 15
+Upper-bound calls: 1128
+Vertex eliminations: 39
+Execute time: : 21m 36s 534ms

@@ -1,0 +1,46 @@
+******************** Computing graph: 1tc.128.txt
+Start time: 2026-11-07 01:27:28
+================== lb: 38 ub: 128 ================== at time: 
+[struction:start] n=128 m=7616 clique_reduced=0 lb=38 ub=128
+Start time: 2026-11-07 01:27:28
+Start time: 2026-11-07 01:27:28
+Start time: 2026-11-07 01:27:28
+Start time: 2026-11-07 01:27:28
+Start time: 2026-11-07 01:27:28
+Start time: 2026-11-07 01:27:28
+Start time: 2026-11-07 01:27:28
+Start time: 2026-11-07 01:27:28
+Start time: 2026-11-07 01:27:28
+Start time: 2026-11-07 01:27:28
+Start time: 2026-11-07 01:27:28
+Start time: 2026-11-07 01:27:28
+Start time: 2026-11-07 01:27:28
+Start time: 2026-11-07 01:27:28
+Start time: 2026-11-07 01:27:28
+Start time: 2026-11-07 01:27:28
+Start time: 2026-11-07 01:27:28
+Start time: 2026-11-07 01:27:28
+Start time: 2026-11-07 01:27:28
+Start time: 2026-11-07 01:27:28
+Start time: 2026-11-07 01:27:28
+Start time: 2026-11-07 01:27:28
+Start time: 2026-11-07 01:27:28
+Start time: 2026-11-07 01:27:28
+Start time: 2026-11-07 01:27:28
+Start time: 2026-11-07 01:27:28
+Start time: 2026-11-07 01:27:28
+Start time: 2026-11-07 01:27:28
+Start time: 2026-11-07 01:27:28
+Start time: 2026-11-07 01:27:28
+Start time: 2026-11-07 01:27:28
+Start time: 2026-11-07 01:27:28
+Start time: 2026-11-07 01:27:28
+Start time: 2026-11-07 01:27:28
+Start time: 2026-11-07 01:27:28
+Start time: 2026-11-07 01:27:28
+Start time: 2026-11-07 01:27:28
+[struction:end] n=1 m=0 clique_reduced=37 time_s=0.035
+================== lb: 38 ub: 128 ================== at time: 35ms
+Clique number: 38
+Clique vertices (starting with 1): [93, 99, 128, 127, 65, 1, 116, 69, 111, 34, 120, 64, 9, 2, 100, 29, 58, 114, 121, 50, 57, 113, 79, 30, 72, 16, 71, 36, 15, 8, 62, 88, 25, 11, 125, 97, 32, 4]
+Execute time: : 35ms

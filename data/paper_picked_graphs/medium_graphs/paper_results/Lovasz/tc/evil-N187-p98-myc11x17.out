@@ -1,11 +1,11 @@
 ******************** Computing graph: evil-N187-p98-myc11x17.txt
-Start time: 2026-05-31 07:21:03
--------------->Current upperbound is: 40 at d: 0 (lowerbound: 34) at time: 269ms
-Start time: 2026-05-31 07:21:04
+Start time: 2026-11-14 01:02:58
+-------------->Current upperbound is: 40 at d: 0 (lowerbound: 34) at time: 203ms
+Start time: 2026-11-14 01:02:58
 Vertex queue/removed:   0/187 - Edge queue/removed:     0/16490
-Execute time: : 8s 575ms
--------------->Current upperbound is: 39 at d: 0 (lowerbound: 34) at time: 8s 844ms
-Start time: 2026-05-31 07:21:12
+Execute time: : 8s 564ms
+-------------->Current upperbound is: 39 at d: 0 (lowerbound: 34) at time: 8s 768ms
+Start time: 2026-11-14 01:03:07
 
 [timeout] Terminated because time limit of 1500s was exceeded.
-Timestamp: 2026-05-31 07:46:03
+Timestamp: 2026-11-14 01:27:58

@@ -1,0 +1,15 @@
+******************** Computing graph: hamming8-4.txt
+Start time: 2026-11-19 01:04:57
+Related algorithm: SEA
+================== lb: 16 ub: 24 ================== at time: 0ms
+================== lb: 16 ub: 21 ================== at time: 93ms
+================== lb: 16 ub: 20 ================== at time: 2850ms
+================== lb: 16 ub: 19 ================== at time: 3754ms
+================== lb: 16 ub: 18 ================== at time: 5049ms
+================== lb: 16 ub: 17 ================== at time: 5142ms
+Final lower bound: 16
+Final upper bound: 17
+Status: completed
+Upper-bound calls: 19112
+Vertex eliminations: 184
+Execute time: : 5s 142ms

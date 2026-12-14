@@ -1,0 +1,26 @@
+******************** Computing graph: 1et.64.txt
+Start time: 2026-11-07 14:49:07
+================== lb: 18 ub: 20 ================== at time: 
+[struction:start] n=64 m=1752 clique_reduced=0 lb=18 ub=20
+Start time: 2026-11-07 14:49:07
+Start time: 2026-11-07 14:49:07
+Start time: 2026-11-07 14:49:07
+Start time: 2026-11-07 14:49:07
+Start time: 2026-11-07 14:49:07
+Start time: 2026-11-07 14:49:07
+Start time: 2026-11-07 14:49:07
+Start time: 2026-11-07 14:49:07
+Start time: 2026-11-07 14:49:08
+Start time: 2026-11-07 14:49:08
+Start time: 2026-11-07 14:49:08
+Start time: 2026-11-07 14:49:08
+Start time: 2026-11-07 14:49:08
+Start time: 2026-11-07 14:49:08
+Start time: 2026-11-07 14:49:08
+Start time: 2026-11-07 14:49:08
+Start time: 2026-11-07 14:49:08
+[struction:end] n=1 m=0 clique_reduced=17 time_s=0.004
+================== lb: 18 ub: 20 ================== at time: 5ms
+Clique number: 18
+Clique vertices (starting with 1): [64, 57, 50, 1, 52, 30, 16, 25, 11, 4, 60, 32, 36, 29, 9, 2, 15, 8]
+Execute time: : 5ms

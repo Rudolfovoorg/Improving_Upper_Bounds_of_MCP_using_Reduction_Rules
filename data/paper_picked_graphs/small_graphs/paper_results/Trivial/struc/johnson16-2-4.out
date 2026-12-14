@@ -1,0 +1,24 @@
+******************** Computing graph: johnson16-2-4.txt
+Start time: 2026-11-06 23:47:18
+================== lb: 8 ub: 120 ================== at time: 
+[struction:start] n=120 m=5460 clique_reduced=0 lb=8 ub=120
+Start time: 2026-11-06 23:47:18
+[struction:end] n=273 m=15015 clique_reduced=1 time_s=0.019
+================== lb: 8 ub: 120 ================== at time: 19ms
+[struction:start] n=273 m=15015 clique_reduced=1 lb=8 ub=120
+Start time: 2026-11-06 23:47:18
+[struction:end] n=858 m=49005 clique_reduced=2 time_s=0.282
+================== lb: 8 ub: 120 ================== at time: 301ms
+[struction:start] n=858 m=49005 clique_reduced=2 lb=8 ub=120
+Start time: 2026-11-06 23:47:18
+[struction:end] n=3555 m=174510 clique_reduced=3 time_s=8.915
+================== lb: 8 ub: 120 ================== at time: 9s 217ms
+[struction:start] n=3555 m=174510 clique_reduced=3 lb=8 ub=120
+Start time: 2026-11-06 23:47:27
+[struction:end] n=17724 m=598290 clique_reduced=4 time_s=431.366
+================== lb: 8 ub: 120 ================== at time: 7m 20s 583ms
+[struction:start] n=17724 m=598290 clique_reduced=4 lb=8 ub=120
+Start time: 2026-11-06 23:54:39
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-11-07 00:12:18

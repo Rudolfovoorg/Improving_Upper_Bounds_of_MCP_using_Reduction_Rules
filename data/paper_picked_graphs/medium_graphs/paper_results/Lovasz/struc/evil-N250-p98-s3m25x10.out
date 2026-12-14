@@ -1,0 +1,42 @@
+******************** Computing graph: evil-N250-p98-s3m25x10.txt
+Start time: 2026-11-14 11:51:25
+================== lb: 40 ub: 50 ================== at time: 930ms
+[struction:start] n=250 m=29075 clique_reduced=0 lb=40 ub=50
+Start time: 2026-11-14 11:51:27
+[struction:end] n=273 m=33920 clique_reduced=1 time_s=0.045
+================== lb: 40 ub: 50 ================== at time: 1s 892ms
+================== lb: 40 ub: 49 ================== at time: 4s 372ms
+[struction:start] n=273 m=33920 clique_reduced=1 lb=40 ub=49
+Start time: 2026-11-14 11:51:30
+[struction:end] n=308 m=40726 clique_reduced=2 time_s=0.061
+================== lb: 40 ub: 49 ================== at time: 4s 433ms
+[struction:start] n=308 m=40726 clique_reduced=2 lb=40 ub=49
+Start time: 2026-11-14 11:51:46
+[struction:end] n=342 m=48851 clique_reduced=3 time_s=0.097
+================== lb: 40 ub: 49 ================== at time: 20s 839ms
+================== lb: 40 ub: 48 ================== at time: 1m 11s 119ms
+[struction:start] n=342 m=48851 clique_reduced=3 lb=40 ub=48
+Start time: 2026-11-14 11:52:36
+[struction:end] n=376 m=58197 clique_reduced=4 time_s=0.138
+================== lb: 40 ub: 48 ================== at time: 1m 11s 257ms
+[struction:start] n=376 m=58197 clique_reduced=4 lb=40 ub=48
+Start time: 2026-11-14 11:54:22
+[struction:end] n=409 m=68818 clique_reduced=5 time_s=0.187
+================== lb: 40 ub: 48 ================== at time: 2m 57s 313ms
+================== lb: 40 ub: 47 ================== at time: 6m 9s 385ms
+[struction:start] n=409 m=68818 clique_reduced=5 lb=40 ub=47
+Start time: 2026-11-14 11:57:35
+[struction:end] n=443 m=80513 clique_reduced=6 time_s=0.248
+================== lb: 40 ub: 47 ================== at time: 6m 9s 634ms
+[struction:start] n=443 m=80513 clique_reduced=6 lb=40 ub=47
+Start time: 2026-11-14 12:04:58
+[struction:end] n=477 m=93884 clique_reduced=7 time_s=0.297
+================== lb: 40 ub: 47 ================== at time: 13m 33s 457ms
+================== lb: 40 ub: 46 ================== at time: 24m 37s 658ms
+[struction:start] n=477 m=93884 clique_reduced=7 lb=40 ub=46
+Start time: 2026-11-14 12:16:03
+[struction:end] n=522 m=111514 clique_reduced=8 time_s=0.374
+================== lb: 40 ub: 46 ================== at time: 24m 38s 33ms
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-11-14 12:16:25

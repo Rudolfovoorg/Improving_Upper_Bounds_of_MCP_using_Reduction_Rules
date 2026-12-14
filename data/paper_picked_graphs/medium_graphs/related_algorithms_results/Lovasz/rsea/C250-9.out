@@ -1,0 +1,9 @@
+******************** Computing graph: C250-9.txt
+Start time: 2026-11-19 12:57:19
+Related algorithm: R-SEA
+================== lb: 44 ub: 56 ================== at time: 2436ms
+[related:phase] save closed neighborhoods until the residual graph is a clique
+================== lb: 44 ub: 55 ================== at time: 359937ms
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-11-19 13:22:19

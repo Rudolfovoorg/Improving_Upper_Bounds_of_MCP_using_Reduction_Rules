@@ -1,35 +1,35 @@
 ******************** Computing graph: brock200-4.txt
-Start time: 2026-06-01 02:49:43
-================== lb: 17 ub: 21 ================== at time: 17s 455ms
+Start time: 2026-11-13 23:24:42
+================== lb: 17 ub: 21 ================== at time: 17s 279ms
 [struction:start] n=200 m=13089 clique_reduced=0 lb=17 ub=21
-Start time: 2026-06-01 02:50:01
-[struction:end] n=200 m=13089 clique_reduced=0 time_s=0.04
+Start time: 2026-11-13 23:25:00
+[struction:end] n=200 m=13089 clique_reduced=0 time_s=0.041
 
-================== lb: 17 ub: 21 ================== at time: 17s 496ms
-Start time: 2026-06-01 02:50:01
+================== lb: 17 ub: 21 ================== at time: 17s 320ms
+Start time: 2026-11-13 23:25:00
 Vertex queue/removed:   0/200 - Edge queue/removed:     0/13089
-Execute time: : 39s 541ms
+Execute time: : 39s 212ms
 [truss] d=0 n=0 m=0
 
-================== lb: 17 ub: 20 ================== at time: 57s 37ms
-Start time: 2026-06-01 02:50:40
+================== lb: 17 ub: 20 ================== at time: 56s 533ms
+Start time: 2026-11-13 23:25:39
 Vertex queue/removed:   0/200 - Edge queue/removed:     0/13089
-Execute time: : 39s 498ms
+Execute time: : 39s 208ms
 [truss] d=0 n=0 m=0
 
-================== lb: 17 ub: 19 ================== at time: 1m 36s 535ms
-Start time: 2026-06-01 02:51:20
+================== lb: 17 ub: 19 ================== at time: 1m 35s 741ms
+Start time: 2026-11-13 23:26:18
 Vertex queue/removed:   0/200 - Edge queue/removed:     0/13089
-Execute time: : 39s 480ms
+Execute time: : 39s 236ms
 [truss] d=0 n=0 m=0
 
-================== lb: 17 ub: 18 ================== at time: 2m 16s 16ms
-Start time: 2026-06-01 02:51:59
+================== lb: 17 ub: 18 ================== at time: 2m 14s 978ms
+Start time: 2026-11-13 23:26:57
 Vertex queue/removed:   0/200 - Edge queue/removed:     0/13089
-Execute time: : 39s 479ms
+Execute time: : 39s 229ms
 [truss] d=0 n=0 m=0
 
-================== lb: 17 ub: 17 ================== at time: 2m 55s 495ms
+================== lb: 17 ub: 17 ================== at time: 2m 54s 208ms
 Clique number: 17
 Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
-Execute time: : 2m 55s 495ms
+Execute time: : 2m 54s 208ms

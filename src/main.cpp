@@ -1,5 +1,6 @@
 #include "graph.h"
 #include "upper_bound_improvement.h"
+#include "related_algorithms.h"
 #include "bounds.h"
 #include "custom_upper_bounds.h"
 #include "custom_lower_bounds.h"
@@ -164,7 +165,12 @@ int run_experiment_once(const fs::path& graph_path,
            OutputMode::CONSOLE_FILE,
            get_file_out());
 
-    algorithm(g, params);
+    try {
+        algorithm(g, params);
+    } catch (...) {
+        file_out = nullptr;
+        throw;
+    }
     file_out = nullptr;
     return 0;
 }
@@ -187,6 +193,18 @@ void append_timeout_message(const fs::path& out_path, double limit_seconds) {
     }
     out << "\n[timeout] Terminated because time limit of " << limit_seconds << "s was exceeded.\n";
     out << "Timestamp: " << timestamp_now() << "\n";
+}
+
+// A failed child must not be counted as a successful benchmark run.
+int experiment_exit_status(int status, const fs::path& out_path) {
+    if (WIFEXITED(status)) return WEXITSTATUS(status);
+    std::ofstream out(out_path, std::ios::app);
+    if (WIFSIGNALED(status)) {
+        out << "\n[error] Experiment terminated by signal " << WTERMSIG(status) << ".\n";
+    } else {
+        out << "\n[error] Experiment ended without an exit status.\n";
+    }
+    return 1;
 }
 
 int run_experiment_with_timeout(const fs::path& graph_path,
@@ -215,6 +233,8 @@ int run_experiment_with_timeout(const fs::path& graph_path,
                                        upperbound_edge_sensitive);
         } catch (const std::exception& ex) {
             std::cerr << "Error processing graph " << graph_path << ": " << ex.what() << std::endl;
+            // std::ofstream out(output_file_path, std::ios::app);
+            // out << "\n[error] " << ex.what() << '\n';
             code = 1;
         }
         std::_Exit(code);
@@ -224,11 +244,15 @@ int run_experiment_with_timeout(const fs::path& graph_path,
 
     // Non-positive limits disable timeout handling and wait for normal finish.
     if (time_limit_seconds <= 0.0) {
-        if (waitpid(pid, &status, 0) < 0) {
+        pid_t result;
+        do {
+            result = waitpid(pid, &status, 0);
+        } while (result < 0 && errno == EINTR);
+        if (result < 0) {
             std::cerr << "Error: waitpid failed for " << graph_path << std::endl;
             return 1;
         }
-        return 0;
+        return experiment_exit_status(status, output_file_path);
     }
 
     const auto start = std::chrono::steady_clock::now();
@@ -238,7 +262,7 @@ int run_experiment_with_timeout(const fs::path& graph_path,
         // time and terminate the child as soon as the limit is exceeded.
         pid_t res = waitpid(pid, &status, WNOHANG);
         if (res == pid) {
-            return 0;
+            return experiment_exit_status(status, output_file_path);
         }
         if (res == 0) {
             const auto elapsed = std::chrono::duration<double>(std::chrono::steady_clock::now() - start);
@@ -247,7 +271,7 @@ int run_experiment_with_timeout(const fs::path& graph_path,
                 // the timeout check, so check once more before killing it.
                 pid_t check = waitpid(pid, &status, WNOHANG);
                 if (check == pid) {
-                    return 0;
+                    return experiment_exit_status(status, output_file_path);
                 }
                 if (check < 0 && errno != EINTR) {
                     std::cerr << "Error: waitpid failed for " << graph_path << std::endl;
@@ -278,133 +302,191 @@ int run_experiment_with_timeout(const fs::path& graph_path,
     }
 }
 
+int run_related_algorithms() {
+    const double time_limit_seconds = 1500.0;
+    struct BoundExperiment {
+        const char* name;
+        const char* folder;
+        UBFactory factory;
+        bool edge_sensitive;
+    };
+    struct AlgorithmExperiment {
+        const char* name;
+        AlgorithmFn algorithm;
+    };
+    const std::array<BoundExperiment, 4> bounds = {{
+        {"trivial", "Trivial", [] { return std::make_unique<CliqueUpperBound>(); }, false},
+        {"degree_density", "Degree", [] { return std::make_unique<DegreeDensityUpperBound>(); }, true},
+        {"dsatur", "DSatur", [] { return std::make_unique<DSaturUpperBound>(); }, true},
+        {"sdp", "Lovasz", [] { return std::make_unique<MosekSdpUpperBound>(); }, true},
+    }};
+    const std::array<AlgorithmExperiment, 3> algorithms = {{
+        {"sea", clique_UB_sea}, {"rsea", clique_UB_rsea}, {"discarding", clique_UB_discarding},
+    }};
+    // Support invocation from either code/ or the repository root.
+    const fs::path data_root = fs::is_directory("data/paper_picked_graphs")
+        ? fs::path("data/paper_picked_graphs") : fs::path("code/data/paper_picked_graphs");
+    std::size_t runs = 0;
+    std::size_t failures = 0;
+    std::cout << "MOSEK cores: " << MOSEK_THREAD_LIMIT
+              << ", related algorithm time limit: " << time_limit_seconds << "s\n";
+    for (const std::string set : {"small", "medium"}) {
+        const fs::path input_dir = data_root / (set + "_graphs");
+        if (!fs::is_directory(input_dir))
+            throw std::runtime_error("Input directory not found: " + input_dir.string());
+        std::vector<std::pair<int, fs::path>> graphs;
+        for (const auto& entry : fs::directory_iterator(input_dir)) {
+            if (!entry.is_regular_file() || entry.path().extension() != ".txt") continue;
+            graphs.emplace_back(read_graph_edge_count(entry.path()), entry.path());
+        }
+        std::sort(graphs.begin(), graphs.end(), [](const auto& a, const auto& b) {
+            if (a.first != b.first) return a.first < b.first;
+            return a.second.filename().string() < b.second.filename().string();
+        });
+        for (const auto& bound : bounds) {
+            for (const auto& algorithm : algorithms) {
+                const fs::path output_dir = input_dir / "related_algorithms_results" / bound.folder / algorithm.name;
+                fs::create_directories(output_dir);
+                for (const auto& [edges, path] : graphs) {
+                    ++runs;
+                    //if(runs != 243){continue;}
+                    //if (algorithm.algorithm == clique_UB_discarding) {continue;}
+                    std::cout << "[experiment-start] timestamp=" << timestamp_now()
+                              << " sequence=" << runs << " set=" << set
+                              << " upper_bound=" << bound.name << " algorithm=" << algorithm.name
+                              << " graph=" << path.filename().string() << std::endl;
+                    const fs::path output_path = output_dir / (path.stem().string() + ".out");
+                    if (run_experiment_with_timeout(path, output_path, algorithm.algorithm,
+                            bound.factory, bound.edge_sensitive, time_limit_seconds) != 0)
+                        ++failures;
+                }
+            }
+        }
+    }
+    if (runs == 0) throw std::runtime_error("No matching benchmark graphs were found.");
+    std::cout << "Related algorithm runs: " << runs << ", failed or timed out: " << failures << '\n';
+    return failures == 0 ? 0 : 1;
+}
+
 void run_experiments() {
     std::cout << "MOSEK cores: " << (MOSEK_THREAD_LIMIT == 0 ? std::string("automatic") : std::to_string(MOSEK_THREAD_LIMIT)) << '\n';
 
-    // Select the benchmark set. Results are written into a "results" subfolder
-    // inside the selected input directory.
-    const fs::path input_dir = "data/paper_picked_graphs/small_graphs"; // Or "medium_graphs"
-    const fs::path output_root = input_dir / "results";
     const double time_limit_seconds =  1500.0;
-
-    if (!fs::exists(input_dir) || !fs::is_directory(input_dir)) {
-        std::cerr << "Error: Input directory not found: " << input_dir << std::endl;
-        return;
-    }
-
-    // Collect graph instances from the selected benchmark directory.
-    std::vector<fs::path> graph_files;
-    for (const auto& entry : fs::directory_iterator(input_dir)) {
-        if (!entry.is_regular_file()) {
-            continue;
-        }
-        if (entry.path().extension() == ".txt") {
-            graph_files.push_back(entry.path());
-        }
-    }
-
-    // Run smaller instances first. The filename tie-breaker keeps the order
-    // deterministic when two graphs have the same number of edges.
-    std::vector<std::pair<int, fs::path>> graphs_with_edges;
-    graphs_with_edges.reserve(graph_files.size());
-    for (const auto& graph_path : graph_files) {
-        graphs_with_edges.emplace_back(read_graph_edge_count(graph_path), graph_path);
-    }
-    std::sort(graphs_with_edges.begin(), graphs_with_edges.end(),
-              [](const std::pair<int, fs::path>& a, const std::pair<int, fs::path>& b) {
-                  if (a.first != b.first) {
-                      return a.first < b.first;
-                  }
-                  return a.second.filename().string() < b.second.filename().string();
-              });
-    graph_files.clear();
-    graph_files.reserve(graphs_with_edges.size());
-    for (const auto& graph_entry : graphs_with_edges) {
-        graph_files.push_back(graph_entry.second);
-    }
-
-    // Each upper-bound experiment stores the output folder name, the factory
-    // used to create a fresh upper-bound object, and whether the bound should
-    // be recomputed after edge-sensitive reductions.
-    struct UBExperiment {
-        const char* folder_name;
-        UBFactory ub_factory;
-        bool upperbound_edge_sensitive;
-    };
-
-    // Each algorithm experiment stores the output folder name and the algorithm
-    // entry point to execute for every graph and upper-bound combination.
-    struct AlgorithmExperiment {
-        const char* folder_name;
-        AlgorithmFn algorithm;
-    };
-
-    const std::array<UBExperiment, 4> upper_bound_experiments = {{
-        {"Trivial", []() { return std::make_unique<CliqueUpperBound>(); }, false},
-        {"Degree", []() { return std::make_unique<DegreeDensityUpperBound>(); }, true},
-        {"DSatur", []() { return std::make_unique<DSaturUpperBound>(); }, true},
-        {"Lovasz", []() { return std::make_unique<MosekSdpUpperBound>(); }, true},
-    }};
-
-    const std::array<AlgorithmExperiment, 2> algorithms = {{
-        {"tc", clique_UB_tc},
-        {"tc_struc", clique_UB_tc_struc},
-    }};
-
-    // Global sequence number across all combinations. Increase the threshold
-    // below to resume a long experiment run from a later graph.
+    // Global sequence number across both benchmark sets.
     int sequence_number = 0;
 
-    for (const auto& ub_experiment : upper_bound_experiments) {
-        for (const auto& algorithm_experiment : algorithms) {
-            // Output layout:
-            // results/<upper-bound-name>/<algorithm-name>/<graph-name>.out
-            const fs::path output_dir =
-                output_root / ub_experiment.folder_name / algorithm_experiment.folder_name;
-            std::error_code ec;
-            fs::create_directories(output_dir, ec);
-            if (ec) {
-                std::cerr << "Error: Could not create output directory: " << output_dir
-                          << " (" << ec.message() << ")" << std::endl;
+    for (const std::string graph_set : {"small_graphs", "medium_graphs"}) {
+        const fs::path input_dir = fs::path("data/paper_picked_graphs") / graph_set;
+        const fs::path output_root = input_dir / "results";
+        if (!fs::exists(input_dir) || !fs::is_directory(input_dir)) {
+            std::cerr << "Error: Input directory not found: " << input_dir << std::endl;
+            continue;
+        }
+
+        // Collect graph instances from the selected benchmark directory.
+        std::vector<fs::path> graph_files;
+        for (const auto& entry : fs::directory_iterator(input_dir)) {
+            if (!entry.is_regular_file()) {
                 continue;
             }
+            if (entry.path().extension() == ".txt") {
+                graph_files.push_back(entry.path());
+            }
+        }
 
-            for (const auto& graph_path : graph_files) {
-                sequence_number++;
-                // Manual resume point for interrupted runs.
-                if(sequence_number < 1) continue;
+        // Run smaller instances first. The filename tie-breaker keeps the order
+        // deterministic when two graphs have the same number of edges.
+        std::vector<std::pair<int, fs::path>> graphs_with_edges;
+        graphs_with_edges.reserve(graph_files.size());
+        for (const auto& graph_path : graph_files) {
+            graphs_with_edges.emplace_back(read_graph_edge_count(graph_path), graph_path);
+        }
+        std::sort(graphs_with_edges.begin(), graphs_with_edges.end(),
+                  [](const std::pair<int, fs::path>& a, const std::pair<int, fs::path>& b) {
+                      if (a.first != b.first) {
+                          return a.first < b.first;
+                      }
+                      return a.second.filename().string() < b.second.filename().string();
+                  });
+        graph_files.clear();
+        graph_files.reserve(graphs_with_edges.size());
+        for (const auto& graph_entry : graphs_with_edges) {
+            graph_files.push_back(graph_entry.second);
+        }
 
-                const fs::path output_file_path =
-                    output_dir / (graph_path.stem().string() + ".out");
+        // Each upper-bound experiment stores the output folder name, the factory
+        // used to create a fresh upper-bound object, and whether the bound should
+        // be recomputed after edge-sensitive reductions.
+        struct UBExperiment {
+            const char* folder_name;
+            UBFactory ub_factory;
+            bool upperbound_edge_sensitive;
+        };
 
-                std::cout << "[experiment-start] timestamp=" << timestamp_now()
-                          << " sequence number=" << sequence_number
-                          << " upper_bound=" << ub_experiment.folder_name
-                          << " algorithm=" << algorithm_experiment.folder_name
-                          << " graph=" << graph_path.string() << std::endl;
-                run_experiment_with_timeout(graph_path,
-                                            output_file_path,
-                                            algorithm_experiment.algorithm,
-                                            ub_experiment.ub_factory,
-                                            ub_experiment.upperbound_edge_sensitive,
-                                            time_limit_seconds);
+        // Each algorithm experiment stores the output folder name and the algorithm
+        // entry point to execute for every graph and upper-bound combination.
+        struct AlgorithmExperiment {
+            const char* folder_name;
+            AlgorithmFn algorithm;
+        };
+
+        const std::array<UBExperiment, 4> upper_bound_experiments = {{
+            {"Trivial", []() { return std::make_unique<CliqueUpperBound>(); }, false},
+            {"Degree", []() { return std::make_unique<DegreeDensityUpperBound>(); }, true},
+            {"DSatur", []() { return std::make_unique<DSaturUpperBound>(); }, true},
+            {"Lovasz", []() { return std::make_unique<MosekSdpUpperBound>(); }, true},
+        }};
+
+        const std::array<AlgorithmExperiment, 3> algorithms = {{
+            {"tc", clique_UB_tc},
+            {"struc", clique_UB_struc},
+            {"tc_struc", clique_UB_tc_struc},
+        }};
+
+        for (const auto& ub_experiment : upper_bound_experiments) {
+            for (const auto& algorithm_experiment : algorithms) {
+                // Output layout:
+                // results/<upper-bound-name>/<algorithm-name>/<graph-name>.out
+                const fs::path output_dir =
+                    output_root / ub_experiment.folder_name / algorithm_experiment.folder_name;
+                std::error_code ec;
+                fs::create_directories(output_dir, ec);
+                if (ec) {
+                    std::cerr << "Error: Could not create output directory: " << output_dir
+                              << " (" << ec.message() << ")" << std::endl;
+                    continue;
+                }
+        
+
+                for (const auto& graph_path : graph_files) {
+                    sequence_number++;
+                    // Manual resume point for interrupted runs.
+                    //if(sequence_number != 70) continue;
+                    //if (std::string(ub_experiment.folder_name) != "Lovasz") { continue; }
+                    //if (algorithm_experiment.algorithm != clique_UB_struc) {continue;}
+
+                    const fs::path output_file_path =
+                        output_dir / (graph_path.stem().string() + ".out");
+
+                    std::cout << "[experiment-start] timestamp=" << timestamp_now()
+                              << " sequence number=" << sequence_number
+                              << " upper_bound=" << ub_experiment.folder_name
+                              << " algorithm=" << algorithm_experiment.folder_name
+                              << " graph=" << graph_path.string() << std::endl;
+                    run_experiment_with_timeout(graph_path,
+                                                output_file_path,
+                                                algorithm_experiment.algorithm,
+                                                ub_experiment.ub_factory,
+                                                ub_experiment.upperbound_edge_sensitive,
+                                                time_limit_seconds);
+                }
             }
         }
     }
 }
 
 int main() {
-    /***************************************************/
-    // For running tests, set CONSOLE_OUTPUT = true; and RUN_TESTS = true; in the config.h
-
-    //apply_test_on_random_graphs();
-    /***************************************************/
-
-    /***************************************************/
-    // For running experiments, set CONSOLE_OUTPUT = false; and RUN_TESTS = false; in the config.h
-    // For small/medium graphs, change input_dir variable inside function.
-
     run_experiments();
-    /***************************************************/
+    run_related_algorithms();
     return 0;
 }

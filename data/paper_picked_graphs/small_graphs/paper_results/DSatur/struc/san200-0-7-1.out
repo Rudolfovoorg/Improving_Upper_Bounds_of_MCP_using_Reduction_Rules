@@ -1,0 +1,21 @@
+******************** Computing graph: san200-0-7-1.txt
+Start time: 2026-11-07 19:49:20
+================== lb: 30 ub: 42 ================== at time: 
+[struction:start] n=200 m=13930 clique_reduced=0 lb=30 ub=42
+Start time: 2026-11-07 19:49:20
+[struction:end] n=913 m=68924 clique_reduced=1 time_s=0.214
+================== lb: 30 ub: 42 ================== at time: 216ms
+================== lb: 30 ub: 33 ================== at time: 219ms
+[struction:start] n=913 m=68924 clique_reduced=1 lb=30 ub=33
+Start time: 2026-11-07 19:49:20
+[struction:end] n=3126 m=200602 clique_reduced=2 time_s=6.475
+================== lb: 30 ub: 33 ================== at time: 6s 695ms
+[struction:start] n=3126 m=200602 clique_reduced=2 lb=30 ub=33
+Start time: 2026-11-07 19:49:26
+[struction:end] n=26918 m=1297826 clique_reduced=3 time_s=316.987
+================== lb: 30 ub: 33 ================== at time: 5m 23s 696ms
+[struction:start] n=26918 m=1297826 clique_reduced=3 lb=30 ub=33
+Start time: 2026-11-07 19:54:44
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-11-07 20:14:20

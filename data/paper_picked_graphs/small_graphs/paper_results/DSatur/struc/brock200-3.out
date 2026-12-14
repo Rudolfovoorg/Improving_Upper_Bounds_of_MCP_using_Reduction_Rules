@@ -1,0 +1,17 @@
+******************** Computing graph: brock200-3.txt
+Start time: 2026-11-07 18:34:20
+================== lb: 15 ub: 39 ================== at time: 
+[struction:start] n=200 m=12048 clique_reduced=0 lb=15 ub=39
+Start time: 2026-11-07 18:34:20
+[struction:end] n=1373 m=75291 clique_reduced=1 time_s=0.353
+================== lb: 15 ub: 39 ================== at time: 355ms
+================== lb: 15 ub: 32 ================== at time: 360ms
+[struction:start] n=1373 m=75291 clique_reduced=1 lb=15 ub=32
+Start time: 2026-11-07 18:34:20
+[struction:end] n=15436 m=499942 clique_reduced=2 time_s=40.647
+================== lb: 15 ub: 32 ================== at time: 41s 7ms
+[struction:start] n=15436 m=499942 clique_reduced=2 lb=15 ub=32
+Start time: 2026-11-07 18:35:01
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-11-07 18:59:20

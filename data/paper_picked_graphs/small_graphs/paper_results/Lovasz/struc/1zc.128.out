@@ -1,0 +1,28 @@
+******************** Computing graph: 1zc.128.txt
+Start time: 2026-11-13 06:23:08
+================== lb: 18 ub: 20 ================== at time: 168ms
+[struction:start] n=128 m=7008 clique_reduced=0 lb=18 ub=20
+Start time: 2026-11-13 06:23:08
+Start time: 2026-11-13 06:23:08
+Start time: 2026-11-13 06:23:08
+[struction:end] n=112 m=5236 clique_reduced=2 time_s=0.017
+================== lb: 18 ub: 20 ================== at time: 346ms
+[struction:start] n=112 m=5236 clique_reduced=2 lb=18 ub=20
+Start time: 2026-11-13 06:23:08
+[struction:end] n=156 m=8540 clique_reduced=3 time_s=0.007
+================== lb: 18 ub: 20 ================== at time: 461ms
+[struction:start] n=156 m=8540 clique_reduced=3 lb=18 ub=20
+Start time: 2026-11-13 06:23:11
+[struction:end] n=200 m=13486 clique_reduced=4 time_s=0.023
+================== lb: 18 ub: 20 ================== at time: 3s 412ms
+[struction:start] n=200 m=13486 clique_reduced=4 lb=18 ub=20
+Start time: 2026-11-13 06:23:26
+[struction:end] n=288 m=24016 clique_reduced=5 time_s=0.053
+================== lb: 18 ub: 20 ================== at time: 18s 219ms
+[struction:start] n=288 m=24016 clique_reduced=5 lb=18 ub=20
+Start time: 2026-11-13 06:29:07
+[struction:end] n=376 m=38948 clique_reduced=6 time_s=0.193
+================== lb: 18 ub: 20 ================== at time: 5m 59s 432ms
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-11-13 06:48:08

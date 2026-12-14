@@ -1,0 +1,16 @@
+******************** Computing graph: san400-0-5-1.txt
+Start time: 2026-11-08 19:51:42
+================== lb: 13 ub: 400 ================== at time: 
+[struction:start] n=400 m=39900 clique_reduced=0 lb=13 ub=400
+Start time: 2026-11-08 19:51:42
+[struction:end] n=9574 m=598479 clique_reduced=1 time_s=3.199
+================== lb: 13 ub: 400 ================== at time: 3s 199ms
+[struction:start] n=9574 m=598479 clique_reduced=1 lb=13 ub=400
+Start time: 2026-11-08 19:51:46
+[struction:end] n=71884 m=2476797 clique_reduced=2 time_s=257.688
+================== lb: 13 ub: 400 ================== at time: 4m 20s 887ms
+[struction:start] n=71884 m=2476797 clique_reduced=2 lb=13 ub=400
+Start time: 2026-11-08 19:56:03
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-11-08 20:16:42

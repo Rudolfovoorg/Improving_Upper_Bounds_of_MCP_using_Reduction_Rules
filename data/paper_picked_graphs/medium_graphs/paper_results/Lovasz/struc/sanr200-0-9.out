@@ -1,0 +1,24 @@
+******************** Computing graph: sanr200-0-9.txt
+Start time: 2026-11-14 08:47:45
+================== lb: 42 ub: 49 ================== at time: 863ms
+[struction:start] n=200 m=17863 clique_reduced=0 lb=42 ub=49
+Start time: 2026-11-14 08:47:46
+[struction:end] n=231 m=22396 clique_reduced=1 time_s=0.032
+================== lb: 42 ub: 49 ================== at time: 1s 748ms
+[struction:start] n=231 m=22396 clique_reduced=1 lb=42 ub=49
+Start time: 2026-11-14 08:47:52
+[struction:end] n=267 m=28003 clique_reduced=2 time_s=0.054
+================== lb: 42 ub: 49 ================== at time: 7s 61ms
+================== lb: 42 ub: 48 ================== at time: 35s 132ms
+[struction:start] n=267 m=28003 clique_reduced=2 lb=42 ub=48
+Start time: 2026-11-14 08:48:20
+[struction:end] n=307 m=35288 clique_reduced=3 time_s=0.098
+================== lb: 42 ub: 48 ================== at time: 35s 231ms
+[struction:start] n=307 m=35288 clique_reduced=3 lb=42 ub=48
+Start time: 2026-11-14 08:49:59
+[struction:end] n=385 m=51238 clique_reduced=4 time_s=0.18
+================== lb: 42 ub: 48 ================== at time: 2m 14s 689ms
+[struction:start] n=385 m=51238 clique_reduced=4 lb=42 ub=48
+Start time: 2026-11-14 09:02:37
+[struction:end] n=568 m=90654 clique_reduced=5 time_s=0.419
+================== lb: 42 ub: 48 ================== at time: 14m 52s 316ms

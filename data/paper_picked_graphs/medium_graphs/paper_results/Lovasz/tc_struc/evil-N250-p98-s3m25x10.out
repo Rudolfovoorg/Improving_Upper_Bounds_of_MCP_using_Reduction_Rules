@@ -1,30 +1,30 @@
 ******************** Computing graph: evil-N250-p98-s3m25x10.txt
-Start time: 2026-05-31 18:20:29
-================== lb: 40 ub: 50 ================== at time: 934ms
+Start time: 2026-11-14 18:36:25
+================== lb: 40 ub: 50 ================== at time: 928ms
 [struction:start] n=250 m=29075 clique_reduced=0 lb=40 ub=50
-Start time: 2026-05-31 18:20:30
+Start time: 2026-11-14 18:36:26
 [struction:end] n=250 m=29075 clique_reduced=0 time_s=0.033
 
-================== lb: 40 ub: 50 ================== at time: 967ms
-Start time: 2026-05-31 18:20:30
+================== lb: 40 ub: 50 ================== at time: 962ms
+Start time: 2026-11-14 18:36:26
 Vertex queue/removed:   0/250 - Edge queue/removed:     0/29075
-Execute time: : 35s 109ms
+Execute time: : 35s 92ms
 [truss] d=0 n=0 m=0
 
-================== lb: 40 ub: 49 ================== at time: 36s 77ms
-Start time: 2026-05-31 18:21:05
+================== lb: 40 ub: 49 ================== at time: 36s 54ms
+Start time: 2026-11-14 18:37:01
 Vertex queue/removed:   0/250 - Edge queue/removed:     0/29075
-Execute time: : 35s 141ms
+Execute time: : 35s 147ms
 [truss] d=0 n=0 m=0
 
-================== lb: 40 ub: 48 ================== at time: 1m 11s 218ms
-Start time: 2026-05-31 18:21:40
+================== lb: 40 ub: 48 ================== at time: 1m 11s 202ms
+Start time: 2026-11-14 18:37:36
 Vertex queue/removed:   0/250 - Edge queue/removed:     0/29075
-Execute time: : 23m 41s 895ms
+Execute time: : 23m 37s 889ms
 [truss] d=0 n=0 m=0
 
-================== lb: 40 ub: 47 ================== at time: 24m 53s 115ms
-Start time: 2026-05-31 18:45:22
+================== lb: 40 ub: 47 ================== at time: 24m 49s 92ms
+Start time: 2026-11-14 19:01:14
 
 [timeout] Terminated because time limit of 1500s was exceeded.
-Timestamp: 2026-05-31 18:45:29
+Timestamp: 2026-11-14 19:01:25

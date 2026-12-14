@@ -1,0 +1,17 @@
+******************** Computing graph: keller4.txt
+Start time: 2026-11-18 19:03:03
+Related algorithm: SEA
+================== lb: 11 ub: 24 ================== at time: 0ms
+================== lb: 11 ub: 22 ================== at time: 32ms
+================== lb: 11 ub: 21 ================== at time: 175ms
+================== lb: 11 ub: 20 ================== at time: 214ms
+================== lb: 11 ub: 19 ================== at time: 659ms
+================== lb: 11 ub: 18 ================== at time: 767ms
+================== lb: 11 ub: 17 ================== at time: 944ms
+================== lb: 11 ub: 16 ================== at time: 1022ms
+Final lower bound: 11
+Final upper bound: 16
+Status: completed
+Upper-bound calls: 6682
+Vertex eliminations: 77
+Execute time: : 1s 22ms

@@ -1,0 +1,12 @@
+******************** Computing graph: 1tc.8.txt
+Start time: 2026-11-18 19:02:46
+Related algorithm: SEA
+================== lb: 4 ub: 8 ================== at time: 0ms
+================== lb: 4 ub: 7 ================== at time: 0ms
+================== lb: 4 ub: 6 ================== at time: 0ms
+Final lower bound: 4
+Final upper bound: 6
+Status: completed
+Upper-bound calls: 18
+Vertex eliminations: 2
+Execute time: : 

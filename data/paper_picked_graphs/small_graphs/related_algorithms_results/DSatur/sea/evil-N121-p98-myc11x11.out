@@ -1,0 +1,15 @@
+******************** Computing graph: evil-N121-p98-myc11x11.txt
+Start time: 2026-11-18 19:03:00
+Related algorithm: SEA
+================== lb: 22 ub: 40 ================== at time: 0ms
+================== lb: 22 ub: 39 ================== at time: 55ms
+================== lb: 22 ub: 38 ================== at time: 195ms
+================== lb: 22 ub: 37 ================== at time: 280ms
+================== lb: 22 ub: 36 ================== at time: 301ms
+================== lb: 22 ub: 35 ================== at time: 378ms
+Final lower bound: 22
+Final upper bound: 35
+Status: completed
+Upper-bound calls: 1770
+Vertex eliminations: 16
+Execute time: : 378ms

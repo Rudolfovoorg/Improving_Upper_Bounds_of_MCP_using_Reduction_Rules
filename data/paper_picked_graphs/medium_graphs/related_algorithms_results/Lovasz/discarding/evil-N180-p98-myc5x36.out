@@ -1,0 +1,12 @@
+******************** Computing graph: evil-N180-p98-myc5x36.txt
+Start time: 2026-11-17 20:42:11
+Related algorithm: DISCARDING
+================== lb: 72 ub: 77 ================== at time: 141ms
+================== lb: 72 ub: 76 ================== at time: 42909ms
+================== lb: 72 ub: 74 ================== at time: 75091ms
+Final lower bound: 72
+Final upper bound: 74
+Status: completed
+Upper-bound calls: 681
+Vertex eliminations: 180
+Execute time: : 1m 15s 91ms

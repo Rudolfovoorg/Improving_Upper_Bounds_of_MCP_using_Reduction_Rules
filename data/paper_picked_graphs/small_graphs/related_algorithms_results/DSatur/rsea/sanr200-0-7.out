@@ -1,0 +1,28 @@
+******************** Computing graph: sanr200-0-7.txt
+Start time: 2026-11-18 19:05:28
+Related algorithm: R-SEA
+================== lb: 18 ub: 47 ================== at time: 0ms
+[related:phase] save closed neighborhoods until the residual graph is a clique
+================== lb: 18 ub: 40 ================== at time: 66ms
+================== lb: 18 ub: 39 ================== at time: 192ms
+================== lb: 18 ub: 38 ================== at time: 473ms
+================== lb: 18 ub: 37 ================== at time: 887ms
+================== lb: 18 ub: 36 ================== at time: 1286ms
+================== lb: 18 ub: 35 ================== at time: 1615ms
+================== lb: 18 ub: 34 ================== at time: 1696ms
+================== lb: 18 ub: 33 ================== at time: 1973ms
+================== lb: 18 ub: 32 ================== at time: 2192ms
+[related:phase] apply SEA to saved subgraphs in nonincreasing bound order
+================== lb: 18 ub: 31 ================== at time: 7969ms
+================== lb: 18 ub: 30 ================== at time: 13830ms
+================== lb: 18 ub: 29 ================== at time: 20640ms
+================== lb: 18 ub: 28 ================== at time: 24099ms
+================== lb: 18 ub: 27 ================== at time: 27345ms
+================== lb: 18 ub: 26 ================== at time: 30079ms
+================== lb: 18 ub: 25 ================== at time: 32814ms
+Final lower bound: 18
+Final upper bound: 25
+Status: completed
+Upper-bound calls: 236963
+Vertex eliminations: 3810
+Execute time: : 32s 933ms

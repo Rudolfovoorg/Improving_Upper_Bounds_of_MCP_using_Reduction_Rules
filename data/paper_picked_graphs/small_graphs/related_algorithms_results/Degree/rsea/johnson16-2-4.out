@@ -1,0 +1,35 @@
+******************** Computing graph: johnson16-2-4.txt
+Start time: 2026-11-18 19:02:53
+Related algorithm: R-SEA
+================== lb: 8 ub: 92 ================== at time: 0ms
+[related:phase] save closed neighborhoods until the residual graph is a clique
+================== lb: 8 ub: 79 ================== at time: 0ms
+[related:phase] apply SEA to saved subgraphs in nonincreasing bound order
+================== lb: 8 ub: 78 ================== at time: 11ms
+================== lb: 8 ub: 77 ================== at time: 14ms
+================== lb: 8 ub: 76 ================== at time: 16ms
+================== lb: 8 ub: 75 ================== at time: 19ms
+================== lb: 8 ub: 74 ================== at time: 22ms
+================== lb: 8 ub: 73 ================== at time: 27ms
+================== lb: 8 ub: 72 ================== at time: 34ms
+================== lb: 8 ub: 71 ================== at time: 36ms
+================== lb: 8 ub: 70 ================== at time: 39ms
+================== lb: 8 ub: 69 ================== at time: 41ms
+================== lb: 8 ub: 68 ================== at time: 43ms
+================== lb: 8 ub: 67 ================== at time: 49ms
+================== lb: 8 ub: 66 ================== at time: 53ms
+================== lb: 8 ub: 65 ================== at time: 55ms
+================== lb: 8 ub: 64 ================== at time: 56ms
+================== lb: 8 ub: 63 ================== at time: 58ms
+================== lb: 8 ub: 62 ================== at time: 63ms
+================== lb: 8 ub: 61 ================== at time: 66ms
+================== lb: 8 ub: 60 ================== at time: 68ms
+================== lb: 8 ub: 59 ================== at time: 69ms
+================== lb: 8 ub: 58 ================== at time: 71ms
+================== lb: 8 ub: 57 ================== at time: 73ms
+Final lower bound: 8
+Final upper bound: 57
+Status: completed
+Upper-bound calls: 44826
+Vertex eliminations: 858
+Execute time: : 75ms

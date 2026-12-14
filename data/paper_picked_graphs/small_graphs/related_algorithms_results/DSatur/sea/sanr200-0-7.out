@@ -1,0 +1,19 @@
+******************** Computing graph: sanr200-0-7.txt
+Start time: 2026-11-18 19:03:12
+Related algorithm: SEA
+================== lb: 18 ub: 47 ================== at time: 0ms
+================== lb: 18 ub: 40 ================== at time: 67ms
+================== lb: 18 ub: 39 ================== at time: 193ms
+================== lb: 18 ub: 38 ================== at time: 475ms
+================== lb: 18 ub: 37 ================== at time: 888ms
+================== lb: 18 ub: 36 ================== at time: 1287ms
+================== lb: 18 ub: 35 ================== at time: 1615ms
+================== lb: 18 ub: 34 ================== at time: 1697ms
+================== lb: 18 ub: 33 ================== at time: 1975ms
+================== lb: 18 ub: 32 ================== at time: 2195ms
+Final lower bound: 18
+Final upper bound: 32
+Status: completed
+Upper-bound calls: 7726
+Vertex eliminations: 68
+Execute time: : 2s 195ms

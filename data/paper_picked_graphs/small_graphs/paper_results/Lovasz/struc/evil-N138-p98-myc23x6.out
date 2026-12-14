@@ -1,0 +1,24 @@
+******************** Computing graph: evil-N138-p98-myc23x6.txt
+Start time: 2026-11-13 06:48:08
+================== lb: 12 ub: 15 ================== at time: 233ms
+[struction:start] n=138 m=8211 clique_reduced=0 lb=12 ub=15
+Start time: 2026-11-13 06:48:09
+[struction:end] n=146 m=9018 clique_reduced=1 time_s=0.008
+================== lb: 12 ub: 15 ================== at time: 464ms
+================== lb: 12 ub: 14 ================== at time: 832ms
+[struction:start] n=146 m=9018 clique_reduced=1 lb=12 ub=14
+Start time: 2026-11-13 06:48:09
+Start time: 2026-11-13 06:48:09
+Start time: 2026-11-13 06:48:09
+Start time: 2026-11-13 06:48:09
+Start time: 2026-11-13 06:48:09
+Start time: 2026-11-13 06:48:09
+Start time: 2026-11-13 06:48:09
+Start time: 2026-11-13 06:48:09
+Start time: 2026-11-13 06:48:09
+Start time: 2026-11-13 06:48:09
+[struction:end] n=31 m=0 clique_reduced=11 time_s=0.027
+================== lb: 12 ub: 14 ================== at time: 859ms
+Clique number: 12
+Clique vertices (starting with 1): [13, 6, 3, 51, 17, 99, 22, 114, 53, 84, 123, 28]
+Execute time: : 859ms

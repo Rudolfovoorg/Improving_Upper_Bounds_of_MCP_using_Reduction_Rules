@@ -1,0 +1,21 @@
+******************** Computing graph: sanr200-0-7.txt
+Start time: 2026-11-17 19:32:17
+Related algorithm: DISCARDING
+================== lb: 18 ub: 162 ================== at time: 0ms
+================== lb: 18 ub: 130 ================== at time: 0ms
+================== lb: 18 ub: 129 ================== at time: 1ms
+================== lb: 18 ub: 128 ================== at time: 2ms
+================== lb: 18 ub: 127 ================== at time: 3ms
+================== lb: 18 ub: 126 ================== at time: 4ms
+================== lb: 18 ub: 124 ================== at time: 4ms
+================== lb: 18 ub: 123 ================== at time: 5ms
+================== lb: 18 ub: 121 ================== at time: 6ms
+================== lb: 18 ub: 120 ================== at time: 6ms
+================== lb: 18 ub: 113 ================== at time: 7ms
+================== lb: 18 ub: 100 ================== at time: 7ms
+Final lower bound: 18
+Final upper bound: 100
+Status: completed
+Upper-bound calls: 1761
+Vertex eliminations: 200
+Execute time: : 7ms

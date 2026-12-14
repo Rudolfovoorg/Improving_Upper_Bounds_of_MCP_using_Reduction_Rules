@@ -1,0 +1,13 @@
+******************** Computing graph: keller4.txt
+Start time: 2026-11-17 19:32:16
+Related algorithm: DISCARDING
+================== lb: 11 ub: 125 ================== at time: 0ms
+================== lb: 11 ub: 92 ================== at time: 0ms
+================== lb: 11 ub: 84 ================== at time: 1ms
+================== lb: 11 ub: 76 ================== at time: 1ms
+Final lower bound: 11
+Final upper bound: 76
+Status: completed
+Upper-bound calls: 345
+Vertex eliminations: 171
+Execute time: : 1ms

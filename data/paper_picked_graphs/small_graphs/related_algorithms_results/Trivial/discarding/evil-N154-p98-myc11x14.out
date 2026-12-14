@@ -1,0 +1,15 @@
+******************** Computing graph: evil-N154-p98-myc11x14.txt
+Start time: 2026-11-17 19:32:15
+Related algorithm: DISCARDING
+================== lb: 28 ub: 154 ================== at time: 0ms
+================== lb: 28 ub: 149 ================== at time: 0ms
+================== lb: 28 ub: 148 ================== at time: 0ms
+================== lb: 28 ub: 147 ================== at time: 0ms
+================== lb: 28 ub: 143 ================== at time: 0ms
+================== lb: 28 ub: 139 ================== at time: 0ms
+Final lower bound: 28
+Final upper bound: 139
+Status: completed
+Upper-bound calls: 657
+Vertex eliminations: 154
+Execute time: : 

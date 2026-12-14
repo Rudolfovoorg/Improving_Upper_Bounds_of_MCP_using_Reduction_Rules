@@ -1,0 +1,32 @@
+******************** Computing graph: c-fat200-5.txt
+Start time: 2026-11-18 19:02:54
+Related algorithm: R-SEA
+================== lb: 58 ub: 87 ================== at time: 0ms
+[related:phase] save closed neighborhoods until the residual graph is a clique
+================== lb: 58 ub: 76 ================== at time: 0ms
+================== lb: 58 ub: 75 ================== at time: 13ms
+================== lb: 58 ub: 74 ================== at time: 14ms
+[related:phase] apply SEA to saved subgraphs in nonincreasing bound order
+================== lb: 58 ub: 73 ================== at time: 16ms
+================== lb: 58 ub: 72 ================== at time: 19ms
+================== lb: 58 ub: 71 ================== at time: 22ms
+================== lb: 58 ub: 70 ================== at time: 24ms
+================== lb: 58 ub: 69 ================== at time: 27ms
+================== lb: 58 ub: 68 ================== at time: 29ms
+================== lb: 58 ub: 67 ================== at time: 29ms
+================== lb: 58 ub: 66 ================== at time: 31ms
+================== lb: 58 ub: 65 ================== at time: 33ms
+================== lb: 58 ub: 64 ================== at time: 35ms
+================== lb: 58 ub: 63 ================== at time: 37ms
+================== lb: 58 ub: 62 ================== at time: 39ms
+================== lb: 58 ub: 61 ================== at time: 41ms
+================== lb: 58 ub: 60 ================== at time: 41ms
+================== lb: 58 ub: 59 ================== at time: 42ms
+================== lb: 58 ub: 58 ================== at time: 44ms
+Final lower bound: 58
+Final upper bound: 58
+Status: optimal
+Clique number: 58
+Upper-bound calls: 20611
+Vertex eliminations: 486
+Execute time: : 44ms

@@ -1,0 +1,38 @@
+******************** Computing graph: evil-N150-p98-s3m25x6.txt
+Start time: 2026-11-13 21:29:34
+================== lb: 24 ub: 30 ================== at time: 182ms
+[struction:start] n=150 m=10073 clique_reduced=0 lb=24 ub=30
+Start time: 2026-11-13 21:29:35
+[struction:end] n=173 m=12759 clique_reduced=1 time_s=0.012
+================== lb: 24 ub: 30 ================== at time: 366ms
+================== lb: 24 ub: 29 ================== at time: 1s 217ms
+[struction:start] n=173 m=12759 clique_reduced=1 lb=24 ub=29
+Start time: 2026-11-13 21:29:35
+[struction:end] n=196 m=15917 clique_reduced=2 time_s=0.019
+================== lb: 24 ub: 29 ================== at time: 1s 236ms
+================== lb: 24 ub: 28 ================== at time: 3s 434ms
+[struction:start] n=196 m=15917 clique_reduced=2 lb=24 ub=28
+Start time: 2026-11-13 21:29:38
+[struction:end] n=219 m=19644 clique_reduced=3 time_s=0.028
+================== lb: 24 ub: 28 ================== at time: 3s 463ms
+================== lb: 24 ub: 27 ================== at time: 7s 838ms
+[struction:start] n=219 m=19644 clique_reduced=3 lb=24 ub=27
+Start time: 2026-11-13 21:29:42
+[struction:end] n=252 m=25165 clique_reduced=4 time_s=0.041
+================== lb: 24 ub: 27 ================== at time: 7s 879ms
+================== lb: 24 ub: 26 ================== at time: 24s 682ms
+[struction:start] n=252 m=25165 clique_reduced=4 lb=24 ub=26
+Start time: 2026-11-13 21:29:59
+[struction:end] n=289 m=30620 clique_reduced=5 time_s=0.062
+================== lb: 24 ub: 26 ================== at time: 24s 744ms
+[struction:start] n=289 m=30620 clique_reduced=5 lb=24 ub=26
+Start time: 2026-11-13 21:31:15
+[struction:end] n=322 m=37488 clique_reduced=6 time_s=0.101
+================== lb: 24 ub: 26 ================== at time: 1m 40s 991ms
+[struction:start] n=322 m=37488 clique_reduced=6 lb=24 ub=26
+Start time: 2026-11-13 21:33:55
+[struction:end] n=385 m=45695 clique_reduced=7 time_s=0.143
+================== lb: 24 ub: 26 ================== at time: 4m 20s 503ms
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-11-13 21:54:34

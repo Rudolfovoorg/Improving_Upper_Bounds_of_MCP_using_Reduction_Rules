@@ -1,0 +1,11 @@
+******************** Computing graph: evil-N150-p98-myc5x30.txt
+Start time: 2026-11-17 19:43:17
+Related algorithm: DISCARDING
+================== lb: 60 ub: 65 ================== at time: 91ms
+================== lb: 60 ub: 63 ================== at time: 26977ms
+Final lower bound: 60
+Final upper bound: 63
+Status: completed
+Upper-bound calls: 410
+Vertex eliminations: 150
+Execute time: : 26s 977ms

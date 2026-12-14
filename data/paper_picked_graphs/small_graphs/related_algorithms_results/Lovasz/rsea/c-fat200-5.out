@@ -1,0 +1,13 @@
+******************** Computing graph: c-fat200-5.txt
+Start time: 2026-11-18 22:09:45
+Related algorithm: R-SEA
+================== lb: 58 ub: 60 ================== at time: 17015ms
+[related:phase] save closed neighborhoods until the residual graph is a clique
+================== lb: 58 ub: 58 ================== at time: 28217ms
+Final lower bound: 58
+Final upper bound: 58
+Status: optimal
+Clique number: 58
+Upper-bound calls: 201
+Vertex eliminations: 0
+Execute time: : 28s 217ms

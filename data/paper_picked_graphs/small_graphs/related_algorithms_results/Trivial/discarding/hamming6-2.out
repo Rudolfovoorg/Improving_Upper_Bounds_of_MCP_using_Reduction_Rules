@@ -1,0 +1,11 @@
+******************** Computing graph: hamming6-2.txt
+Start time: 2026-11-17 19:32:13
+Related algorithm: DISCARDING
+================== lb: 32 ub: 64 ================== at time: 0ms
+================== lb: 32 ub: 58 ================== at time: 0ms
+Final lower bound: 32
+Final upper bound: 58
+Status: completed
+Upper-bound calls: 65
+Vertex eliminations: 64
+Execute time: : 

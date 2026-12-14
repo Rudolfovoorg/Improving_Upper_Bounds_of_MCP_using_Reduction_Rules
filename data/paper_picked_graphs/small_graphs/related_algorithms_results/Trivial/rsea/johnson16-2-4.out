@@ -1,0 +1,37 @@
+******************** Computing graph: johnson16-2-4.txt
+Start time: 2026-11-18 19:02:49
+Related algorithm: R-SEA
+================== lb: 8 ub: 120 ================== at time: 0ms
+[related:phase] save closed neighborhoods until the residual graph is a clique
+================== lb: 8 ub: 92 ================== at time: 0ms
+[related:phase] apply SEA to saved subgraphs in nonincreasing bound order
+================== lb: 8 ub: 91 ================== at time: 0ms
+================== lb: 8 ub: 90 ================== at time: 0ms
+================== lb: 8 ub: 89 ================== at time: 0ms
+================== lb: 8 ub: 88 ================== at time: 0ms
+================== lb: 8 ub: 87 ================== at time: 0ms
+================== lb: 8 ub: 86 ================== at time: 1ms
+================== lb: 8 ub: 85 ================== at time: 1ms
+================== lb: 8 ub: 84 ================== at time: 1ms
+================== lb: 8 ub: 83 ================== at time: 1ms
+================== lb: 8 ub: 82 ================== at time: 1ms
+================== lb: 8 ub: 81 ================== at time: 1ms
+================== lb: 8 ub: 80 ================== at time: 1ms
+================== lb: 8 ub: 79 ================== at time: 1ms
+================== lb: 8 ub: 78 ================== at time: 1ms
+================== lb: 8 ub: 77 ================== at time: 1ms
+================== lb: 8 ub: 76 ================== at time: 1ms
+================== lb: 8 ub: 75 ================== at time: 1ms
+================== lb: 8 ub: 74 ================== at time: 1ms
+================== lb: 8 ub: 73 ================== at time: 2ms
+================== lb: 8 ub: 72 ================== at time: 2ms
+================== lb: 8 ub: 71 ================== at time: 2ms
+================== lb: 8 ub: 70 ================== at time: 2ms
+================== lb: 8 ub: 69 ================== at time: 2ms
+================== lb: 8 ub: 68 ================== at time: 2ms
+Final lower bound: 8
+Final upper bound: 68
+Status: completed
+Upper-bound calls: 41036
+Vertex eliminations: 766
+Execute time: : 2ms

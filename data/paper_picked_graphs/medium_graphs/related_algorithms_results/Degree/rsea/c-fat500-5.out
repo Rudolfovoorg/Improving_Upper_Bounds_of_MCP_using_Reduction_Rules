@@ -1,0 +1,34 @@
+******************** Computing graph: c-fat500-5.txt
+Start time: 2026-11-19 01:04:03
+Related algorithm: R-SEA
+================== lb: 64 ub: 96 ================== at time: 0ms
+[related:phase] save closed neighborhoods until the residual graph is a clique
+================== lb: 64 ub: 84 ================== at time: 2ms
+================== lb: 64 ub: 83 ================== at time: 63ms
+================== lb: 64 ub: 82 ================== at time: 63ms
+================== lb: 64 ub: 81 ================== at time: 63ms
+[related:phase] apply SEA to saved subgraphs in nonincreasing bound order
+================== lb: 64 ub: 80 ================== at time: 68ms
+================== lb: 64 ub: 79 ================== at time: 73ms
+================== lb: 64 ub: 78 ================== at time: 77ms
+================== lb: 64 ub: 77 ================== at time: 81ms
+================== lb: 64 ub: 76 ================== at time: 85ms
+================== lb: 64 ub: 75 ================== at time: 89ms
+================== lb: 64 ub: 74 ================== at time: 92ms
+================== lb: 64 ub: 73 ================== at time: 92ms
+================== lb: 64 ub: 72 ================== at time: 96ms
+================== lb: 64 ub: 71 ================== at time: 99ms
+================== lb: 64 ub: 70 ================== at time: 102ms
+================== lb: 64 ub: 69 ================== at time: 105ms
+================== lb: 64 ub: 68 ================== at time: 108ms
+================== lb: 64 ub: 67 ================== at time: 111ms
+================== lb: 64 ub: 66 ================== at time: 111ms
+================== lb: 64 ub: 65 ================== at time: 114ms
+================== lb: 64 ub: 64 ================== at time: 116ms
+Final lower bound: 64
+Final upper bound: 64
+Status: optimal
+Clique number: 64
+Upper-bound calls: 39487
+Vertex eliminations: 845
+Execute time: : 116ms

@@ -1,0 +1,17 @@
+******************** Computing graph: evil-N125-p98-s3m25x5.txt
+Start time: 2026-11-18 19:02:51
+Related algorithm: SEA
+================== lb: 20 ub: 113 ================== at time: 0ms
+================== lb: 20 ub: 106 ================== at time: 0ms
+================== lb: 20 ub: 105 ================== at time: 1ms
+================== lb: 20 ub: 104 ================== at time: 1ms
+================== lb: 20 ub: 103 ================== at time: 2ms
+================== lb: 20 ub: 102 ================== at time: 2ms
+================== lb: 20 ub: 101 ================== at time: 3ms
+================== lb: 20 ub: 100 ================== at time: 3ms
+Final lower bound: 20
+Final upper bound: 100
+Status: completed
+Upper-bound calls: 1058
+Vertex eliminations: 9
+Execute time: : 3ms

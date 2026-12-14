@@ -1,0 +1,22 @@
+******************** Computing graph: c-fat500-2.txt
+Start time: 2026-11-18 19:02:54
+Related algorithm: R-SEA
+================== lb: 26 ub: 39 ================== at time: 0ms
+[related:phase] save closed neighborhoods until the residual graph is a clique
+================== lb: 26 ub: 34 ================== at time: 0ms
+================== lb: 26 ub: 33 ================== at time: 12ms
+================== lb: 26 ub: 32 ================== at time: 12ms
+================== lb: 26 ub: 31 ================== at time: 12ms
+[related:phase] apply SEA to saved subgraphs in nonincreasing bound order
+================== lb: 26 ub: 30 ================== at time: 13ms
+================== lb: 26 ub: 29 ================== at time: 13ms
+================== lb: 26 ub: 28 ================== at time: 13ms
+================== lb: 26 ub: 27 ================== at time: 14ms
+================== lb: 26 ub: 26 ================== at time: 14ms
+Final lower bound: 26
+Final upper bound: 26
+Status: optimal
+Clique number: 26
+Upper-bound calls: 10217
+Vertex eliminations: 519
+Execute time: : 14ms

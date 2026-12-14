@@ -1,0 +1,12 @@
+******************** Computing graph: p-hat300-1.txt
+Start time: 2026-11-18 19:48:20
+Related algorithm: SEA
+================== lb: 8 ub: 10 ================== at time: 74253ms
+================== lb: 8 ub: 8 ================== at time: 125143ms
+Final lower bound: 8
+Final upper bound: 8
+Status: optimal
+Clique number: 8
+Upper-bound calls: 301
+Vertex eliminations: 0
+Execute time: : 2m 5s 143ms

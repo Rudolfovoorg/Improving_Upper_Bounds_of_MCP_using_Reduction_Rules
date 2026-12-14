@@ -49,6 +49,8 @@ struct Parameters {
 
 // Truss-core based upper-bound improvement without struction.
 std::vector<int> clique_UB_tc(Graph& graph, Parameters& params);
+// Struction-only upper-bound improvement with clique lifting.
+std::vector<int> clique_UB_struc(Graph& graph, Parameters& params);
 // Truss-core based upper-bound improvement with struction and clique lifting.
 std::vector<int> clique_UB_tc_struc(Graph& graph, Parameters& params);
 

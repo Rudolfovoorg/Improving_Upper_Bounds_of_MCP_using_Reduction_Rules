@@ -1,0 +1,17 @@
+******************** Computing graph: gen200-p0-9-55.txt
+Start time: 2026-11-17 20:35:43
+Related algorithm: DISCARDING
+================== lb: 55 ub: 200 ================== at time: 0ms
+================== lb: 55 ub: 191 ================== at time: 0ms
+================== lb: 55 ub: 190 ================== at time: 0ms
+================== lb: 55 ub: 189 ================== at time: 0ms
+================== lb: 55 ub: 188 ================== at time: 0ms
+================== lb: 55 ub: 186 ================== at time: 0ms
+================== lb: 55 ub: 176 ================== at time: 0ms
+================== lb: 55 ub: 167 ================== at time: 0ms
+Final lower bound: 55
+Final upper bound: 167
+Status: completed
+Upper-bound calls: 1167
+Vertex eliminations: 200
+Execute time: : 

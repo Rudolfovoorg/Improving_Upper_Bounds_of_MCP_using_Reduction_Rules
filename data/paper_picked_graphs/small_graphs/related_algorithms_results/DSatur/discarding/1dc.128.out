@@ -1,0 +1,11 @@
+******************** Computing graph: 1dc.128.txt
+Start time: 2026-11-17 19:32:18
+Related algorithm: DISCARDING
+================== lb: 16 ub: 21 ================== at time: 0ms
+================== lb: 16 ub: 18 ================== at time: 90ms
+Final lower bound: 16
+Final upper bound: 18
+Status: completed
+Upper-bound calls: 630
+Vertex eliminations: 128
+Execute time: : 90ms

@@ -1,50 +1,50 @@
 ******************** Computing graph: evil-N187-p98-myc11x17.txt
-Start time: 2026-05-31 15:03:05
-================== lb: 34 ub: 40 ================== at time: 206ms
+Start time: 2026-11-14 15:19:06
+================== lb: 34 ub: 40 ================== at time: 205ms
 [struction:start] n=187 m=16490 clique_reduced=0 lb=34 ub=40
-Start time: 2026-05-31 15:03:06
-Start time: 2026-05-31 15:03:06
-Start time: 2026-05-31 15:03:06
-Start time: 2026-05-31 15:03:06
-Start time: 2026-05-31 15:03:06
-Start time: 2026-05-31 15:03:06
-Start time: 2026-05-31 15:03:06
-Start time: 2026-05-31 15:03:06
-Start time: 2026-05-31 15:03:06
-Start time: 2026-05-31 15:03:06
-Start time: 2026-05-31 15:03:06
-Start time: 2026-05-31 15:03:06
-Start time: 2026-05-31 15:03:06
-Start time: 2026-05-31 15:03:06
-Start time: 2026-05-31 15:03:06
-[struction:end] n=200 m=16287 clique_reduced=14 time_s=0.225
+Start time: 2026-11-14 15:19:06
+Start time: 2026-11-14 15:19:06
+Start time: 2026-11-14 15:19:06
+Start time: 2026-11-14 15:19:06
+Start time: 2026-11-14 15:19:06
+Start time: 2026-11-14 15:19:06
+Start time: 2026-11-14 15:19:06
+Start time: 2026-11-14 15:19:06
+Start time: 2026-11-14 15:19:06
+Start time: 2026-11-14 15:19:06
+Start time: 2026-11-14 15:19:06
+Start time: 2026-11-14 15:19:06
+Start time: 2026-11-14 15:19:06
+Start time: 2026-11-14 15:19:06
+Start time: 2026-11-14 15:19:06
+[struction:end] n=200 m=16287 clique_reduced=14 time_s=0.226
 
-================== lb: 34 ub: 40 ================== at time: 431ms
-Start time: 2026-05-31 15:03:06
+================== lb: 34 ub: 40 ================== at time: 432ms
+Start time: 2026-11-14 15:19:06
 Vertex queue/removed:   0/200 - Edge queue/removed:     0/16287
-Execute time: : 9s 853ms
+Execute time: : 9s 849ms
 [truss] d=0 n=0 m=0
 
-================== lb: 34 ub: 39 ================== at time: 10s 284ms
-Start time: 2026-05-31 15:03:16
+================== lb: 34 ub: 39 ================== at time: 10s 281ms
+Start time: 2026-11-14 15:19:16
 Vertex queue/removed:   0/200 - Edge queue/removed:     0/16287
-Execute time: : 9s 855ms
+Execute time: : 9s 848ms
 [truss] d=0 n=0 m=0
 
-================== lb: 34 ub: 38 ================== at time: 20s 139ms
-Start time: 2026-05-31 15:03:25
+================== lb: 34 ub: 38 ================== at time: 20s 129ms
+Start time: 2026-11-14 15:19:26
 Vertex queue/removed:   0/200 - Edge queue/removed:     0/16287
-Execute time: : 9s 846ms
+Execute time: : 9s 832ms
 [truss] d=0 n=0 m=0
 
-================== lb: 34 ub: 37 ================== at time: 29s 985ms
-Start time: 2026-05-31 15:03:35
+================== lb: 34 ub: 37 ================== at time: 29s 962ms
+Start time: 2026-11-14 15:19:36
 Vertex queue/removed:   0/200 - Edge queue/removed:     0/16287
-Execute time: : 19s 3ms
+Execute time: : 18s 947ms
 [truss] d=0 n=0 m=0
 
-================== lb: 34 ub: 36 ================== at time: 48s 989ms
-Start time: 2026-05-31 15:03:54
+================== lb: 34 ub: 36 ================== at time: 48s 909ms
+Start time: 2026-11-14 15:19:55
 
 [timeout] Terminated because time limit of 1500s was exceeded.
-Timestamp: 2026-05-31 15:28:05
+Timestamp: 2026-11-14 15:44:06

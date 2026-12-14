@@ -1,0 +1,21 @@
+******************** Computing graph: 1zc.128.txt
+Start time: 2026-11-18 19:02:51
+Related algorithm: SEA
+================== lb: 18 ub: 118 ================== at time: 0ms
+================== lb: 18 ub: 111 ================== at time: 0ms
+================== lb: 18 ub: 110 ================== at time: 1ms
+================== lb: 18 ub: 109 ================== at time: 2ms
+================== lb: 18 ub: 108 ================== at time: 3ms
+================== lb: 18 ub: 107 ================== at time: 3ms
+================== lb: 18 ub: 106 ================== at time: 4ms
+================== lb: 18 ub: 105 ================== at time: 4ms
+================== lb: 18 ub: 104 ================== at time: 5ms
+================== lb: 18 ub: 103 ================== at time: 6ms
+================== lb: 18 ub: 102 ================== at time: 6ms
+================== lb: 18 ub: 101 ================== at time: 7ms
+Final lower bound: 18
+Final upper bound: 101
+Status: completed
+Upper-bound calls: 1359
+Vertex eliminations: 12
+Execute time: : 7ms

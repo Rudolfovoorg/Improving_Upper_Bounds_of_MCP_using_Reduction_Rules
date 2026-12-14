@@ -1,0 +1,30 @@
+******************** Computing graph: brock200-1.txt
+Start time: 2026-11-18 19:06:07
+Related algorithm: R-SEA
+================== lb: 21 ub: 53 ================== at time: 0ms
+[related:phase] save closed neighborhoods until the residual graph is a clique
+================== lb: 21 ub: 46 ================== at time: 77ms
+================== lb: 21 ub: 45 ================== at time: 282ms
+================== lb: 21 ub: 44 ================== at time: 530ms
+================== lb: 21 ub: 43 ================== at time: 1126ms
+================== lb: 21 ub: 42 ================== at time: 1413ms
+================== lb: 21 ub: 41 ================== at time: 1647ms
+================== lb: 21 ub: 40 ================== at time: 2064ms
+================== lb: 21 ub: 39 ================== at time: 2255ms
+================== lb: 21 ub: 38 ================== at time: 2374ms
+================== lb: 21 ub: 37 ================== at time: 2569ms
+[related:phase] apply SEA to saved subgraphs in nonincreasing bound order
+================== lb: 21 ub: 36 ================== at time: 12104ms
+================== lb: 21 ub: 35 ================== at time: 21826ms
+================== lb: 21 ub: 34 ================== at time: 27162ms
+================== lb: 21 ub: 33 ================== at time: 32531ms
+================== lb: 21 ub: 32 ================== at time: 36832ms
+================== lb: 21 ub: 31 ================== at time: 41314ms
+================== lb: 21 ub: 30 ================== at time: 43519ms
+================== lb: 21 ub: 29 ================== at time: 47073ms
+Final lower bound: 21
+Final upper bound: 29
+Status: completed
+Upper-bound calls: 267841
+Vertex eliminations: 3667
+Execute time: : 47s 260ms

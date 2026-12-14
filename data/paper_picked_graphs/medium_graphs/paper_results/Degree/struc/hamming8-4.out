@@ -1,0 +1,16 @@
+******************** Computing graph: hamming8-4.txt
+Start time: 2026-11-09 01:03:16
+================== lb: 16 ub: 164 ================== at time: 
+[struction:start] n=256 m=20864 clique_reduced=0 lb=16 ub=164
+Start time: 2026-11-09 01:03:16
+[struction:end] n=2333 m=192675 clique_reduced=1 time_s=0.743
+================== lb: 16 ub: 164 ================== at time: 743ms
+[struction:start] n=2333 m=192675 clique_reduced=1 lb=16 ub=164
+Start time: 2026-11-09 01:03:17
+[struction:end] n=4410 m=1130500 clique_reduced=2 time_s=256.15
+================== lb: 16 ub: 164 ================== at time: 4m 16s 894ms
+[struction:start] n=4410 m=1130500 clique_reduced=2 lb=16 ub=164
+Start time: 2026-11-09 01:07:33
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-11-09 01:28:16

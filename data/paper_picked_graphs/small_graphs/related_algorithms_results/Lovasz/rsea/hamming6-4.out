@@ -1,0 +1,13 @@
+******************** Computing graph: hamming6-4.txt
+Start time: 2026-11-18 21:32:47
+Related algorithm: R-SEA
+================== lb: 4 ub: 5 ================== at time: 45ms
+[related:phase] save closed neighborhoods until the residual graph is a clique
+================== lb: 4 ub: 4 ================== at time: 130ms
+Final lower bound: 4
+Final upper bound: 4
+Status: optimal
+Clique number: 4
+Upper-bound calls: 65
+Vertex eliminations: 0
+Execute time: : 130ms

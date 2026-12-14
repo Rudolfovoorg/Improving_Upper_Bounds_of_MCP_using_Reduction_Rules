@@ -1,11 +1,11 @@
 ******************** Computing graph: c-fat500-1.txt
-Start time: 2026-06-01 01:24:54
-================== lb: 14 ub: 14 ================== at time: 7s 298ms
+Start time: 2026-11-13 21:59:53
+================== lb: 14 ub: 14 ================== at time: 7s 392ms
 [struction:start] n=500 m=4459 clique_reduced=0 lb=14 ub=14
-Start time: 2026-06-01 01:25:01
+Start time: 2026-11-13 22:00:00
 [struction:end] n=500 m=4459 clique_reduced=0 time_s=0.057
 
-================== lb: 14 ub: 14 ================== at time: 7s 356ms
+================== lb: 14 ub: 14 ================== at time: 7s 450ms
 Clique number: 14
 Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
-Execute time: : 7s 356ms
+Execute time: : 7s 450ms

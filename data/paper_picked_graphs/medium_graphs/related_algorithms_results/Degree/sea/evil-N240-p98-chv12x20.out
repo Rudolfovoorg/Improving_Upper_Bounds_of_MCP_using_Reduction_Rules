@@ -1,0 +1,21 @@
+******************** Computing graph: evil-N240-p98-chv12x20.txt
+Start time: 2026-11-19 01:03:53
+Related algorithm: SEA
+================== lb: 40 ub: 233 ================== at time: 0ms
+================== lb: 40 ub: 227 ================== at time: 1ms
+================== lb: 40 ub: 226 ================== at time: 3ms
+================== lb: 40 ub: 225 ================== at time: 5ms
+================== lb: 40 ub: 224 ================== at time: 6ms
+================== lb: 40 ub: 223 ================== at time: 8ms
+================== lb: 40 ub: 222 ================== at time: 10ms
+================== lb: 40 ub: 221 ================== at time: 11ms
+================== lb: 40 ub: 220 ================== at time: 13ms
+================== lb: 40 ub: 219 ================== at time: 15ms
+================== lb: 40 ub: 218 ================== at time: 18ms
+================== lb: 40 ub: 217 ================== at time: 21ms
+Final lower bound: 40
+Final upper bound: 217
+Status: completed
+Upper-bound calls: 2856
+Vertex eliminations: 12
+Execute time: : 21ms

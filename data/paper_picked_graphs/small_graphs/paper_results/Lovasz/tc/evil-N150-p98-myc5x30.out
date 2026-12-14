@@ -1,28 +1,28 @@
 ******************** Computing graph: evil-N150-p98-myc5x30.txt
-Start time: 2026-05-31 23:55:23
--------------->Current upperbound is: 65 at d: 0 (lowerbound: 60) at time: 91ms
-Start time: 2026-05-31 23:55:23
+Start time: 2026-11-13 04:06:53
+-------------->Current upperbound is: 65 at d: 0 (lowerbound: 60) at time: 90ms
+Start time: 2026-11-13 04:06:53
 Vertex queue/removed:   0/150 - Edge queue/removed:     0/10837
-Execute time: : 3s 207ms
--------------->Current upperbound is: 64 at d: 0 (lowerbound: 60) at time: 3s 299ms
-Start time: 2026-05-31 23:55:26
+Execute time: : 3s 201ms
+-------------->Current upperbound is: 64 at d: 0 (lowerbound: 60) at time: 3s 292ms
+Start time: 2026-11-13 04:06:56
 Vertex queue/removed:   0/150 - Edge queue/removed:     0/10837
-Execute time: : 3s 205ms
--------------->Current upperbound is: 63 at d: 0 (lowerbound: 60) at time: 6s 504ms
-Start time: 2026-05-31 23:55:30
+Execute time: : 3s 203ms
+-------------->Current upperbound is: 63 at d: 0 (lowerbound: 60) at time: 6s 495ms
+Start time: 2026-11-13 04:06:59
 Vertex queue/removed:   0/150 - Edge queue/removed:     0/10837
-Execute time: : 1m 39s 202ms
--------------->Current upperbound is: 62 at d: 0 (lowerbound: 60) at time: 1m 45s 707ms
-Start time: 2026-05-31 23:57:09
+Execute time: : 1m 38s 997ms
+-------------->Current upperbound is: 62 at d: 0 (lowerbound: 60) at time: 1m 45s 493ms
+Start time: 2026-11-13 04:08:38
 Vertex queue/removed:   0/150 - Edge queue/removed:     0/10837
-Execute time: : 1m 42s 334ms
--------------->Current upperbound is: 61 at d: 0 (lowerbound: 60) at time: 3m 28s 42ms
-Start time: 2026-05-31 23:58:51
+Execute time: : 1m 41s 998ms
+-------------->Current upperbound is: 61 at d: 0 (lowerbound: 60) at time: 3m 27s 492ms
+Start time: 2026-11-13 04:10:20
 Vertex queue/removed:   0/  1 - Edge queue/removed:     0/  140
-Execute time: : 12m 16s 750ms
+Execute time: : 12m 14s 897ms
 ==============> Incrementing d to 1
--------------->Current upperbound is: 61 at d: 1 (lowerbound: 60) at time: 15m 44s 872ms
-Start time: 2026-06-01 00:11:08
+-------------->Current upperbound is: 61 at d: 1 (lowerbound: 60) at time: 15m 42s 468ms
+Start time: 2026-11-13 04:22:35
 
 [timeout] Terminated because time limit of 1500s was exceeded.
-Timestamp: 2026-06-01 00:20:23
+Timestamp: 2026-11-13 04:31:53

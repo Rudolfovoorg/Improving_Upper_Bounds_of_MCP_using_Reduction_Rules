@@ -124,6 +124,121 @@ std::vector<int> clique_UB_tc(Graph& graph, Parameters& params) {
     return lowerbound_clique;
 }
 
+// Struction-only upper-bound improvement. After h accepted structions,
+// omega(original) = omega(reduced) + h, so reduced bounds can be shifted by h.
+std::vector<int> clique_UB_struc(Graph& graph_org, Parameters& params) {
+    const auto start_time = std::chrono::steady_clock::now();
+    output(start_time_string(std::time(nullptr)), OutputMode::CONSOLE_FILE, get_file_out());
+
+    if (graph_org.get_vertices().none()) {
+        output("Clique number: 0\n", OutputMode::CONSOLE_FILE, get_file_out());
+        const auto duration = std::chrono::duration_cast<std::chrono::milliseconds>(
+            std::chrono::steady_clock::now() - start_time);
+        output(duration_string(duration.count(), "Execute time: "), OutputMode::CONSOLE_FILE, get_file_out());
+        return {};
+    }
+
+    int upperbound = params.upperbound;
+    if (upperbound == -1) {
+        upperbound = params.ub_factory()->compute(graph_org, graph_org.get_vertices());
+    }
+    std::vector<int> lowerbound_clique = params.lowerbound_clique;
+    if (lowerbound_clique.empty()) {
+        lowerbound_clique = params.lb_factory()->compute(graph_org, graph_org.get_vertices());
+    }
+
+    Graph graph_reduced = graph_org;
+    std::vector<StructionRecord> history;
+    int clique_reduced = 0;
+
+    while (true) {
+        auto duration = std::chrono::duration_cast<std::chrono::milliseconds>(
+            std::chrono::steady_clock::now() - start_time);
+        output(format_string("================== lb: %zu ub: %d ================== %s",
+                             lowerbound_clique.size(), upperbound,
+                             duration_string(duration.count(), "at time").c_str()),
+               OutputMode::CONSOLE_FILE, get_file_out());
+
+        if (upperbound < static_cast<int>(lowerbound_clique.size())) {
+            throw std::runtime_error("Bug, upperbound cannot be smaller than lowerbound");
+        }
+
+        // A nonempty input stays nonempty. An edgeless reduced graph therefore
+        // has clique number one, even if its upper-bound function is not tight.
+        if (graph_reduced.get_m_current() == 0) {
+            upperbound = clique_reduced + 1;
+            lowerbound_clique = lift_clique_through_history(
+                {first_vertex(graph_reduced.get_vertices())}, history);
+            break;
+        }
+        if (upperbound == static_cast<int>(lowerbound_clique.size())) {
+            break;
+        }
+
+        const int reduced_upperbound = params.ub_factory()->compute(
+            graph_reduced, graph_reduced.get_vertices());
+        if (reduced_upperbound < upperbound - clique_reduced) {
+            // Accept every decrease certified by this bound without resetting H.
+            upperbound = reduced_upperbound + clique_reduced;
+            duration = std::chrono::duration_cast<std::chrono::milliseconds>(
+                std::chrono::steady_clock::now() - start_time);
+            output(format_string("================== lb: %zu ub: %d ================== %s",
+                                 lowerbound_clique.size(), upperbound,
+                                 duration_string(duration.count(), "at time").c_str()),
+                   OutputMode::CONSOLE_FILE, get_file_out());
+        }
+        if (upperbound <= static_cast<int>(lowerbound_clique.size())) {
+            if (upperbound < static_cast<int>(lowerbound_clique.size())) {
+                throw std::runtime_error("Bug, upperbound cannot be smaller than lowerbound");
+            }
+            break;
+        }
+
+        output(format_string("[struction:start] n=%d m=%d clique_reduced=%d lb=%zu ub=%d\n",
+                             graph_reduced.get_n_current(), graph_reduced.get_m_current(),
+                             clique_reduced, lowerbound_clique.size(), upperbound),
+               OutputMode::CONSOLE_FILE, get_file_out());
+
+        const auto struction_start = std::chrono::steady_clock::now();
+        const int applied_structions = reapply_struction(graph_reduced, history, -1);
+        clique_reduced += applied_structions;
+        const auto struction_duration = std::chrono::duration_cast<std::chrono::milliseconds>(
+            std::chrono::steady_clock::now() - struction_start);
+
+        output(format_string("[struction:end] n=%d m=%d clique_reduced=%d time_s=%.6g\n",
+                             graph_reduced.get_n_current(), graph_reduced.get_m_current(),
+                             clique_reduced, struction_duration.count() / 1000.0),
+               OutputMode::CONSOLE_FILE, get_file_out());
+
+        // Lower bounds found after struction must be lifted to the original graph.
+        const std::vector<int> reduced_lowerbound_clique = params.lb_factory()->compute(
+            graph_reduced, graph_reduced.get_vertices());
+        if (static_cast<int>(reduced_lowerbound_clique.size()) + clique_reduced >
+            static_cast<int>(lowerbound_clique.size())) {
+            lowerbound_clique = lift_clique_through_history(reduced_lowerbound_clique, history);
+        }
+    }
+
+    if (RUN_TESTS) {
+        is_clique(graph_org, lowerbound_clique, "UB_struc: Lifted clique is not a clique in original graph.");
+    }
+
+    output(format_string("Clique number: %d\n", upperbound), OutputMode::CONSOLE_FILE, get_file_out());
+    if (!lowerbound_clique.empty()) {
+        std::string vertices_msg = format_string("Clique vertices (starting with 1): [%d", lowerbound_clique[0] + 1);
+        for (size_t i = 1; i < lowerbound_clique.size(); ++i) {
+            vertices_msg += format_string(", %d", lowerbound_clique[i] + 1);
+        }
+        vertices_msg += "]\n";
+        output(vertices_msg, OutputMode::CONSOLE_FILE, get_file_out());
+    }
+
+    const auto duration = std::chrono::duration_cast<std::chrono::milliseconds>(
+        std::chrono::steady_clock::now() - start_time);
+    output(duration_string(duration.count(), "Execute time: "), OutputMode::CONSOLE_FILE, get_file_out());
+    return lowerbound_clique;
+}
+
 // Truss-core upper-bound improvement with struction. Struction reduces the graph
 // while recording how cliques in the reduced graph lift back to the original
 // graph; clique_reduced counts the forced size increase from that lifting.

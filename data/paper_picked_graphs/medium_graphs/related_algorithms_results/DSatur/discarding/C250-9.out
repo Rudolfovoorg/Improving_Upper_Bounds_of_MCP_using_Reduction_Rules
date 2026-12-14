@@ -1,0 +1,15 @@
+******************** Computing graph: C250-9.txt
+Start time: 2026-11-17 20:35:58
+Related algorithm: DISCARDING
+================== lb: 44 ub: 92 ================== at time: 1ms
+================== lb: 44 ub: 91 ================== at time: 215ms
+================== lb: 44 ub: 89 ================== at time: 607ms
+================== lb: 44 ub: 87 ================== at time: 1186ms
+================== lb: 44 ub: 85 ================== at time: 1357ms
+================== lb: 44 ub: 78 ================== at time: 1395ms
+Final lower bound: 44
+Final upper bound: 78
+Status: completed
+Upper-bound calls: 1740
+Vertex eliminations: 250
+Execute time: : 1s 395ms

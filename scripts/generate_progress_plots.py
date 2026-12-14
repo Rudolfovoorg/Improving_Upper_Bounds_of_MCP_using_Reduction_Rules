@@ -15,13 +15,16 @@ from generate_paper_table import (
     load_graphs,
     parse_bound_events,
     parse_out_file,
+    result_path,
 )
 
 
 ALGORITHMS = (
     ("tc", "tc", "solid"),
+    ("struc", "rs", "dotted"),
     ("tc_struc", "tc + rs", "dashed"),
 )
+RS_METHODS = ("DSatur", "Lovasz")
 METHOD_COLORS = {
     "Trivial": "blue",
     "Degree": "red",
@@ -29,17 +32,17 @@ METHOD_COLORS = {
     "Lovasz": "magenta!80!black",
 }
 METHOD_LABELS = {
-    "Trivial": "Trivial",
-    "Degree": "Degree+Edge density",
-    "DSatur": "DSatur",
-    "Lovasz": "Lovasz theta/Vector coloring",
+    "Trivial": r"\texttt{trivial}",
+    "Degree": r"\texttt{degree+density}",
+    "DSatur": r"\texttt{dsatur}",
+    "Lovasz": r"\texttt{sdp}",
 }
 SAMPLE_INTERVAL_SECONDS = 5
 SAMPLE_SECONDS = tuple(
     range(0, int(TIME_LIMIT_SECONDS) + 1, SAMPLE_INTERVAL_SECONDS)
 )
 MINUTE_TICKS = tuple(range(0, int(TIME_LIMIT_SECONDS // 60) + 1))
-DEFAULT_OUTPUT = OUTPUT_DIR / "upper_bound_progress_plots.tex"
+DEFAULT_OUTPUT = OUTPUT_DIR / "progress_plots.tex"
 SMALL_Y_MAX = 110
 MEDIUM_Y_MAX = 250
 
@@ -98,18 +101,22 @@ def build_series(size: str) -> list[PlotSeries]:
 
     for method in METHODS:
         for algorithm, algorithm_label, line_style in ALGORITHMS:
+            if algorithm == "struc" and method not in RS_METHODS:
+                continue
             sampled_runs: list[tuple[int, tuple[tuple[float, int], ...], int]] = []
 
             for graph in graphs:
                 if graph.omega is None or graph.omega <= 0:
                     continue
 
-                path = results_dir / method / algorithm / f"{graph.name}.out"
+                path = result_path(results_dir, method, algorithm, graph.name)
                 initial_bound = raw_initial_bound(path)
                 if initial_bound is None:
                     continue
 
-                run = parse_out_file(path)
+                run = parse_out_file(path, graph.omega)
+                # best_bound_at keeps the last known bound after T/O. Sampling
+                # through TIME_LIMIT_SECONDS extends it across the full plot.
                 sampled_runs.append((graph.omega, run.events, initial_bound))
 
             if not sampled_runs:
@@ -165,11 +172,18 @@ def plot_commands(series: list[PlotSeries]) -> list[str]:
     lines: list[str] = []
     for item in series:
         color = METHOD_COLORS[item.method]
+        # Keep the existing omission of the large initial trivial/degree bounds.
+        points = tuple(
+            point for point in item.points
+            if point[0] > 0 or item.method not in ("Trivial", "Degree")
+        )
         lines.append(
             rf"                \addplot[color={color}, {item.line_style}, mark=none, line width=0.8pt] coordinates {{"
         )
-        lines.append(coordinates(item.points))
+        lines.append(coordinates(points))
         lines.append(r"                };")
+        if item.method in ("Trivial", "Degree"):
+            continue
         start_x, start_y = item.points[0]
         lines.append(
             rf"                \addplot[color={color}, only marks, mark=*, mark size=1.7pt, mark options={{fill={color}, draw={color}}}] coordinates {{"
@@ -193,14 +207,16 @@ def legend_table() -> list[str]:
     lines: list[str] = []
     lines.append(r"    {\scriptsize")
     lines.append(r"        \setlength{\tabcolsep}{5pt}")
-    lines.append(r"        \begin{tabular}{l c c}")
-    lines.append(r"            Upper bound & tc & tc + rs \\")
+    lines.append(r"        \begin{tabular}{l c c c}")
+    lines.append(r"            Upper-bound function & \texttt{tc} & \texttt{rs} & \texttt{tc+rs} \\")
     for method in METHODS:
         lines.append(
             "            "
             + METHOD_LABELS[method]
             + " & "
             + legend_sample(method, "solid")
+            + " & "
+            + (legend_sample(method, "dotted") if method in RS_METHODS else "")
             + " & "
             + legend_sample(method, "dashed")
             + r" \\"
@@ -221,7 +237,7 @@ def build_tex(small_series: list[PlotSeries], medium_series: list[PlotSeries]) -
     lines.extend(legend_table())
     lines.append(r"    \begin{tikzpicture}")
     lines.append(r"        \begin{groupplot}[")
-    lines.append(r"            group style={group size=1 by 2, vertical sep=1.1cm},")
+    lines.append(r"            group style={group size=1 by 2, vertical sep=1.7cm},")
     lines.append(r"            width=0.82\textwidth,")
     lines.append(r"            height=0.34\textwidth,")
     lines.append(r"            xmin=0, xmax=25,")
@@ -253,8 +269,9 @@ def build_tex(small_series: list[PlotSeries], medium_series: list[PlotSeries]) -
     )
     lines.append(r"    \end{tikzpicture}")
     lines.append(
-        r"    \caption{Average upper-bound gap over time for small and medium instances.}"
+        r"    \caption{Average upper-bound gap over time on small and medium instances.}"
     )
+    lines.append(r"    \label{plot:progress}")
     lines.append(r"\end{figure}")
     lines.append("")
     return "\n".join(lines)

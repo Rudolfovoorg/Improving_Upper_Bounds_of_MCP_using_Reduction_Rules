@@ -1,39 +1,39 @@
 ******************** Computing graph: evil-N150-p98-s3m25x6.txt
-Start time: 2026-06-01 02:21:07
-================== lb: 24 ub: 30 ================== at time: 178ms
+Start time: 2026-11-13 22:56:06
+================== lb: 24 ub: 30 ================== at time: 180ms
 [struction:start] n=150 m=10073 clique_reduced=0 lb=24 ub=30
-Start time: 2026-06-01 02:21:07
+Start time: 2026-11-13 22:56:06
 [struction:end] n=150 m=10073 clique_reduced=0 time_s=0.008
 
-================== lb: 24 ub: 30 ================== at time: 187ms
-Start time: 2026-06-01 02:21:07
+================== lb: 24 ub: 30 ================== at time: 189ms
+Start time: 2026-11-13 22:56:06
 Vertex queue/removed:   0/150 - Edge queue/removed:     0/10073
-Execute time: : 3s 910ms
+Execute time: : 3s 916ms
 [truss] d=0 n=0 m=0
 
-================== lb: 24 ub: 29 ================== at time: 4s 98ms
-Start time: 2026-06-01 02:21:11
+================== lb: 24 ub: 29 ================== at time: 4s 105ms
+Start time: 2026-11-13 22:56:10
 Vertex queue/removed:   0/150 - Edge queue/removed:     0/10073
-Execute time: : 3s 906ms
+Execute time: : 3s 915ms
 [truss] d=0 n=0 m=0
 
-================== lb: 24 ub: 28 ================== at time: 8s 4ms
-Start time: 2026-06-01 02:21:15
+================== lb: 24 ub: 28 ================== at time: 8s 21ms
+Start time: 2026-11-13 22:56:14
 Vertex queue/removed:   0/150 - Edge queue/removed:     0/10073
-Execute time: : 1m 45s 498ms
+Execute time: : 1m 45s 353ms
 [truss] d=0 n=0 m=0
 
-================== lb: 24 ub: 27 ================== at time: 1m 53s 503ms
-Start time: 2026-06-01 02:23:01
+================== lb: 24 ub: 27 ================== at time: 1m 53s 375ms
+Start time: 2026-11-13 22:58:00
 Vertex queue/removed:   0/  0 - Edge queue/removed:     0/    6
-Execute time: : 16m 43s 151ms
+Execute time: : 16m 39s 124ms
 [truss] d=0 n=150 m=10067
 
 [struction:start] n=150 m=10067 clique_reduced=0 lb=24 ub=27
-Start time: 2026-06-01 02:39:44
+Start time: 2026-11-13 23:14:39
 [struction:end] n=173 m=12749 clique_reduced=1 time_s=0.012
 
-Start time: 2026-06-01 02:39:44
+Start time: 2026-11-13 23:14:39
 
 [timeout] Terminated because time limit of 1500s was exceeded.
-Timestamp: 2026-06-01 02:46:07
+Timestamp: 2026-11-13 23:21:06

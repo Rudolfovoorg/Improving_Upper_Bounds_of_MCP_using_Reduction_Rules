@@ -1,0 +1,37 @@
+******************** Computing graph: evil-N150-p98-s3m25x6.txt
+Start time: 2026-11-18 19:02:50
+Related algorithm: R-SEA
+================== lb: 24 ub: 150 ================== at time: 0ms
+[related:phase] save closed neighborhoods until the residual graph is a clique
+================== lb: 24 ub: 138 ================== at time: 0ms
+================== lb: 24 ub: 137 ================== at time: 0ms
+================== lb: 24 ub: 136 ================== at time: 0ms
+================== lb: 24 ub: 135 ================== at time: 0ms
+================== lb: 24 ub: 134 ================== at time: 0ms
+================== lb: 24 ub: 133 ================== at time: 0ms
+================== lb: 24 ub: 132 ================== at time: 0ms
+================== lb: 24 ub: 131 ================== at time: 0ms
+[related:phase] apply SEA to saved subgraphs in nonincreasing bound order
+================== lb: 24 ub: 130 ================== at time: 0ms
+================== lb: 24 ub: 129 ================== at time: 0ms
+================== lb: 24 ub: 128 ================== at time: 0ms
+================== lb: 24 ub: 127 ================== at time: 0ms
+================== lb: 24 ub: 126 ================== at time: 1ms
+================== lb: 24 ub: 125 ================== at time: 1ms
+================== lb: 24 ub: 124 ================== at time: 1ms
+================== lb: 24 ub: 123 ================== at time: 1ms
+================== lb: 24 ub: 122 ================== at time: 1ms
+================== lb: 24 ub: 121 ================== at time: 1ms
+================== lb: 24 ub: 120 ================== at time: 1ms
+================== lb: 24 ub: 119 ================== at time: 1ms
+================== lb: 24 ub: 118 ================== at time: 1ms
+================== lb: 24 ub: 117 ================== at time: 1ms
+================== lb: 24 ub: 116 ================== at time: 1ms
+================== lb: 24 ub: 115 ================== at time: 2ms
+================== lb: 24 ub: 114 ================== at time: 2ms
+Final lower bound: 24
+Final upper bound: 114
+Status: completed
+Upper-bound calls: 47634
+Vertex eliminations: 473
+Execute time: : 2ms

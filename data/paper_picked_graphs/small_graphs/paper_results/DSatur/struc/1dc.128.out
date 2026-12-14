@@ -1,0 +1,38 @@
+******************** Computing graph: 1dc.128.txt
+Start time: 2026-11-07 15:39:08
+================== lb: 16 ub: 21 ================== at time: 
+[struction:start] n=128 m=6657 clique_reduced=0 lb=16 ub=21
+Start time: 2026-11-07 15:39:08
+Start time: 2026-11-07 15:39:08
+Start time: 2026-11-07 15:39:08
+Start time: 2026-11-07 15:39:08
+Start time: 2026-11-07 15:39:08
+Start time: 2026-11-07 15:39:08
+[struction:end] n=136 m=6396 clique_reduced=5 time_s=0.049
+================== lb: 16 ub: 21 ================== at time: 50ms
+[struction:start] n=136 m=6396 clique_reduced=5 lb=16 ub=21
+Start time: 2026-11-07 15:39:08
+[struction:end] n=216 m=10221 clique_reduced=6 time_s=0.018
+================== lb: 16 ub: 21 ================== at time: 68ms
+[struction:start] n=216 m=10221 clique_reduced=6 lb=16 ub=21
+Start time: 2026-11-07 15:39:08
+[struction:end] n=289 m=17489 clique_reduced=7 time_s=0.085
+================== lb: 16 ub: 21 ================== at time: 154ms
+[struction:start] n=289 m=17489 clique_reduced=7 lb=16 ub=21
+Start time: 2026-11-07 15:39:08
+[struction:end] n=456 m=34290 clique_reduced=8 time_s=0.244
+================== lb: 16 ub: 21 ================== at time: 399ms
+[struction:start] n=456 m=34290 clique_reduced=8 lb=16 ub=21
+Start time: 2026-11-07 15:39:08
+[struction:end] n=1449 m=84900 clique_reduced=9 time_s=1.227
+================== lb: 16 ub: 21 ================== at time: 1s 628ms
+[struction:start] n=1449 m=84900 clique_reduced=9 lb=16 ub=21
+Start time: 2026-11-07 15:39:10
+[struction:end] n=12850 m=274756 clique_reduced=10 time_s=39.72
+================== lb: 16 ub: 21 ================== at time: 41s 352ms
+================== lb: 16 ub: 20 ================== at time: 41s 414ms
+[struction:start] n=12850 m=274756 clique_reduced=10 lb=16 ub=20
+Start time: 2026-11-07 15:39:49
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-11-07 16:04:08

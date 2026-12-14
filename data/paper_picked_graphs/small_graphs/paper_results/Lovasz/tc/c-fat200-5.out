@@ -1,14 +1,14 @@
 ******************** Computing graph: c-fat200-5.txt
-Start time: 2026-05-31 23:26:44
--------------->Current upperbound is: 60 at d: 0 (lowerbound: 58) at time: 17s 658ms
-Start time: 2026-05-31 23:27:01
+Start time: 2026-11-13 03:38:14
+-------------->Current upperbound is: 60 at d: 0 (lowerbound: 58) at time: 17s 695ms
+Start time: 2026-11-13 03:38:32
 Vertex queue/removed:   0/200 - Edge queue/removed:    0/8473
-Execute time: : 1s 360ms
--------------->Current upperbound is: 59 at d: 0 (lowerbound: 58) at time: 19s 19ms
-Start time: 2026-05-31 23:27:03
+Execute time: : 1s 345ms
+-------------->Current upperbound is: 59 at d: 0 (lowerbound: 58) at time: 19s 41ms
+Start time: 2026-11-13 03:38:33
 Vertex queue/removed:   0/200 - Edge queue/removed:    0/8473
-Execute time: : 1s 358ms
--------------->Current upperbound is: 58 at d: 0 (lowerbound: 58) at time: 20s 377ms
+Execute time: : 1s 345ms
+-------------->Current upperbound is: 58 at d: 0 (lowerbound: 58) at time: 20s 386ms
 Clique number: 58
 Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
-Execute time: : 20s 377ms
+Execute time: : 20s 386ms

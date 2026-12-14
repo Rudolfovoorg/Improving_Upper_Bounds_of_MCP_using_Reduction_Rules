@@ -1,0 +1,11 @@
+******************** Computing graph: johnson8-4-4.txt
+Start time: 2026-11-17 19:32:15
+Related algorithm: DISCARDING
+================== lb: 14 ub: 54 ================== at time: 0ms
+================== lb: 14 ub: 42 ================== at time: 0ms
+Final lower bound: 14
+Final upper bound: 42
+Status: completed
+Upper-bound calls: 71
+Vertex eliminations: 70
+Execute time: : 

@@ -1,0 +1,18 @@
+******************** Computing graph: evil-N253-p98-myc11x23.txt
+Start time: 2026-11-19 01:05:57
+Related algorithm: SEA
+================== lb: 46 ub: 84 ================== at time: 1ms
+================== lb: 46 ub: 83 ================== at time: 1483ms
+================== lb: 46 ub: 82 ================== at time: 2290ms
+================== lb: 46 ub: 81 ================== at time: 3262ms
+================== lb: 46 ub: 80 ================== at time: 4380ms
+================== lb: 46 ub: 79 ================== at time: 4917ms
+================== lb: 46 ub: 78 ================== at time: 5618ms
+================== lb: 46 ub: 76 ================== at time: 6449ms
+================== lb: 46 ub: 75 ================== at time: 7087ms
+Final lower bound: 46
+Final upper bound: 75
+Status: completed
+Upper-bound calls: 8420
+Vertex eliminations: 37
+Execute time: : 7s 87ms

@@ -1,0 +1,13 @@
+******************** Computing graph: 1dc.64.txt
+Start time: 2026-11-18 19:02:58
+Related algorithm: SEA
+================== lb: 10 ub: 12 ================== at time: 0ms
+================== lb: 10 ub: 11 ================== at time: 28ms
+================== lb: 10 ub: 10 ================== at time: 41ms
+Final lower bound: 10
+Final upper bound: 10
+Status: optimal
+Clique number: 10
+Upper-bound calls: 1245
+Vertex eliminations: 36
+Execute time: : 41ms

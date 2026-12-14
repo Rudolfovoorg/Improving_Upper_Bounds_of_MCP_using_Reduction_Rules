@@ -1,0 +1,15 @@
+******************** Computing graph: hamming6-4.txt
+Start time: 2026-11-07 06:27:30
+================== lb: 4 ub: 23 ================== at time: 
+[struction:start] n=64 m=704 clique_reduced=0 lb=4 ub=23
+Start time: 2026-11-07 06:27:30
+[struction:end] n=287 m=765 clique_reduced=1 time_s=0.003
+================== lb: 4 ub: 23 ================== at time: 3ms
+[struction:start] n=287 m=765 clique_reduced=1 lb=4 ub=23
+Start time: 2026-11-07 06:27:30
+Start time: 2026-11-07 06:27:30
+[struction:end] n=214 m=0 clique_reduced=3 time_s=0.025
+================== lb: 4 ub: 23 ================== at time: 29ms
+Clique number: 4
+Clique vertices (starting with 1): [47, 30, 52, 1]
+Execute time: : 29ms

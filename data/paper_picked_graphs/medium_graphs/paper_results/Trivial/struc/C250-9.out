@@ -1,0 +1,40 @@
+******************** Computing graph: C250-9.txt
+Start time: 2026-11-08 16:31:41
+================== lb: 44 ub: 250 ================== at time: 
+[struction:start] n=250 m=27984 clique_reduced=0 lb=44 ub=250
+Start time: 2026-11-08 16:31:41
+[struction:end] n=307 m=38846 clique_reduced=1 time_s=0.068
+================== lb: 44 ub: 250 ================== at time: 68ms
+[struction:start] n=307 m=38846 clique_reduced=1 lb=44 ub=250
+Start time: 2026-11-08 16:31:41
+[struction:end] n=386 m=56037 clique_reduced=2 time_s=0.141
+================== lb: 44 ub: 250 ================== at time: 209ms
+[struction:start] n=386 m=56037 clique_reduced=2 lb=44 ub=250
+Start time: 2026-11-08 16:31:41
+[struction:end] n=467 m=76840 clique_reduced=3 time_s=0.328
+================== lb: 44 ub: 250 ================== at time: 538ms
+[struction:start] n=467 m=76840 clique_reduced=3 lb=44 ub=250
+Start time: 2026-11-08 16:31:41
+[struction:end] n=719 m=138967 clique_reduced=4 time_s=0.771
+================== lb: 44 ub: 250 ================== at time: 1s 310ms
+[struction:start] n=719 m=138967 clique_reduced=4 lb=44 ub=250
+Start time: 2026-11-08 16:31:42
+[struction:end] n=1315 m=296032 clique_reduced=5 time_s=3.955
+================== lb: 44 ub: 250 ================== at time: 5s 266ms
+[struction:start] n=1315 m=296032 clique_reduced=5 lb=44 ub=250
+Start time: 2026-11-08 16:31:46
+[struction:end] n=1865 m=585161 clique_reduced=6 time_s=23.104
+================== lb: 44 ub: 250 ================== at time: 28s 370ms
+[struction:start] n=1865 m=585161 clique_reduced=6 lb=44 ub=250
+Start time: 2026-11-08 16:32:09
+[struction:end] n=3400 m=1144137 clique_reduced=7 time_s=68.505
+================== lb: 44 ub: 250 ================== at time: 1m 36s 875ms
+[struction:start] n=3400 m=1144137 clique_reduced=7 lb=44 ub=250
+Start time: 2026-11-08 16:33:18
+[struction:end] n=13080 m=3855296 clique_reduced=8 time_s=557.028
+================== lb: 44 ub: 250 ================== at time: 10m 53s 904ms
+[struction:start] n=13080 m=3855296 clique_reduced=8 lb=44 ub=250
+Start time: 2026-11-08 16:42:35
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-11-08 16:56:41

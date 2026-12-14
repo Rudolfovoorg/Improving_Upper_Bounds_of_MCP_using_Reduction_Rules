@@ -1,0 +1,11 @@
+******************** Computing graph: johnson16-2-4.txt
+Start time: 2026-11-18 19:07:07
+Related algorithm: SEA
+================== lb: 8 ub: 8 ================== at time: 242ms
+Final lower bound: 8
+Final upper bound: 8
+Status: optimal
+Clique number: 8
+Upper-bound calls: 1
+Vertex eliminations: 0
+Execute time: : 242ms

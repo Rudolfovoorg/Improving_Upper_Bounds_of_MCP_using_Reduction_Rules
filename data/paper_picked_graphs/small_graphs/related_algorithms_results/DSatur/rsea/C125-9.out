@@ -1,0 +1,24 @@
+******************** Computing graph: C125-9.txt
+Start time: 2026-11-18 19:03:42
+Related algorithm: R-SEA
+================== lb: 34 ub: 52 ================== at time: 0ms
+[related:phase] save closed neighborhoods until the residual graph is a clique
+================== lb: 34 ub: 51 ================== at time: 130ms
+================== lb: 34 ub: 50 ================== at time: 292ms
+================== lb: 34 ub: 49 ================== at time: 314ms
+================== lb: 34 ub: 48 ================== at time: 355ms
+================== lb: 34 ub: 47 ================== at time: 475ms
+================== lb: 34 ub: 46 ================== at time: 512ms
+================== lb: 34 ub: 45 ================== at time: 566ms
+================== lb: 34 ub: 44 ================== at time: 630ms
+[related:phase] apply SEA to saved subgraphs in nonincreasing bound order
+================== lb: 34 ub: 43 ================== at time: 2109ms
+================== lb: 34 ub: 42 ================== at time: 4337ms
+================== lb: 34 ub: 41 ================== at time: 5853ms
+================== lb: 34 ub: 40 ================== at time: 6978ms
+Final lower bound: 34
+Final upper bound: 40
+Status: completed
+Upper-bound calls: 42960
+Vertex eliminations: 542
+Execute time: : 7s 98ms

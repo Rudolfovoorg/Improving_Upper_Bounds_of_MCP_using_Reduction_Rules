@@ -1,0 +1,7 @@
+******************** Computing graph: brock200-4.txt
+Start time: 2026-11-13 21:58:03
+================== lb: 17 ub: 21 ================== at time: 17s 366ms
+[struction:start] n=200 m=13089 clique_reduced=0 lb=17 ub=21
+Start time: 2026-11-13 21:58:37
+[struction:end] n=1007 m=68103 clique_reduced=1 time_s=0.266
+================== lb: 17 ub: 21 ================== at time: 34s 967ms

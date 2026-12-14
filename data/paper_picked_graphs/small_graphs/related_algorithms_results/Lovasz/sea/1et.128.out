@@ -1,0 +1,12 @@
+******************** Computing graph: 1et.128.txt
+Start time: 2026-11-18 19:13:41
+Related algorithm: SEA
+================== lb: 28 ub: 29 ================== at time: 102ms
+================== lb: 28 ub: 28 ================== at time: 37959ms
+Final lower bound: 28
+Final upper bound: 28
+Status: optimal
+Clique number: 28
+Upper-bound calls: 600
+Vertex eliminations: 4
+Execute time: : 37s 959ms

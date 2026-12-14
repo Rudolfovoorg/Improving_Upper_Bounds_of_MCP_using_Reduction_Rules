@@ -1,0 +1,14 @@
+******************** Computing graph: san200-0-9-1.txt
+Start time: 2026-11-19 01:04:44
+Related algorithm: SEA
+================== lb: 70 ub: 73 ================== at time: 0ms
+================== lb: 70 ub: 72 ================== at time: 2317ms
+================== lb: 70 ub: 71 ================== at time: 2804ms
+================== lb: 70 ub: 70 ================== at time: 2994ms
+Final lower bound: 70
+Final upper bound: 70
+Status: optimal
+Clique number: 70
+Upper-bound calls: 5820
+Vertex eliminations: 36
+Execute time: : 2s 994ms

@@ -1,0 +1,22 @@
+******************** Computing graph: evil-N240-p98-myc5x48.txt
+Start time: 2026-11-19 01:03:53
+Related algorithm: SEA
+================== lb: 96 ub: 236 ================== at time: 0ms
+================== lb: 96 ub: 235 ================== at time: 1ms
+================== lb: 96 ub: 234 ================== at time: 3ms
+================== lb: 96 ub: 233 ================== at time: 5ms
+================== lb: 96 ub: 232 ================== at time: 7ms
+================== lb: 96 ub: 231 ================== at time: 9ms
+================== lb: 96 ub: 230 ================== at time: 10ms
+================== lb: 96 ub: 229 ================== at time: 14ms
+================== lb: 96 ub: 228 ================== at time: 16ms
+================== lb: 96 ub: 227 ================== at time: 17ms
+================== lb: 96 ub: 226 ================== at time: 19ms
+================== lb: 96 ub: 225 ================== at time: 21ms
+================== lb: 96 ub: 224 ================== at time: 22ms
+Final lower bound: 96
+Final upper bound: 224
+Status: completed
+Upper-bound calls: 2912
+Vertex eliminations: 12
+Execute time: : 22ms

@@ -1,5 +1,6 @@
 #include "custom_upper_bounds.h"
 #include "config.h"
+#include "sdp_certificate.h"
 
 // Standard library support for graph scans, sorting, SDP setup, and DSatur.
 #include <algorithm>
@@ -251,11 +252,11 @@ enum class SdpBoundMode {
 };
 
 struct ThetaStopData {
-    // Interior-point primal and dual objectives enclose the SDP value. Once the
-    // integer floor is fixed, the clique upper bound is fixed as well.
+    // These intermediate objectives are stopping estimates, not certified
+    // enclosures. The returned bound is verified separately after termination.
     double best_L = -std::numeric_limits<double>::infinity();
     double best_U =  std::numeric_limits<double>::infinity();
-    int decided_floor = -1;      // set only if same-floor condition triggered
+    int decided_floor = -1;      // candidate from the same-floor stopping rule
     bool stopped_by_gap = false; // set if we terminate due to (U-L) <= GAP_TOL
 };
 
@@ -281,11 +282,13 @@ static int MSKAPI theta_callback(MSKtask_t        /*task*/,
 
     if (!std::isfinite(data->best_L) || !std::isfinite(data->best_U)) return 0;
 
-    // Condition 1: exact floor decided by interval enclosure.
-    const int fl = static_cast<int>(std::floor(data->best_L + 1e-9));
-    const int fu = static_cast<int>(std::floor(data->best_U + 1e-9));
+    // Keep the existing stopping rule. Agreement is only a signal to stop;
+    // it is not evidence of primal or dual feasibility.
+    const double fl = std::floor(data->best_L + 1e-9);
+    const double fu = std::floor(data->best_U + 1e-9);
     if (fl == fu) {
-        data->decided_floor = fu;
+        data->decided_floor = static_cast<int>(std::max(0.0, std::min(
+            fu, static_cast<double>(std::numeric_limits<int>::max()))));
         return 1;
     }
 
@@ -344,8 +347,8 @@ static int clamp_ub(int ub, int n) {
     return ub;
 }
 
-static int extract_integer_ub(MSKtask_t task, const ThetaStopData& cb, int n) {
-    // If the callback proved the integer floor, use it directly.
+static int suggested_integer_ub(MSKtask_t task, const ThetaStopData& cb, int n) {
+    // This reproduces the previous integer choice only as a verification target.
     if (cb.decided_floor >= 0) return clamp_ub(cb.decided_floor, n);
 
     double pobj = std::numeric_limits<double>::quiet_NaN();
@@ -361,12 +364,58 @@ static int extract_integer_ub(MSKtask_t task, const ThetaStopData& cb, int n) {
         else U = static_cast<double>(n);
     }
 
-    int ub = 0;
-    // Gap-based termination uses ceil(U) to stay conservative. Normal solver
-    // termination uses floor(U), since clique size is integral and <= SDP value.
-    if (cb.stopped_by_gap) ub = static_cast<int>(std::ceil(U - 1e-9));
-    else                   ub = static_cast<int>(std::floor(U + 1e-9));
-    return clamp_ub(ub, n);
+    const double candidate = cb.stopped_by_gap ? std::ceil(U - 1e-9) : std::floor(U + 1e-9);
+    if (!std::isfinite(candidate)) return n;
+    return static_cast<int>(std::max(0.0, std::min(candidate, static_cast<double>(n))));
+}
+
+static int extract_verified_integer_ub(MSKtask_t task, const ThetaStopData& cb,
+                                      const Induced& H, SdpBoundMode mode) {
+    const int n = static_cast<int>(H.id_of.size());
+    if (n <= 1) return n;
+    // This bound is valid independently of the solver or certificate data.
+    const int fallback = std::min(n, 1 + *std::max_element(H.deg.begin(), H.deg.end()));
+    const int suggested = suggested_integer_ub(task, cb, n);
+    if (suggested >= fallback) return fallback;
+
+    MSKbooleant defined = 0;
+    MSKsolstae status = MSK_SOL_STA_UNKNOWN;
+    if (MSK_solutiondef(task, MSK_SOL_ITR, &defined) != MSK_RES_OK || !defined ||
+        MSK_getsolsta(task, MSK_SOL_ITR, &status) != MSK_RES_OK) return fallback;
+    if (status == MSK_SOL_STA_PRIM_INFEAS_CER || status == MSK_SOL_STA_DUAL_INFEAS_CER ||
+        status == MSK_SOL_STA_PRIM_ILLPOSED_CER || status == MSK_SOL_STA_DUAL_ILLPOSED_CER)
+        return fallback;
+
+    sdp_certificate::Matrix certificate(n);
+    if (mode == SdpBoundMode::LovaszTheta) {
+        const std::size_t constraints = 1 + static_cast<std::size_t>(n) * (n - 1) / 2 - H.edge_count;
+        std::vector<double> y(constraints);
+        if (MSK_gety(task, MSK_SOL_ITR, y.data()) != MSK_RES_OK) return fallback;
+        // For the maximization SDP the dual slack is t*I + sum(y_e*A_e) - J.
+        // A_e has two off-diagonal ones in the existing model. The trace
+        // multiplier t is replaced by a verified threshold inside Matrix.
+        int constraint = 1;
+        for (int i = 0; i < n; ++i) {
+            for (int j = i + 1; j < n; ++j) {
+                if (H.adj[i][j]) certificate.set(j, i, -1.0);
+                else certificate.set_difference(j, i, y[constraint++], 1.0);
+            }
+        }
+    } else {
+        // The minimization SDP needs a primal certificate. Keep its free
+        // non-edge entries, impose edge entries -1 exactly, and replace the
+        // diagonal by the verified t-1 threshold. Thus every affine constraint
+        // is satisfied exactly by the reconstructed certificate.
+        std::vector<double> x(static_cast<std::size_t>(n) * (n + 1) / 2);
+        if (MSK_getbarxj(task, MSK_SOL_ITR, 0, x.data()) != MSK_RES_OK) return fallback;
+        std::size_t index = 0;
+        for (int column = 0; column < n; ++column) {
+            ++index; // the diagonal is supplied by the verifier
+            for (int row = column + 1; row < n; ++row, ++index)
+                certificate.set(row, column, H.adj[row][column] ? -1.0 : x[index]);
+        }
+    }
+    return certificate.verified_upper_bound(global_env, suggested, fallback);
 }
 
 static int count_edges(const Induced& H) {
@@ -488,9 +537,9 @@ static int solve_lovasz_theta(const Induced& H, int num_threads, int max_iters) 
         ThetaStopData cb;
         check_mosek(MSK_putcallbackfunc(task, theta_callback, static_cast<MSKuserhandle_t>(&cb)),
                     "MOSEK: callback setup failed.");
-        (void)MSK_optimizetrm(task, nullptr);
+        check_mosek(MSK_optimizetrm(task, nullptr), "MOSEK: theta optimization failed.");
 
-        const int ub = extract_integer_ub(task, cb, n);
+        const int ub = extract_verified_integer_ub(task, cb, H, SdpBoundMode::LovaszTheta);
         MSK_deletetask(&task);
         return ub;
     } catch (...) {
@@ -574,9 +623,9 @@ static int solve_vector_coloring(const Induced& H, int num_threads, int max_iter
         ThetaStopData cb;
         check_mosek(MSK_putcallbackfunc(task, theta_callback, static_cast<MSKuserhandle_t>(&cb)),
                     "MOSEK: callback setup failed.");
-        (void)MSK_optimizetrm(task, nullptr);
+        check_mosek(MSK_optimizetrm(task, nullptr), "MOSEK: vector-color optimization failed.");
 
-        const int ub = extract_integer_ub(task, cb, n);
+        const int ub = extract_verified_integer_ub(task, cb, H, SdpBoundMode::VectorColoring);
         MSK_deletetask(&task);
         return ub;
     } catch (...) {

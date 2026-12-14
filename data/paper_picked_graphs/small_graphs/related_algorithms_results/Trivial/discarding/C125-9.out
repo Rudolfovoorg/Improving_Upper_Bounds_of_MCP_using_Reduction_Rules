@@ -1,0 +1,16 @@
+******************** Computing graph: C125-9.txt
+Start time: 2026-11-17 19:32:14
+Related algorithm: DISCARDING
+================== lb: 34 ub: 125 ================== at time: 0ms
+================== lb: 34 ub: 120 ================== at time: 0ms
+================== lb: 34 ub: 119 ================== at time: 0ms
+================== lb: 34 ub: 118 ================== at time: 0ms
+================== lb: 34 ub: 117 ================== at time: 0ms
+================== lb: 34 ub: 112 ================== at time: 0ms
+================== lb: 34 ub: 103 ================== at time: 0ms
+Final lower bound: 34
+Final upper bound: 103
+Status: completed
+Upper-bound calls: 645
+Vertex eliminations: 125
+Execute time: : 

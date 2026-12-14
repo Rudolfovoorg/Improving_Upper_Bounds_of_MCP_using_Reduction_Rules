@@ -1,0 +1,16 @@
+******************** Computing graph: c-fat500-2.txt
+Start time: 2026-11-07 10:14:06
+================== lb: 26 ub: 39 ================== at time: 
+[struction:start] n=500 m=9139 clique_reduced=0 lb=26 ub=39
+Start time: 2026-11-07 10:14:06
+[struction:end] n=8267 m=75928 clique_reduced=1 time_s=0.467
+================== lb: 26 ub: 39 ================== at time: 467ms
+[struction:start] n=8267 m=75928 clique_reduced=1 lb=26 ub=39
+Start time: 2026-11-07 10:14:06
+[struction:end] n=73403 m=438752 clique_reduced=2 time_s=31.558
+================== lb: 26 ub: 39 ================== at time: 32s 28ms
+[struction:start] n=73403 m=438752 clique_reduced=2 lb=26 ub=39
+Start time: 2026-11-07 10:14:38
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-11-07 10:39:06

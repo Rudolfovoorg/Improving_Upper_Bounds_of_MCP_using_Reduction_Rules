@@ -1,0 +1,11 @@
+******************** Computing graph: 2dc.128.txt
+Start time: 2026-11-17 19:32:24
+Related algorithm: DISCARDING
+================== lb: 5 ub: 5 ================== at time: 2637ms
+Final lower bound: 5
+Final upper bound: 5
+Status: optimal
+Clique number: 5
+Upper-bound calls: 1
+Vertex eliminations: 0
+Execute time: : 2s 637ms

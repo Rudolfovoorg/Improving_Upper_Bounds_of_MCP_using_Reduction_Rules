@@ -1,0 +1,9 @@
+******************** Computing graph: keller4.txt
+Start time: 2026-11-18 22:10:48
+Related algorithm: R-SEA
+================== lb: 11 ub: 14 ================== at time: 7707ms
+[related:phase] save closed neighborhoods until the residual graph is a clique
+================== lb: 11 ub: 12 ================== at time: 175398ms
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-11-18 22:35:48

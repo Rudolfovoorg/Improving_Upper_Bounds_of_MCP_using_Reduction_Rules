@@ -1,0 +1,28 @@
+******************** Computing graph: evil-N120-p98-chv12x10.txt
+Start time: 2026-11-07 15:39:08
+================== lb: 20 ub: 35 ================== at time: 
+[struction:start] n=120 m=6595 clique_reduced=0 lb=20 ub=35
+Start time: 2026-11-07 15:39:08
+Start time: 2026-11-07 15:39:08
+Start time: 2026-11-07 15:39:08
+Start time: 2026-11-07 15:39:08
+Start time: 2026-11-07 15:39:08
+Start time: 2026-11-07 15:39:08
+Start time: 2026-11-07 15:39:08
+Start time: 2026-11-07 15:39:08
+Start time: 2026-11-07 15:39:08
+Start time: 2026-11-07 15:39:08
+Start time: 2026-11-07 15:39:08
+Start time: 2026-11-07 15:39:08
+Start time: 2026-11-07 15:39:08
+Start time: 2026-11-07 15:39:08
+Start time: 2026-11-07 15:39:08
+Start time: 2026-11-07 15:39:08
+Start time: 2026-11-07 15:39:08
+Start time: 2026-11-07 15:39:08
+Start time: 2026-11-07 15:39:08
+[struction:end] n=12 m=0 clique_reduced=19 time_s=0.05
+================== lb: 20 ub: 35 ================== at time: 50ms
+Clique number: 20
+Clique vertices (starting with 1): [10, 8, 56, 24, 64, 119, 19, 108, 23, 46, 45, 47, 30, 84, 98, 16, 87, 89, 14, 85]
+Execute time: : 50ms

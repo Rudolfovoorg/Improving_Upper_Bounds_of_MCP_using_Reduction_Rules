@@ -1,0 +1,11 @@
+******************** Computing graph: MANN-a9.txt
+Start time: 2026-11-17 19:32:17
+Related algorithm: DISCARDING
+================== lb: 16 ub: 19 ================== at time: 0ms
+================== lb: 16 ub: 18 ================== at time: 2ms
+Final lower bound: 16
+Final upper bound: 18
+Status: completed
+Upper-bound calls: 64
+Vertex eliminations: 45
+Execute time: : 2ms

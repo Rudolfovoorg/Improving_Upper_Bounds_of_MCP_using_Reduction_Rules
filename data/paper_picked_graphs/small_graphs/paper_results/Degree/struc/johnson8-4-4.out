@@ -1,0 +1,32 @@
+******************** Computing graph: johnson8-4-4.txt
+Start time: 2026-11-07 06:53:55
+================== lb: 14 ub: 54 ================== at time: 
+[struction:start] n=70 m=1855 clique_reduced=0 lb=14 ub=54
+Start time: 2026-11-07 06:53:55
+[struction:end] n=125 m=3714 clique_reduced=1 time_s=0.003
+================== lb: 14 ub: 54 ================== at time: 3ms
+[struction:start] n=125 m=3714 clique_reduced=1 lb=14 ub=54
+Start time: 2026-11-07 06:53:55
+[struction:end] n=180 m=6708 clique_reduced=2 time_s=0.018
+================== lb: 14 ub: 54 ================== at time: 21ms
+[struction:start] n=180 m=6708 clique_reduced=2 lb=14 ub=54
+Start time: 2026-11-07 06:53:55
+[struction:end] n=427 m=15779 clique_reduced=3 time_s=0.067
+================== lb: 14 ub: 54 ================== at time: 88ms
+[struction:start] n=427 m=15779 clique_reduced=3 lb=14 ub=54
+Start time: 2026-11-07 06:53:55
+[struction:end] n=688 m=32339 clique_reduced=4 time_s=0.69
+================== lb: 14 ub: 54 ================== at time: 779ms
+[struction:start] n=688 m=32339 clique_reduced=4 lb=14 ub=54
+Start time: 2026-11-07 06:53:56
+[struction:end] n=9323 m=83196 clique_reduced=5 time_s=3.378
+================== lb: 14 ub: 54 ================== at time: 4s 157ms
+[struction:start] n=9323 m=83196 clique_reduced=5 lb=14 ub=54
+Start time: 2026-11-07 06:53:59
+[struction:end] n=38556 m=97826 clique_reduced=6 time_s=344.592
+================== lb: 14 ub: 54 ================== at time: 5m 48s 752ms
+[struction:start] n=38556 m=97826 clique_reduced=6 lb=14 ub=54
+Start time: 2026-11-07 06:59:44
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-11-07 07:18:55

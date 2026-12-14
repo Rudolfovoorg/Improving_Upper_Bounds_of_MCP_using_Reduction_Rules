@@ -1,0 +1,24 @@
+******************** Computing graph: p-hat300-3.txt
+Start time: 2026-11-09 07:18:18
+================== lb: 36 ub: 258 ================== at time: 
+[struction:start] n=300 m=33390 clique_reduced=0 lb=36 ub=258
+Start time: 2026-11-09 07:18:18
+[struction:end] n=597 m=73813 clique_reduced=1 time_s=0.307
+================== lb: 36 ub: 258 ================== at time: 307ms
+[struction:start] n=597 m=73813 clique_reduced=1 lb=36 ub=258
+Start time: 2026-11-09 07:18:19
+[struction:end] n=1574 m=201546 clique_reduced=2 time_s=2.873
+================== lb: 36 ub: 258 ================== at time: 3s 180ms
+[struction:start] n=1574 m=201546 clique_reduced=2 lb=36 ub=258
+Start time: 2026-11-09 07:18:21
+[struction:end] n=4495 m=547098 clique_reduced=3 time_s=43.353
+================== lb: 36 ub: 258 ================== at time: 46s 534ms
+[struction:start] n=4495 m=547098 clique_reduced=3 lb=36 ub=258
+Start time: 2026-11-09 07:19:05
+[struction:end] n=24249 m=2231502 clique_reduced=4 time_s=629.12
+================== lb: 36 ub: 258 ================== at time: 11m 15s 655ms
+[struction:start] n=24249 m=2231502 clique_reduced=4 lb=36 ub=258
+Start time: 2026-11-09 07:29:34
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-11-09 07:43:18

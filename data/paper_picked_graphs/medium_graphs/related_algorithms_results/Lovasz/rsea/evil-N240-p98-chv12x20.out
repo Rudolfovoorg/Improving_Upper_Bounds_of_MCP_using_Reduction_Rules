@@ -1,0 +1,10 @@
+******************** Computing graph: evil-N240-p98-chv12x20.txt
+Start time: 2026-11-19 12:07:19
+Related algorithm: R-SEA
+================== lb: 40 ub: 49 ================== at time: 428ms
+[related:phase] save closed neighborhoods until the residual graph is a clique
+================== lb: 40 ub: 48 ================== at time: 92566ms
+================== lb: 40 ub: 47 ================== at time: 1099637ms
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-11-19 12:32:19

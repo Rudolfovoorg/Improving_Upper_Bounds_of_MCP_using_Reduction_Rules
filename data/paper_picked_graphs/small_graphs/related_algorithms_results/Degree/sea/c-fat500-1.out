@@ -1,0 +1,14 @@
+******************** Computing graph: c-fat500-1.txt
+Start time: 2026-11-18 19:02:51
+Related algorithm: SEA
+================== lb: 14 ub: 21 ================== at time: 0ms
+================== lb: 14 ub: 18 ================== at time: 0ms
+================== lb: 14 ub: 17 ================== at time: 4ms
+================== lb: 14 ub: 16 ================== at time: 4ms
+================== lb: 14 ub: 15 ================== at time: 4ms
+Final lower bound: 14
+Final upper bound: 15
+Status: completed
+Upper-bound calls: 4845
+Vertex eliminations: 483
+Execute time: : 4ms

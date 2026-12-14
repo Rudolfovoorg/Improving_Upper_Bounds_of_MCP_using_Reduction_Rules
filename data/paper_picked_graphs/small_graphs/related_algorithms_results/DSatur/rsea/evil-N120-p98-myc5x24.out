@@ -1,0 +1,19 @@
+******************** Computing graph: evil-N120-p98-myc5x24.txt
+Start time: 2026-11-18 19:03:39
+Related algorithm: R-SEA
+================== lb: 48 ub: 61 ================== at time: 0ms
+[related:phase] save closed neighborhoods until the residual graph is a clique
+================== lb: 48 ub: 60 ================== at time: 146ms
+================== lb: 48 ub: 59 ================== at time: 173ms
+================== lb: 48 ub: 58 ================== at time: 225ms
+================== lb: 48 ub: 57 ================== at time: 298ms
+[related:phase] apply SEA to saved subgraphs in nonincreasing bound order
+================== lb: 48 ub: 56 ================== at time: 1348ms
+================== lb: 48 ub: 55 ================== at time: 2157ms
+================== lb: 48 ub: 54 ================== at time: 2350ms
+Final lower bound: 48
+Final upper bound: 54
+Status: completed
+Upper-bound calls: 13544
+Vertex eliminations: 174
+Execute time: : 2s 446ms

@@ -1,0 +1,46 @@
+******************** Computing graph: evil-N184-p98-myc23x8.txt
+Start time: 2026-11-14 07:50:07
+================== lb: 16 ub: 20 ================== at time: 536ms
+[struction:start] n=184 m=15072 clique_reduced=0 lb=16 ub=20
+Start time: 2026-11-14 07:50:09
+[struction:end] n=192 m=16213 clique_reduced=1 time_s=0.018
+================== lb: 16 ub: 20 ================== at time: 1s 79ms
+================== lb: 16 ub: 19 ================== at time: 1s 815ms
+[struction:start] n=192 m=16213 clique_reduced=1 lb=16 ub=19
+Start time: 2026-11-14 07:50:09
+[struction:end] n=202 m=17665 clique_reduced=2 time_s=0.021
+================== lb: 16 ub: 19 ================== at time: 1s 837ms
+[struction:start] n=202 m=17665 clique_reduced=2 lb=16 ub=19
+Start time: 2026-11-14 07:50:11
+Start time: 2026-11-14 07:50:11
+[struction:end] n=200 m=16760 clique_reduced=3 time_s=0.048
+================== lb: 16 ub: 19 ================== at time: 3s 504ms
+[struction:start] n=200 m=16760 clique_reduced=3 lb=16 ub=19
+Start time: 2026-11-14 07:50:14
+[struction:end] n=210 m=18244 clique_reduced=4 time_s=0.026
+================== lb: 16 ub: 19 ================== at time: 6s 74ms
+================== lb: 16 ub: 18 ================== at time: 9s 826ms
+[struction:start] n=210 m=18244 clique_reduced=4 lb=16 ub=18
+Start time: 2026-11-14 07:50:17
+Start time: 2026-11-14 07:50:17
+[struction:end] n=208 m=17024 clique_reduced=5 time_s=0.059
+================== lb: 16 ub: 18 ================== at time: 9s 886ms
+[struction:start] n=208 m=17024 clique_reduced=5 lb=16 ub=18
+Start time: 2026-11-14 07:50:24
+[struction:end] n=218 m=18440 clique_reduced=6 time_s=0.032
+================== lb: 16 ub: 18 ================== at time: 16s 79ms
+[struction:start] n=218 m=18440 clique_reduced=6 lb=16 ub=18
+Start time: 2026-11-14 07:50:33
+Start time: 2026-11-14 07:50:33
+Start time: 2026-11-14 07:50:33
+Start time: 2026-11-14 07:50:33
+Start time: 2026-11-14 07:50:33
+Start time: 2026-11-14 07:50:33
+Start time: 2026-11-14 07:50:33
+Start time: 2026-11-14 07:50:33
+Start time: 2026-11-14 07:50:33
+[struction:end] n=72 m=0 clique_reduced=15 time_s=1.185
+================== lb: 16 ub: 18 ================== at time: 26s 378ms
+Clique number: 16
+Clique vertices (starting with 1): [91, 108, 75, 50, 69, 126, 31, 55, 29, 152, 16, 35, 70, 83, 145, 161]
+Execute time: : 26s 378ms

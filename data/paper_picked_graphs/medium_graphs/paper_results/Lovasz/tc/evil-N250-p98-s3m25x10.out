@@ -1,19 +1,19 @@
 ******************** Computing graph: evil-N250-p98-s3m25x10.txt
-Start time: 2026-05-31 11:13:47
--------------->Current upperbound is: 50 at d: 0 (lowerbound: 40) at time: 957ms
-Start time: 2026-05-31 11:13:48
+Start time: 2026-11-14 04:55:33
+-------------->Current upperbound is: 50 at d: 0 (lowerbound: 40) at time: 928ms
+Start time: 2026-11-14 04:55:34
 Vertex queue/removed:   0/250 - Edge queue/removed:     0/29075
-Execute time: : 35s 72ms
--------------->Current upperbound is: 49 at d: 0 (lowerbound: 40) at time: 36s 30ms
-Start time: 2026-05-31 11:14:23
+Execute time: : 35s 16ms
+-------------->Current upperbound is: 49 at d: 0 (lowerbound: 40) at time: 35s 945ms
+Start time: 2026-11-14 04:56:09
 Vertex queue/removed:   0/250 - Edge queue/removed:     0/29075
-Execute time: : 35s 40ms
--------------->Current upperbound is: 48 at d: 0 (lowerbound: 40) at time: 1m 11s 70ms
-Start time: 2026-05-31 11:14:58
+Execute time: : 35s 29ms
+-------------->Current upperbound is: 48 at d: 0 (lowerbound: 40) at time: 1m 10s 974ms
+Start time: 2026-11-14 04:56:44
 Vertex queue/removed:   0/250 - Edge queue/removed:     0/29075
-Execute time: : 23m 39s 565ms
--------------->Current upperbound is: 47 at d: 0 (lowerbound: 40) at time: 24m 50s 637ms
-Start time: 2026-05-31 11:38:37
+Execute time: : 23m 34s 842ms
+-------------->Current upperbound is: 47 at d: 0 (lowerbound: 40) at time: 24m 45s 818ms
+Start time: 2026-11-14 05:20:18
 
 [timeout] Terminated because time limit of 1500s was exceeded.
-Timestamp: 2026-05-31 11:38:47
+Timestamp: 2026-11-14 05:20:33

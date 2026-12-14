@@ -1,0 +1,19 @@
+******************** Computing graph: evil-N150-p98-myc5x30.txt
+Start time: 2026-11-18 19:02:48
+Related algorithm: SEA
+================== lb: 60 ub: 150 ================== at time: 0ms
+================== lb: 60 ub: 148 ================== at time: 0ms
+================== lb: 60 ub: 147 ================== at time: 0ms
+================== lb: 60 ub: 146 ================== at time: 0ms
+================== lb: 60 ub: 145 ================== at time: 0ms
+================== lb: 60 ub: 144 ================== at time: 0ms
+================== lb: 60 ub: 143 ================== at time: 0ms
+================== lb: 60 ub: 142 ================== at time: 0ms
+================== lb: 60 ub: 141 ================== at time: 0ms
+================== lb: 60 ub: 140 ================== at time: 0ms
+Final lower bound: 60
+Final upper bound: 140
+Status: completed
+Upper-bound calls: 1384
+Vertex eliminations: 9
+Execute time: : 

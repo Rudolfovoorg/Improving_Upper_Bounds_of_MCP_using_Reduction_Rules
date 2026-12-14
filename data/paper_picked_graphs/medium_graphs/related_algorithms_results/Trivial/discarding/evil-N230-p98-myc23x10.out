@@ -1,0 +1,15 @@
+******************** Computing graph: evil-N230-p98-myc23x10.txt
+Start time: 2026-11-17 20:35:44
+Related algorithm: DISCARDING
+================== lb: 20 ub: 230 ================== at time: 0ms
+================== lb: 20 ub: 217 ================== at time: 0ms
+================== lb: 20 ub: 216 ================== at time: 0ms
+================== lb: 20 ub: 215 ================== at time: 0ms
+================== lb: 20 ub: 209 ================== at time: 0ms
+================== lb: 20 ub: 203 ================== at time: 0ms
+Final lower bound: 20
+Final upper bound: 203
+Status: completed
+Upper-bound calls: 928
+Vertex eliminations: 230
+Execute time: : 

@@ -1,0 +1,15 @@
+******************** Computing graph: p-hat300-1.txt
+Start time: 2026-11-17 19:32:20
+Related algorithm: DISCARDING
+================== lb: 8 ub: 22 ================== at time: 1ms
+================== lb: 8 ub: 14 ================== at time: 30ms
+================== lb: 8 ub: 13 ================== at time: 149ms
+================== lb: 8 ub: 12 ================== at time: 171ms
+================== lb: 8 ub: 10 ================== at time: 173ms
+================== lb: 8 ub: 9 ================== at time: 173ms
+Final lower bound: 8
+Final upper bound: 9
+Status: completed
+Upper-bound calls: 2010
+Vertex eliminations: 300
+Execute time: : 173ms

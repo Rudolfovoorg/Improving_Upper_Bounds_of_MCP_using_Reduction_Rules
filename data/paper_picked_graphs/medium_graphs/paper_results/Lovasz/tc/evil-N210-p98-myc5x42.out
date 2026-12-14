@@ -1,27 +1,27 @@
 ******************** Computing graph: evil-N210-p98-myc5x42.txt
-Start time: 2026-05-31 08:35:32
--------------->Current upperbound is: 90 at d: 0 (lowerbound: 84) at time: 289ms
-Start time: 2026-05-31 08:35:32
-Vertex queue/removed:   0/210 - Edge queue/removed:     0/21404
-Execute time: : 11s 85ms
--------------->Current upperbound is: 89 at d: 0 (lowerbound: 84) at time: 11s 374ms
-Start time: 2026-05-31 08:35:43
+Start time: 2026-11-14 02:17:23
+-------------->Current upperbound is: 90 at d: 0 (lowerbound: 84) at time: 226ms
+Start time: 2026-11-14 02:17:23
 Vertex queue/removed:   0/210 - Edge queue/removed:     0/21404
 Execute time: : 11s 89ms
--------------->Current upperbound is: 88 at d: 0 (lowerbound: 84) at time: 22s 464ms
-Start time: 2026-05-31 08:35:54
+-------------->Current upperbound is: 89 at d: 0 (lowerbound: 84) at time: 11s 316ms
+Start time: 2026-11-14 02:17:34
+Vertex queue/removed:   0/210 - Edge queue/removed:     0/21404
+Execute time: : 11s 89ms
+-------------->Current upperbound is: 88 at d: 0 (lowerbound: 84) at time: 22s 406ms
+Start time: 2026-11-14 02:17:45
 Vertex queue/removed:   0/210 - Edge queue/removed:     0/21404
 Execute time: : 11s 917ms
--------------->Current upperbound is: 87 at d: 0 (lowerbound: 84) at time: 34s 382ms
-Start time: 2026-05-31 08:36:06
+-------------->Current upperbound is: 87 at d: 0 (lowerbound: 84) at time: 34s 323ms
+Start time: 2026-11-14 02:17:57
 Vertex queue/removed:   0/210 - Edge queue/removed:     0/21404
-Execute time: : 7m 56s 378ms
--------------->Current upperbound is: 86 at d: 0 (lowerbound: 84) at time: 8m 30s 761ms
-Start time: 2026-05-31 08:44:03
+Execute time: : 7m 55s 342ms
+-------------->Current upperbound is: 86 at d: 0 (lowerbound: 84) at time: 8m 29s 666ms
+Start time: 2026-11-14 02:25:52
 Vertex queue/removed:   0/210 - Edge queue/removed:     0/21404
-Execute time: : 8m 10s 789ms
--------------->Current upperbound is: 85 at d: 0 (lowerbound: 84) at time: 16m 41s 552ms
-Start time: 2026-05-31 08:52:13
+Execute time: : 8m 9s 222ms
+-------------->Current upperbound is: 85 at d: 0 (lowerbound: 84) at time: 16m 38s 890ms
+Start time: 2026-11-14 02:34:02
 
 [timeout] Terminated because time limit of 1500s was exceeded.
-Timestamp: 2026-05-31 09:00:32
+Timestamp: 2026-11-14 02:42:23

@@ -1,0 +1,19 @@
+******************** Computing graph: brock200-4.txt
+Start time: 2026-11-17 19:32:15
+Related algorithm: DISCARDING
+================== lb: 17 ub: 200 ================== at time: 0ms
+================== lb: 17 ub: 148 ================== at time: 0ms
+================== lb: 17 ub: 147 ================== at time: 0ms
+================== lb: 17 ub: 146 ================== at time: 0ms
+================== lb: 17 ub: 145 ================== at time: 0ms
+================== lb: 17 ub: 144 ================== at time: 0ms
+================== lb: 17 ub: 143 ================== at time: 0ms
+================== lb: 17 ub: 142 ================== at time: 0ms
+================== lb: 17 ub: 136 ================== at time: 0ms
+================== lb: 17 ub: 118 ================== at time: 0ms
+Final lower bound: 17
+Final upper bound: 118
+Status: completed
+Upper-bound calls: 1318
+Vertex eliminations: 200
+Execute time: : 

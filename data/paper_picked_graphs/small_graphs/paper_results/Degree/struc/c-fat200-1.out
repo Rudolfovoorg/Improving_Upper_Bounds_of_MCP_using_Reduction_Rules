@@ -1,0 +1,32 @@
+******************** Computing graph: c-fat200-1.txt
+Start time: 2026-11-07 06:27:30
+================== lb: 12 ub: 18 ================== at time: 
+[struction:start] n=200 m=1534 clique_reduced=0 lb=12 ub=18
+Start time: 2026-11-07 06:27:30
+[struction:end] n=1362 m=4910 clique_reduced=1 time_s=0.015
+================== lb: 12 ub: 18 ================== at time: 15ms
+[struction:start] n=1362 m=4910 clique_reduced=1 lb=12 ub=18
+Start time: 2026-11-07 06:27:30
+[struction:end] n=4646 m=10084 clique_reduced=2 time_s=0.26
+================== lb: 12 ub: 18 ================== at time: 276ms
+[struction:start] n=4646 m=10084 clique_reduced=2 lb=12 ub=18
+Start time: 2026-11-07 06:27:30
+[struction:end] n=9775 m=14303 clique_reduced=3 time_s=2.621
+================== lb: 12 ub: 18 ================== at time: 2s 898ms
+[struction:start] n=9775 m=14303 clique_reduced=3 lb=12 ub=18
+Start time: 2026-11-07 06:27:33
+[struction:end] n=14068 m=14691 clique_reduced=4 time_s=12.101
+================== lb: 12 ub: 18 ================== at time: 15s 3ms
+[struction:start] n=14068 m=14691 clique_reduced=4 lb=12 ub=18
+Start time: 2026-11-07 06:27:45
+Start time: 2026-11-07 06:28:13
+Start time: 2026-11-07 06:28:40
+Start time: 2026-11-07 06:28:53
+Start time: 2026-11-07 06:28:55
+Start time: 2026-11-07 06:28:55
+Start time: 2026-11-07 06:28:55
+[struction:end] n=12 m=0 clique_reduced=11 time_s=70.097
+================== lb: 12 ub: 18 ================== at time: 1m 25s 107ms
+Clique number: 12
+Clique vertices (starting with 1): [187, 150, 113, 76, 39, 2, 188, 151, 114, 77, 40, 3]
+Execute time: : 1m 25s 107ms

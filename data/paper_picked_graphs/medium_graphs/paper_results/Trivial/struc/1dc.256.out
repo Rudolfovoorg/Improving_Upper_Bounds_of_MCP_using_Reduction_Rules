@@ -1,0 +1,48 @@
+******************** Computing graph: 1dc.256.txt
+Start time: 2026-11-08 16:56:41
+================== lb: 30 ub: 256 ================== at time: 
+[struction:start] n=256 m=28801 clique_reduced=0 lb=30 ub=256
+Start time: 2026-11-08 16:56:41
+Start time: 2026-11-08 16:56:41
+Start time: 2026-11-08 16:56:41
+Start time: 2026-11-08 16:56:41
+[struction:end] n=250 m=26767 clique_reduced=3 time_s=0.176
+================== lb: 30 ub: 256 ================== at time: 176ms
+================== lb: 30 ub: 253 ================== at time: 176ms
+[struction:start] n=250 m=26767 clique_reduced=3 lb=30 ub=253
+Start time: 2026-11-08 16:56:41
+[struction:end] n=262 m=29058 clique_reduced=4 time_s=0.051
+================== lb: 30 ub: 253 ================== at time: 228ms
+[struction:start] n=262 m=29058 clique_reduced=4 lb=30 ub=253
+Start time: 2026-11-08 16:56:41
+[struction:end] n=285 m=33718 clique_reduced=5 time_s=0.08
+================== lb: 30 ub: 253 ================== at time: 308ms
+[struction:start] n=285 m=33718 clique_reduced=5 lb=30 ub=253
+Start time: 2026-11-08 16:56:41
+[struction:end] n=322 m=41122 clique_reduced=6 time_s=0.108
+================== lb: 30 ub: 253 ================== at time: 416ms
+[struction:start] n=322 m=41122 clique_reduced=6 lb=30 ub=253
+Start time: 2026-11-08 16:56:41
+[struction:end] n=419 m=64250 clique_reduced=7 time_s=0.173
+================== lb: 30 ub: 253 ================== at time: 589ms
+[struction:start] n=419 m=64250 clique_reduced=7 lb=30 ub=253
+Start time: 2026-11-08 16:56:41
+[struction:end] n=536 m=101012 clique_reduced=8 time_s=0.437
+================== lb: 30 ub: 253 ================== at time: 1s 27ms
+[struction:start] n=536 m=101012 clique_reduced=8 lb=30 ub=253
+Start time: 2026-11-08 16:56:42
+[struction:end] n=849 m=207659 clique_reduced=9 time_s=1.224
+================== lb: 30 ub: 253 ================== at time: 2s 252ms
+[struction:start] n=849 m=207659 clique_reduced=9 lb=30 ub=253
+Start time: 2026-11-08 16:56:43
+[struction:end] n=1676 m=650919 clique_reduced=10 time_s=9.072
+================== lb: 30 ub: 253 ================== at time: 11s 324ms
+[struction:start] n=1676 m=650919 clique_reduced=10 lb=30 ub=253
+Start time: 2026-11-08 16:56:52
+[struction:end] n=3184 m=2414426 clique_reduced=11 time_s=111.881
+================== lb: 30 ub: 253 ================== at time: 2m 3s 205ms
+[struction:start] n=3184 m=2414426 clique_reduced=11 lb=30 ub=253
+Start time: 2026-11-08 16:58:44
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-11-08 17:21:41

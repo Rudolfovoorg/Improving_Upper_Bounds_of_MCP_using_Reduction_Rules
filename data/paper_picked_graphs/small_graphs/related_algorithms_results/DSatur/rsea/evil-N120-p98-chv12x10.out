@@ -1,0 +1,17 @@
+******************** Computing graph: evil-N120-p98-chv12x10.txt
+Start time: 2026-11-18 19:03:23
+Related algorithm: R-SEA
+================== lb: 20 ub: 35 ================== at time: 0ms
+[related:phase] save closed neighborhoods until the residual graph is a clique
+================== lb: 20 ub: 34 ================== at time: 132ms
+================== lb: 20 ub: 33 ================== at time: 173ms
+================== lb: 20 ub: 32 ================== at time: 370ms
+[related:phase] apply SEA to saved subgraphs in nonincreasing bound order
+================== lb: 20 ub: 31 ================== at time: 2218ms
+================== lb: 20 ub: 30 ================== at time: 2534ms
+Final lower bound: 20
+Final upper bound: 30
+Status: completed
+Upper-bound calls: 17268
+Vertex eliminations: 226
+Execute time: : 2s 596ms

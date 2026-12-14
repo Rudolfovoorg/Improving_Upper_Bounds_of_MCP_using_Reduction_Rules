@@ -1,13 +1,28 @@
 # Improving Upper Bounds of MCP Using Reduction Rules
 
-This repository contains C++17 code and experiment data for improving upper
-bounds for the Maximum Clique Problem (MCP). The implementation combines
-truss-core based reduction rules with several clique upper bounds. It also
-contains a struction variant that records how cliques in reduced graphs lift
-back to the original graph.
+[Read the paper on arXiv](https://arxiv.org/abs/2607.11726)
+
+This repository contains C++17 code and experiment data for improving upper bounds for the Maximum Clique Problem (MCP). The implementation uses truss-core reduction, struction, or both with several clique upper-bound functions. The struction methods record how to lift cliques from reduced graphs back to the original graph.
 
 The repository includes benchmark instances, saved experiment logs, and Python
 scripts that convert those logs into LaTeX tables and plots.
+
+## Table of Contents
+
+1. [Main Features](#main-features)
+2. [Repository Layout](#repository-layout)
+3. [Dependencies](#dependencies)
+4. [Build](#build)
+5. [Graph Format](#graph-format)
+6. [Run One Graph](#run-one-graph)
+7. [Batch Experiments](#batch-experiments)
+8. [Related Algorithms](#related-algorithms)
+9. [Configuration](#configuration)
+10. [Tests](#tests)
+11. [Paper Tables and Plots](#paper-tables-and-plots)
+12. [Random Test Graphs](#random-test-graphs)
+13. [Standalone Lovasz Helper](#standalone-lovasz-helper)
+14. [Data Sources](#data-sources)
 
 ## Main Features
 
@@ -21,11 +36,12 @@ scripts that convert those logs into LaTeX tables and plots.
   - `degree_density`
   - `dsatur`
   - `sdp`, an adaptive MOSEK SDP bound using vector coloring on sparse graphs
-    and Lovasz theta on dense graphs
+    and Lovasz theta on the complement of dense graphs
 - Upper-bound improvement algorithms:
-  - `tc`: truss-core based upper-bound improvement
-  - `tc_struc`: truss-core improvement with struction and clique lifting
-- Batch experiment driver for the paper benchmark sets.
+  - `tc` applies truss-core reduction.
+  - `struc` applies struction and lifts cliques to the original graph. The paper labels this method `rs`.
+  - `tc_struc` combines truss-core reduction with struction and clique lifting.
+- Batch driver for both paper benchmark sets and three comparison algorithms.
 - Standalone Lovasz theta helper under `tools/compute_lovasz`.
 
 ## Repository Layout
@@ -39,14 +55,14 @@ scripts that convert those logs into LaTeX tables and plots.
 |   |-- test_graphs/            generated Erdos-Renyi test graphs
 |   `-- unproven_graphs/        selected hard instances
 |-- scripts/                    result parsing and LaTeX generation scripts
+|-- tests/                      internal checks and standalone tests
 |-- tools/compute_lovasz/       standalone MOSEK Lovasz theta program
-|-- Makefile                    root C++ build
-`-- dependencies.txt            basic system dependency note
+`-- Makefile                    root C++ build
 ```
 
-The saved paper logs are stored below
-`data/paper_picked_graphs/*/paper_results/`. Generated LaTeX fragments are
-stored below `scripts/generated/`.
+Saved paper logs are stored under `data/paper_picked_graphs/*/paper_results/`, and saved comparison logs are under `data/paper_picked_graphs/*/related_algorithms_results/`. The reporting scripts write generated LaTeX fragments to `scripts/generated/`.
+
+We tracked the progress of the reduction on `C2000-9` in a separate [debug log](data/unproven_graphs/paper_results/k_core_debug_log_C2000-9.txt). Each entry records the zero-based ID of the removed vertex, an upper bound on the clique number of the subgraph induced by its remaining neighbors, and the elapsed time in seconds since the reduction began. Add 1 to the logged ID to obtain the vertex label in the input file.
 
 ## Dependencies
 
@@ -108,12 +124,13 @@ This creates:
 build/bin/ub_improve
 ```
 
-Build in debug mode:
+Release and debug builds use the same object files. When switching modes, use `-B` to force recompilation with the new compiler flags. To build both programs in debug mode, run the following command.
 
 ```sh
-make BUILD=debug
-make BUILD=debug ub_improve
+make -B BUILD=debug main ub_improve
 ```
+
+To switch both programs back to release mode, run `make -B BUILD=release main ub_improve`.
 
 Clean generated build files:
 
@@ -178,52 +195,82 @@ The program writes the run log next to the graph file:
 data/paper_picked_graphs/small_graphs/ub_improve_results/C125-9_greedy_dsatur_tc_struc.txt
 ```
 
-The output reports the final clique number when the lower and upper bounds
-meet, and it prints clique vertices with 1-based labels.
+The optional `initial_lowerbound` and `initial_upperbound` arguments set the starting bounds. When the lower and upper bounds meet, the program reports the clique number. It uses one-based labels for clique vertices.
 
-The optional `initial_lowerbound` and `initial_upperbound` arguments are
-warm-start values. The initial lower bound is used only as a size, not as a
-verified list of clique vertices.
+When we supply a lower bound through `initial_lowerbound` or `lower_bounds.lbs`, we provide only the size of a clique known to exist in the graph. If the lower bound remains unchanged, the `Clique vertices` field may contain **placeholders**. For example, the [saved run for `1tc.8`](data/paper_picked_graphs/small_graphs/paper_results/DSatur/tc/1tc.8.out) reports `[1, 1, 1, 1]`. The four entries represent the four vertices of an existing clique, but the repeated `1`s do not identify those vertices.
 
 ## Batch Experiments
 
-The `main` binary runs the paper-style batch experiments. The benchmark folder,
-timeout, and resume point are configured directly in `src/main.cpp` inside
-`run_experiments()`.
-
-By default, it uses:
-
-```text
-data/paper_picked_graphs/small_graphs
-```
-
-Run:
+From the repository root, build the batch driver and then start it.
 
 ```sh
+make
 ./build/bin/main
 ```
 
-The batch driver tests four upper-bound families. The folder names `Degree`
-and `Lovasz` are legacy labels: `Degree` runs the `degree_density` upper bound,
-and `Lovasz` runs the adaptive `sdp` upper bound.
+The driver runs `run_experiments()` first and `run_related_algorithms()` second. Both use the small and medium graph sets and the four upper-bound functions listed below. Each combination of graph, algorithm, and bound runs in a separate process with a 1500-second time limit. Change the batch configuration in `src/main.cpp`.
+
+| Bound | Result folder | Implementation |
+| --- | --- | --- |
+| `trivial` | `Trivial` | `CliqueUpperBound` |
+| `degree_density` | `Degree` | `DegreeDensityUpperBound` |
+| `dsatur` | `DSatur` | `DSaturUpperBound` |
+| `sdp` | `Lovasz` | `MosekSdpUpperBound` (adaptive) |
+
+The regular batch uses this path for the logs from `tc`, `struc`, and `tc_struc`.
 
 ```text
-Trivial, Degree, DSatur, Lovasz
+data/paper_picked_graphs/<set>/results/<bound>/<algorithm>/<graph>.out
 ```
 
-and both algorithms:
+The saved paper results are in `paper_results/` within each graph set. The paper table and plot scripts read those saved logs.
+
+## Related Algorithms
+
+`src/related_algorithms.cpp` implements three comparison methods using the same
+`CliqueUpperBound` interface and `UBFactory` as the proposed algorithms:
+
+- `sea`: Gendron, Hertz and St-Louis, [Sequential Elimination (2008)](https://doi.org/10.1016/j.disopt.2008.01.001). Select a vertex with minimum closed-neighborhood bound and stop when further elimination cannot improve the result.
+- `rsea`: Curzi, Hertz and Lari, [Repeated Sequential Elimination (2012), Section 3](https://www.gerad.ca/fr/papers/G-2012-80.pdf). Eliminate vertices until the residual graph is a clique, save each selected closed neighborhood, and apply SEA to the saved subgraphs in nonincreasing bound order.
+- `discarding`: Szabo and Zavalnij, [Estimating Clique Size via Discarding Subgraphs (2021), Section 3](https://doi.org/10.31449/inf.v45i2.3107). Select a vertex with minimum open-neighborhood bound and eliminate vertices; add one to neighborhood bounds when bounding cliques in the original graph.
+
+SEA and R-SEA resolve equal scores by ascending vertex id. Scores are cached only while
+their induced neighborhood is unchanged; deleting a vertex invalidates its
+neighbors' scores. Each run retains the minimum of its initial bound and the
+valid global bounds obtained later, so a nonmonotone heuristic such as DSatur
+cannot weaken the result. The initial bound computation is included in the
+running time. R-SEA stores induced vertex sets, rather than copies of graphs.
+DISCARDING applies both multiple-deletion rules from Section 3 of the paper:
+delete all vertices tied at the minimum neighborhood bound, and delete vertices
+whose neighborhood bounds do not exceed the largest neighborhood bound recorded
+for previously deleted vertices. The group is selected using the values available
+before any of its vertices are deleted. Only affected remaining neighborhoods are
+recomputed after the group is removed. Both rules support arbitrary valid
+upper-bound functions, including nonmonotone functions. Coloring-specific
+shortcuts are omitted.
+
+The public functions are `clique_UB_sea`, `clique_UB_rsea`, and
+`clique_UB_discarding`, declared in `include/related_algorithms.h`. They leave the
+input graph unchanged, write the best bound to `Parameters::upperbound`, and
+return the supplied or discovered lower-bound clique. Supplied size-only lower
+bounds retain their existing meaning. No clique vertices are printed for them.
+
+The comparison batch uses the same four upper-bound functions as the regular batch. Runs stop early when the upper and lower bounds meet. A timeout preserves the partial log, exceptions are printed to standard error, and signal terminations are recorded in the run log. The runner reports the total number of failed or timed-out runs.
+
+Results are written to:
 
 ```text
-tc, tc_struc
+data/paper_picked_graphs/small_graphs/related_algorithms_results/<bound>/<algorithm>/<graph>.out
+data/paper_picked_graphs/medium_graphs/related_algorithms_results/<bound>/<algorithm>/<graph>.out
 ```
 
-The output layout is:
+The program logs the initial upper bound as soon as it is available and records the first time it reaches each smaller upper bound. Nine saved comparison runs reached the 1,500-second time limit before the initial SDP bound was available. Their logs contain only the run details and the timeout message.
 
-```text
-data/paper_picked_graphs/<set>/results/<upper-bound>/<algorithm>/<graph>.out
-```
+Each recorded upper bound covers both removed and remaining vertices, including unprocessed subgraphs during the second stage of R-SEA. For completed runs, the final summary gives the lower and upper bounds, completion status, number of upper-bound evaluations, number of vertex eliminations, and runtime. When the bounds are equal, the program reports `Status: optimal` and prints the clique number. A run that finishes with a gap between the bounds reports `Status: completed`.
 
-The checked-in paper logs use the similar directory name `paper_results`.
+The existing parser can read comparison logs. The progress tables and plots use only the three proposed methods.
+
+Configure the comparison batch in `run_related_algorithms()` in `src/main.cpp`. Rerunning this batch overwrites matching files in `related_algorithms_results/`.
 
 ## Configuration
 
@@ -251,8 +298,14 @@ Important settings:
 
 ## Tests
 
-Internal tests are compiled into the project and are controlled by
-`RUN_TESTS` in `include/config.h`. The available checks include:
+The `tests/` directory includes checks for the comparison algorithms and the batch runner. From the repository root, build the batch driver and test it on temporary small and medium graph sets.
+
+```sh
+make
+python3 tests/related_algorithms_runner_test.py
+```
+
+The `RUN_TESTS` setting in `include/config.h` controls the internal checks in `tests/graph_reduction_tests.cpp`, which both C++ programs compile.
 
 - clique validation,
 - vertex and edge support invariants,
@@ -268,30 +321,42 @@ To run them, enable `RUN_TESTS`, enable console output if desired, and call
 The scripts in `scripts/` parse saved `.out` files and generate LaTeX
 fragments in `scripts/generated/`.
 
-Generate result tables:
+The progress tables and plots use the labels `tc`, `rs`, and `tc+rs` for the algorithms in the `tc`, `struc`, and `tc_struc` folders, respectively. The scripts read the saved logs from `paper_results/<upper-bound>/<algorithm>/`.
+
+| Output | Trivial and degree-density bounds | DSatur and SDP bounds |
+| --- | --- | --- |
+| Progress tables | `tc`, `rs`, `tc+rs` | `tc`, `rs`, `tc+rs` |
+| 25-minute plots | `tc`, `tc+rs` | `tc`, `rs`, `tc+rs` |
+| First-minute plots | `tc`, `rs`, `tc+rs` | Not included |
+
+The tables mark interrupted runs with `T/O` and retain samples through the last recorded runtime. A logged 1500-second timeout supplies the run time for that experiment. The full progress plots carry the last recorded upper bound through 25 minutes. The `rs` curves use dotted lines.
+
+Generate the small and medium result tables in `scripts/generated/progress_tables.tex`.
 
 ```sh
-python3 scripts/generate_paper_table.py small
-python3 scripts/generate_paper_table.py medium
+python3 scripts/generate_paper_table.py
 ```
 
-Generate progress plots:
+Pass `small` to generate `scripts/generated/small_table.tex` or `medium` to generate `scripts/generated/medium_table.tex`.
+
+`scripts/generate_related_algorithms_table.py` reads the saved `.out` logs in `paper_results/` and `related_algorithms_results/`, scores the comparisons, and writes the LaTeX table. Run this command from the repository root to save the table in `scripts/generated/`.
+
+```sh
+python3 scripts/generate_related_algorithms_table.py --output scripts/generated/related_algorithms_comparison.tex
+```
+
+The first command writes the 25-minute progress figure to `scripts/generated/progress_plots.tex`. The second writes the first-minute figure to `scripts/generated/first_minute_progress_plots.tex`.
 
 ```sh
 python3 scripts/generate_progress_plots.py
 python3 scripts/generate_first_minute_progress_plots.py
-python3 scripts/generate_dsatur_lovasz_density_heatmap.py
 ```
 
-Repair older DSatur logs that miss an initial upper-bound line:
+Generate the DSatur–Lovász density heatmap with the command below. It writes `scripts/generated/heatmap_comparison.tex`.
 
 ```sh
-python3 scripts/repair_dsatur_tc_missing_upperbounds.py
+python3 scripts/generate_dsatur_lovasz_density_heatmap.py
 ```
-
-This repair script scans only `DSatur/tc/*.out` files under
-`data/paper_picked_graphs/*/paper_results/` and edits only logs that are missing
-an initial `Current upperbound is:` line.
 
 ## Random Test Graphs
 
@@ -307,8 +372,10 @@ python3 er_gen.py 50 0.3 10
 
 ## Standalone Lovasz Helper
 
-The tool in `tools/compute_lovasz/` computes Lovasz theta on a graph using
+The tool in `tools/compute_lovasz/` computes Lovasz theta on complement of a graph using  
 MOSEK. It is separate from the root binaries and has its own `Makefile`.
+
+This binary was used to manually test which number of cores is most suitable for computation of certain graphs.
 
 Build:
 

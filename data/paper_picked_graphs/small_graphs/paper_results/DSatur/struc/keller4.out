@@ -1,0 +1,22 @@
+******************** Computing graph: keller4.txt
+Start time: 2026-11-07 16:54:19
+================== lb: 11 ub: 24 ================== at time: 
+[struction:start] n=171 m=9435 clique_reduced=0 lb=11 ub=24
+Start time: 2026-11-07 16:54:19
+[struction:end] n=603 m=34803 clique_reduced=1 time_s=0.086
+================== lb: 11 ub: 24 ================== at time: 87ms
+================== lb: 11 ub: 20 ================== at time: 88ms
+[struction:start] n=603 m=34803 clique_reduced=1 lb=11 ub=20
+Start time: 2026-11-07 16:54:19
+[struction:end] n=1035 m=108279 clique_reduced=2 time_s=2.858
+================== lb: 11 ub: 20 ================== at time: 2s 946ms
+[struction:start] n=1035 m=108279 clique_reduced=2 lb=11 ub=20
+Start time: 2026-11-07 16:54:22
+[struction:end] n=19923 m=497852 clique_reduced=3 time_s=21.681
+================== lb: 11 ub: 20 ================== at time: 24s 632ms
+================== lb: 11 ub: 19 ================== at time: 24s 779ms
+[struction:start] n=19923 m=497852 clique_reduced=3 lb=11 ub=19
+Start time: 2026-11-07 16:54:44
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-11-07 17:19:19

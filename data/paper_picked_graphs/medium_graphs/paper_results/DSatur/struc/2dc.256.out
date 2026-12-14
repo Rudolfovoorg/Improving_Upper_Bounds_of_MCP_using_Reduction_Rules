@@ -1,0 +1,15 @@
+******************** Computing graph: 2dc.256.txt
+Start time: 2026-11-09 09:23:20
+================== lb: 7 ub: 10 ================== at time: 
+[struction:start] n=256 m=15457 clique_reduced=0 lb=7 ub=10
+Start time: 2026-11-09 09:23:20
+Start time: 2026-11-09 09:23:20
+Start time: 2026-11-09 09:23:20
+Start time: 2026-11-09 09:23:20
+Start time: 2026-11-09 09:23:20
+Start time: 2026-11-09 09:23:21
+[struction:end] n=264 m=0 clique_reduced=6 time_s=1.017
+================== lb: 7 ub: 10 ================== at time: 1s 19ms
+Clique number: 7
+Clique vertices (starting with 1): [43, 225, 68, 189, 32, 256, 1]
+Execute time: : 1s 19ms

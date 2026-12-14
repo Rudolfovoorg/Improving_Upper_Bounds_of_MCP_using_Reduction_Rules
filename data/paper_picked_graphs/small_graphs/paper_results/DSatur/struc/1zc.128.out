@@ -1,0 +1,42 @@
+******************** Computing graph: 1zc.128.txt
+Start time: 2026-11-07 16:29:18
+================== lb: 18 ub: 28 ================== at time: 
+[struction:start] n=128 m=7008 clique_reduced=0 lb=18 ub=28
+Start time: 2026-11-07 16:29:18
+Start time: 2026-11-07 16:29:18
+Start time: 2026-11-07 16:29:18
+[struction:end] n=112 m=5236 clique_reduced=2 time_s=0.017
+================== lb: 18 ub: 28 ================== at time: 18ms
+[struction:start] n=112 m=5236 clique_reduced=2 lb=18 ub=28
+Start time: 2026-11-07 16:29:18
+[struction:end] n=156 m=8540 clique_reduced=3 time_s=0.007
+================== lb: 18 ub: 28 ================== at time: 26ms
+[struction:start] n=156 m=8540 clique_reduced=3 lb=18 ub=28
+Start time: 2026-11-07 16:29:18
+[struction:end] n=200 m=13486 clique_reduced=4 time_s=0.023
+================== lb: 18 ub: 28 ================== at time: 50ms
+[struction:start] n=200 m=13486 clique_reduced=4 lb=18 ub=28
+Start time: 2026-11-07 16:29:18
+[struction:end] n=288 m=24016 clique_reduced=5 time_s=0.054
+================== lb: 18 ub: 28 ================== at time: 105ms
+[struction:start] n=288 m=24016 clique_reduced=5 lb=18 ub=28
+Start time: 2026-11-07 16:29:18
+[struction:end] n=376 m=38948 clique_reduced=6 time_s=0.195
+================== lb: 18 ub: 28 ================== at time: 301ms
+[struction:start] n=376 m=38948 clique_reduced=6 lb=18 ub=28
+Start time: 2026-11-07 16:29:18
+[struction:end] n=1090 m=118724 clique_reduced=7 time_s=0.667
+================== lb: 18 ub: 28 ================== at time: 970ms
+[struction:start] n=1090 m=118724 clique_reduced=7 lb=18 ub=28
+Start time: 2026-11-07 16:29:19
+[struction:end] n=1820 m=390964 clique_reduced=8 time_s=18.572
+================== lb: 18 ub: 28 ================== at time: 19s 547ms
+[struction:start] n=1820 m=390964 clique_reduced=8 lb=18 ub=28
+Start time: 2026-11-07 16:29:38
+[struction:end] n=41272 m=2332675 clique_reduced=9 time_s=177.204
+================== lb: 18 ub: 28 ================== at time: 3m 16s 761ms
+[struction:start] n=41272 m=2332675 clique_reduced=9 lb=18 ub=28
+Start time: 2026-11-07 16:32:36
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-11-07 16:54:18

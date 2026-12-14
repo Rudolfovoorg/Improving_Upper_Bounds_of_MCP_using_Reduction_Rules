@@ -1,0 +1,14 @@
+******************** Computing graph: johnson16-2-4.txt
+Start time: 2026-11-18 19:03:23
+Related algorithm: R-SEA
+================== lb: 8 ub: 14 ================== at time: 0ms
+[related:phase] save closed neighborhoods until the residual graph is a clique
+================== lb: 8 ub: 13 ================== at time: 11ms
+[related:phase] apply SEA to saved subgraphs in nonincreasing bound order
+================== lb: 8 ub: 12 ================== at time: 495ms
+Final lower bound: 8
+Final upper bound: 12
+Status: completed
+Upper-bound calls: 7413
+Vertex eliminations: 142
+Execute time: : 495ms

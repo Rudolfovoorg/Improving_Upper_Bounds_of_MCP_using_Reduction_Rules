@@ -1,0 +1,58 @@
+******************** Computing graph: 1et.256.txt
+Start time: 2026-11-09 17:54:52
+================== lb: 50 ub: 69 ================== at time: 1ms
+[struction:start] n=256 m=30976 clique_reduced=0 lb=50 ub=69
+Start time: 2026-11-09 17:54:52
+Start time: 2026-11-09 17:54:52
+Start time: 2026-11-09 17:54:53
+Start time: 2026-11-09 17:54:53
+Start time: 2026-11-09 17:54:53
+Start time: 2026-11-09 17:54:53
+Start time: 2026-11-09 17:54:53
+Start time: 2026-11-09 17:54:53
+Start time: 2026-11-09 17:54:53
+Start time: 2026-11-09 17:54:53
+Start time: 2026-11-09 17:54:53
+Start time: 2026-11-09 17:54:53
+Start time: 2026-11-09 17:54:53
+Start time: 2026-11-09 17:54:53
+Start time: 2026-11-09 17:54:53
+Start time: 2026-11-09 17:54:53
+Start time: 2026-11-09 17:54:53
+Start time: 2026-11-09 17:54:53
+Start time: 2026-11-09 17:54:53
+Start time: 2026-11-09 17:54:53
+Start time: 2026-11-09 17:54:53
+Start time: 2026-11-09 17:54:53
+Start time: 2026-11-09 17:54:53
+Start time: 2026-11-09 17:54:53
+Start time: 2026-11-09 17:54:53
+Start time: 2026-11-09 17:54:53
+Start time: 2026-11-09 17:54:53
+Start time: 2026-11-09 17:54:53
+Start time: 2026-11-09 17:54:53
+Start time: 2026-11-09 17:54:53
+Start time: 2026-11-09 17:54:53
+Start time: 2026-11-09 17:54:53
+Start time: 2026-11-09 17:54:53
+Start time: 2026-11-09 17:54:53
+Start time: 2026-11-09 17:54:53
+Start time: 2026-11-09 17:54:53
+Start time: 2026-11-09 17:54:53
+Start time: 2026-11-09 17:54:53
+Start time: 2026-11-09 17:54:53
+Start time: 2026-11-09 17:54:53
+Start time: 2026-11-09 17:54:53
+Start time: 2026-11-09 17:54:53
+Start time: 2026-11-09 17:54:53
+Start time: 2026-11-09 17:54:53
+Start time: 2026-11-09 17:54:53
+Start time: 2026-11-09 17:54:53
+Start time: 2026-11-09 17:54:53
+Start time: 2026-11-09 17:54:53
+Start time: 2026-11-09 17:54:53
+[struction:end] n=2 m=0 clique_reduced=49 time_s=0.817
+================== lb: 50 ub: 69 ================== at time: 819ms
+Clique number: 50
+Clique vertices (starting with 1): [222, 90, 103, 205, 52, 136, 121, 120, 160, 250, 69, 18, 130, 97, 174, 92, 75, 38, 232, 127, 25, 7, 249, 242, 228, 200, 144, 125, 63, 32, 225, 194, 132, 113, 57, 29, 15, 8, 241, 226, 196, 61, 31, 16, 256, 1, 240, 128, 9, 2]
+Execute time: : 819ms

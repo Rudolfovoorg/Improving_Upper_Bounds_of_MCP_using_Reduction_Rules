@@ -1,0 +1,11 @@
+******************** Computing graph: 1et.64.txt
+Start time: 2026-11-18 19:02:58
+Related algorithm: SEA
+================== lb: 18 ub: 20 ================== at time: 0ms
+================== lb: 18 ub: 19 ================== at time: 59ms
+Final lower bound: 18
+Final upper bound: 19
+Status: completed
+Upper-bound calls: 1177
+Vertex eliminations: 26
+Execute time: : 59ms

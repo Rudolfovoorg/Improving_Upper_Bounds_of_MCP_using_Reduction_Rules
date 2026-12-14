@@ -1,0 +1,38 @@
+******************** Computing graph: evil-N220-p98-myc11x20.txt
+Start time: 2026-11-19 01:04:02
+Related algorithm: R-SEA
+================== lb: 40 ub: 214 ================== at time: 0ms
+[related:phase] save closed neighborhoods until the residual graph is a clique
+================== lb: 40 ub: 208 ================== at time: 1ms
+================== lb: 40 ub: 207 ================== at time: 3ms
+================== lb: 40 ub: 206 ================== at time: 7ms
+================== lb: 40 ub: 205 ================== at time: 8ms
+================== lb: 40 ub: 204 ================== at time: 10ms
+================== lb: 40 ub: 203 ================== at time: 11ms
+================== lb: 40 ub: 202 ================== at time: 12ms
+================== lb: 40 ub: 201 ================== at time: 14ms
+================== lb: 40 ub: 200 ================== at time: 15ms
+================== lb: 40 ub: 199 ================== at time: 16ms
+================== lb: 40 ub: 198 ================== at time: 18ms
+[related:phase] apply SEA to saved subgraphs in nonincreasing bound order
+================== lb: 40 ub: 197 ================== at time: 134ms
+================== lb: 40 ub: 196 ================== at time: 189ms
+================== lb: 40 ub: 195 ================== at time: 206ms
+================== lb: 40 ub: 194 ================== at time: 223ms
+================== lb: 40 ub: 193 ================== at time: 256ms
+================== lb: 40 ub: 192 ================== at time: 272ms
+================== lb: 40 ub: 191 ================== at time: 289ms
+================== lb: 40 ub: 190 ================== at time: 305ms
+================== lb: 40 ub: 189 ================== at time: 321ms
+================== lb: 40 ub: 188 ================== at time: 338ms
+================== lb: 40 ub: 187 ================== at time: 354ms
+================== lb: 40 ub: 186 ================== at time: 385ms
+================== lb: 40 ub: 185 ================== at time: 400ms
+================== lb: 40 ub: 184 ================== at time: 414ms
+================== lb: 40 ub: 183 ================== at time: 428ms
+Final lower bound: 40
+Final upper bound: 183
+Status: completed
+Upper-bound calls: 75909
+Vertex eliminations: 482
+Execute time: : 439ms

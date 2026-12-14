@@ -1,0 +1,43 @@
+% Generated directly from paper_results and related_algorithms_results.
+% Regenerate: python3 code/scripts/generate_related_algorithms_table.py
+\begin{table}[H]
+\centering
+\small
+\setlength{\tabcolsep}{6pt}
+\setlength{\dashlinedash}{0.6pt}
+\setlength{\dashlinegap}{1.5pt}
+\setlength{\doublerulesep}{5pt}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{ll|c@{\(\:/\:\)}c@{\(\:/\:\)}c:c@{\(\:/\:\)}c@{\(\:/\:\)}c:c@{\(\:/\:\)}c@{\(\:/\:\)}c:c@{\(\:/\:\)}c@{\(\:/\:\)}c}
+\toprule
+\multicolumn{14}{l}{\textbf{(a) Upper-bound values after 25 minutes}} \\
+Proposed & Related & \multicolumn{3}{c:}{\texttt{trivial}} & \multicolumn{3}{c:}{\texttt{degree+density}} & \multicolumn{3}{c:}{\texttt{dsatur}} & \multicolumn{3}{c}{\texttt{sdp}} \\
+\hline
+\texttt{tc} & SEA & $\underset{\text{\scriptsize 50.9}}{\mathbf{73}}$ & $0$ & $0$ & $\underset{\text{\scriptsize 38.4}}{\mathbf{73}}$ & $0$ & $0$ & $\underset{\text{\scriptsize 5.2}}{\mathbf{52}}$ & $0$ & $21$ & $\underset{\text{\scriptsize 1.8}}{\mathbf{32}}$ & $0$ & $41$ \\
+\texttt{tc} & R-SEA & $\underset{\text{\scriptsize 31.2}}{\mathbf{65}}$ & $0$ & $8$ & $\underset{\text{\scriptsize 21.7}}{\mathbf{65}}$ & $0$ & $8$ & $\underset{\text{\scriptsize 2.2}}{\mathbf{38}}$ & $\underset{\text{\scriptsize 1.0}}{1}$ & $34$ & $\underset{\text{\scriptsize 1.9}}{\mathbf{27}}$ & $0$ & $46$ \\
+\texttt{tc} & DISC & $\underset{\text{\scriptsize 50.9}}{\mathbf{73}}$ & $0$ & $0$ & $\underset{\text{\scriptsize 36.7}}{\mathbf{73}}$ & $0$ & $0$ & $\underset{\text{\scriptsize 5.2}}{\mathbf{52}}$ & $0$ & $21$ & $\underset{\text{\scriptsize 1.4}}{\mathbf{27}}$ & $0$ & $46$ \\[3pt]
+\texttt{rs} & SEA & $\underset{\text{\scriptsize 66.1}}{25}$ & $\underset{\text{\scriptsize 91.9}}{\mathbf{48}}$ & $0$ & $\underset{\text{\scriptsize 57.9}}{26}$ & $\underset{\text{\scriptsize 35.2}}{\mathbf{47}}$ & $0$ & $\underset{\text{\scriptsize 11.1}}{\mathbf{29}}$ & $\underset{\text{\scriptsize 5.9}}{28}$ & $16$ & $\underset{\text{\scriptsize 2.6}}{\mathbf{21}}$ & $\underset{\text{\scriptsize 1.5}}{2}$ & $37$ \\
+\texttt{rs} & R-SEA & $\underset{\text{\scriptsize 59.6}}{22}$ & $\underset{\text{\scriptsize 120.0}}{\mathbf{48}}$ & $3$ & $\underset{\text{\scriptsize 55.4}}{22}$ & $\underset{\text{\scriptsize 57.5}}{\mathbf{48}}$ & $3$ & $\underset{\text{\scriptsize 9.5}}{25}$ & $\underset{\text{\scriptsize 9.5}}{\mathbf{28}}$ & $20$ & $\underset{\text{\scriptsize 2.6}}{\mathbf{19}}$ & $\underset{\text{\scriptsize 1.5}}{2}$ & $39$ \\
+\texttt{rs} & DISC & $\underset{\text{\scriptsize 66.1}}{25}$ & $\underset{\text{\scriptsize 91.9}}{\mathbf{48}}$ & $0$ & $\underset{\text{\scriptsize 57.5}}{26}$ & $\underset{\text{\scriptsize 37.7}}{\mathbf{47}}$ & $0$ & $\underset{\text{\scriptsize 11.1}}{\mathbf{29}}$ & $\underset{\text{\scriptsize 5.9}}{28}$ & $16$ & $\underset{\text{\scriptsize 2.5}}{\mathbf{20}}$ & $\underset{\text{\scriptsize 2.2}}{4}$ & $36$ \\[3pt]
+\texttt{tc+rs} & SEA & $\underset{\text{\scriptsize 69.0}}{\mathbf{71}}$ & $0$ & $0$ & $\underset{\text{\scriptsize 57.9}}{\mathbf{73}}$ & $0$ & $0$ & $\underset{\text{\scriptsize 9.7}}{\mathbf{52}}$ & $0$ & $21$ & $\underset{\text{\scriptsize 2.3}}{\mathbf{33}}$ & $0$ & $40$ \\
+\texttt{tc+rs} & R-SEA & $\underset{\text{\scriptsize 51.6}}{\mathbf{63}}$ & $0$ & $8$ & $\underset{\text{\scriptsize 43.6}}{\mathbf{65}}$ & $0$ & $8$ & $\underset{\text{\scriptsize 7.6}}{\mathbf{42}}$ & $0$ & $31$ & $\underset{\text{\scriptsize 2.4}}{\mathbf{29}}$ & $0$ & $44$ \\
+\texttt{tc+rs} & DISC & $\underset{\text{\scriptsize 69.0}}{\mathbf{71}}$ & $0$ & $0$ & $\underset{\text{\scriptsize 56.2}}{\mathbf{73}}$ & $0$ & $0$ & $\underset{\text{\scriptsize 9.7}}{\mathbf{52}}$ & $0$ & $21$ & $\underset{\text{\scriptsize 2.1}}{\mathbf{28}}$ & $0$ & $45$ \\
+\hline\hline
+\multicolumn{14}{l}{\textbf{(b) Time to a shared upper bound}} \\
+Proposed & Related & \multicolumn{3}{c:}{\texttt{trivial}} & \multicolumn{3}{c:}{\texttt{degree+density}} & \multicolumn{3}{c:}{\texttt{dsatur}} & \multicolumn{3}{c}{\texttt{sdp}} \\
+\hline
+\texttt{tc} & SEA & $0$ & $\underset{\text{\scriptsize 0.054}}{\mathbf{67}}$ & $6$ & $\underset{\text{\scriptsize 0.008}}{6}$ & $\underset{\text{\scriptsize 0.028}}{\mathbf{56}}$ & $11$ & $\underset{\text{\scriptsize 2.697}}{\mathbf{55}}$ & $\underset{\text{\scriptsize 0.399}}{7}$ & $11$ & $\underset{\text{\scriptsize 182.632}}{\mathbf{52}}$ & $\underset{\text{\scriptsize 0.058}}{15}$ & $6$ \\
+\texttt{tc} & R-SEA & $0$ & $\underset{\text{\scriptsize 5.178}}{\mathbf{71}}$ & $2$ & $0$ & $\underset{\text{\scriptsize 4.605}}{\mathbf{70}}$ & $3$ & $\underset{\text{\scriptsize 30.869}}{\mathbf{59}}$ & $\underset{\text{\scriptsize 40.252}}{5}$ & $9$ & $\underset{\text{\scriptsize 251.888}}{\mathbf{47}}$ & $\underset{\text{\scriptsize 0.073}}{15}$ & $11$ \\
+\texttt{tc} & DISC & $0$ & $\underset{\text{\scriptsize 0.054}}{\mathbf{67}}$ & $6$ & $0$ & $\underset{\text{\scriptsize 0.045}}{\mathbf{67}}$ & $6$ & $\underset{\text{\scriptsize 0.261}}{\mathbf{33}}$ & $\underset{\text{\scriptsize 0.974}}{28}$ & $12$ & $\underset{\text{\scriptsize 122.317}}{\mathbf{47}}$ & $\underset{\text{\scriptsize 0.695}}{17}$ & $9$ \\[3pt]
+\texttt{rs} & SEA & $0$ & $\underset{\text{\scriptsize 31.551}}{\mathbf{25}}$ & $48$ & $0$ & $\underset{\text{\scriptsize 31.634}}{\mathbf{25}}$ & $48$ & $\underset{\text{\scriptsize 2.157}}{\mathbf{38}}$ & $\underset{\text{\scriptsize 91.836}}{21}$ & $14$ & $\underset{\text{\scriptsize 137.817}}{\mathbf{38}}$ & $\underset{\text{\scriptsize 2.329}}{13}$ & $9$ \\
+\texttt{rs} & R-SEA & $0$ & $\underset{\text{\scriptsize 31.550}}{\mathbf{25}}$ & $48$ & $\underset{\text{\scriptsize 0.055}}{11}$ & $\underset{\text{\scriptsize 52.550}}{\mathbf{15}}$ & $47$ & $\underset{\text{\scriptsize 25.790}}{\mathbf{40}}$ & $\underset{\text{\scriptsize 96.429}}{20}$ & $13$ & $\underset{\text{\scriptsize 220.592}}{\mathbf{33}}$ & $\underset{\text{\scriptsize 37.852}}{14}$ & $13$ \\
+\texttt{rs} & DISC & $0$ & $\underset{\text{\scriptsize 31.551}}{\mathbf{25}}$ & $48$ & $0$ & $\underset{\text{\scriptsize 31.642}}{\mathbf{25}}$ & $48$ & $\underset{\text{\scriptsize 0.278}}{22}$ & $\underset{\text{\scriptsize 55.403}}{\mathbf{35}}$ & $16$ & $\underset{\text{\scriptsize 82.269}}{\mathbf{33}}$ & $\underset{\text{\scriptsize 34.395}}{14}$ & $13$ \\[3pt]
+\texttt{tc+rs} & SEA & $0$ & $\underset{\text{\scriptsize 0.275}}{\mathbf{67}}$ & $4$ & $0$ & $\underset{\text{\scriptsize 0.176}}{\mathbf{69}}$ & $4$ & $\underset{\text{\scriptsize 2.646}}{\mathbf{58}}$ & $\underset{\text{\scriptsize 0.044}}{5}$ & $10$ & $\underset{\text{\scriptsize 184.910}}{\mathbf{51}}$ & $\underset{\text{\scriptsize 0.063}}{13}$ & $9$ \\
+\texttt{tc+rs} & R-SEA & $0$ & $\underset{\text{\scriptsize 3.995}}{\mathbf{68}}$ & $3$ & $\underset{\text{\scriptsize 0.051}}{10}$ & $\underset{\text{\scriptsize 3.499}}{\mathbf{61}}$ & $2$ & $\underset{\text{\scriptsize 35.597}}{\mathbf{61}}$ & $\underset{\text{\scriptsize 0.068}}{3}$ & $9$ & $\underset{\text{\scriptsize 238.185}}{\mathbf{50}}$ & $\underset{\text{\scriptsize 0.022}}{10}$ & $13$ \\
+\texttt{tc+rs} & DISC & $0$ & $\underset{\text{\scriptsize 0.275}}{\mathbf{67}}$ & $4$ & $0$ & $\underset{\text{\scriptsize 0.197}}{\mathbf{69}}$ & $4$ & $\underset{\text{\scriptsize 0.424}}{17}$ & $\underset{\text{\scriptsize 0.412}}{\mathbf{44}}$ & $12$ & $\underset{\text{\scriptsize 109.628}}{\mathbf{52}}$ & $\underset{\text{\scriptsize 0.697}}{12}$ & $9$ \\
+\specialrule{\heavyrulewidth}{0pt}{0pt}
+\end{tabular}
+\end{adjustbox}
+\caption{Pairwise comparison on the combined small and medium graph sets. Each entry gives wins, losses, and ties (\(W/L/T\)) for the proposed method, with the larger of \(W\) and \(L\) in bold. DISC denotes DISCARDING. Panel (a) compares solution quality after \(25\) minutes, while panel (b) compares how fast the algorithms are. Below each nonzero win or loss count, panel (a) gives the mean upper-bound difference in vertices, and panel (b) gives the mean time lead in seconds. Each mean is calculated over the instances won by the corresponding method. The number of eligible graphs is \(N=W+L+T\).}
+\label{tab:related_algorithms_comparison}
+\end{table}

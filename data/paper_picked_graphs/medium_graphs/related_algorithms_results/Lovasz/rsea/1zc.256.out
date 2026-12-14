@@ -1,0 +1,8 @@
+******************** Computing graph: 1zc.256.txt
+Start time: 2026-11-19 13:47:24
+Related algorithm: R-SEA
+================== lb: 36 ub: 38 ================== at time: 1753ms
+[related:phase] save closed neighborhoods until the residual graph is a clique
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-11-19 14:12:24

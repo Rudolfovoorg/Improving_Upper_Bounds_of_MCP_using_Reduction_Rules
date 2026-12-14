@@ -1,0 +1,9 @@
+******************** Computing graph: brock200-3.txt
+Start time: 2026-11-18 23:23:22
+Related algorithm: R-SEA
+================== lb: 15 ub: 18 ================== at time: 28457ms
+[related:phase] save closed neighborhoods until the residual graph is a clique
+================== lb: 15 ub: 16 ================== at time: 356106ms
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-11-18 23:48:22

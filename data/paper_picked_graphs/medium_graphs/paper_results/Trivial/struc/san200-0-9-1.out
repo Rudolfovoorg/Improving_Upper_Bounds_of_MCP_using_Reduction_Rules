@@ -1,0 +1,44 @@
+******************** Computing graph: san200-0-9-1.txt
+Start time: 2026-11-08 11:31:40
+================== lb: 70 ub: 200 ================== at time: 
+[struction:start] n=200 m=17910 clique_reduced=0 lb=70 ub=200
+Start time: 2026-11-08 11:31:40
+[struction:end] n=218 m=20363 clique_reduced=1 time_s=0.028
+================== lb: 70 ub: 200 ================== at time: 28ms
+[struction:start] n=218 m=20363 clique_reduced=1 lb=70 ub=200
+Start time: 2026-11-08 11:31:40
+[struction:end] n=240 m=23677 clique_reduced=2 time_s=0.042
+================== lb: 70 ub: 200 ================== at time: 70ms
+[struction:start] n=240 m=23677 clique_reduced=2 lb=70 ub=200
+Start time: 2026-11-08 11:31:40
+[struction:end] n=288 m=31318 clique_reduced=3 time_s=0.064
+================== lb: 70 ub: 200 ================== at time: 135ms
+[struction:start] n=288 m=31318 clique_reduced=3 lb=70 ub=200
+Start time: 2026-11-08 11:31:40
+[struction:end] n=377 m=46927 clique_reduced=4 time_s=0.148
+================== lb: 70 ub: 200 ================== at time: 283ms
+[struction:start] n=377 m=46927 clique_reduced=4 lb=70 ub=200
+Start time: 2026-11-08 11:31:40
+[struction:end] n=559 m=86920 clique_reduced=5 time_s=0.424
+================== lb: 70 ub: 200 ================== at time: 707ms
+[struction:start] n=559 m=86920 clique_reduced=5 lb=70 ub=200
+Start time: 2026-11-08 11:31:41
+[struction:end] n=1190 m=196791 clique_reduced=6 time_s=1.729
+================== lb: 70 ub: 200 ================== at time: 2s 437ms
+[struction:start] n=1190 m=196791 clique_reduced=6 lb=70 ub=200
+Start time: 2026-11-08 11:31:43
+[struction:end] n=2634 m=484681 clique_reduced=7 time_s=17.947
+================== lb: 70 ub: 200 ================== at time: 20s 384ms
+[struction:start] n=2634 m=484681 clique_reduced=7 lb=70 ub=200
+Start time: 2026-11-08 11:32:00
+[struction:end] n=5958 m=1129904 clique_reduced=8 time_s=152.769
+================== lb: 70 ub: 200 ================== at time: 2m 53s 154ms
+[struction:start] n=5958 m=1129904 clique_reduced=8 lb=70 ub=200
+Start time: 2026-11-08 11:34:33
+[struction:end] n=22922 m=3993893 clique_reduced=9 time_s=1157.12
+================== lb: 70 ub: 200 ================== at time: 22m 10s 278ms
+[struction:start] n=22922 m=3993893 clique_reduced=9 lb=70 ub=200
+Start time: 2026-11-08 11:53:50
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-11-08 11:56:40

@@ -1,0 +1,20 @@
+******************** Computing graph: evil-N210-p98-myc5x42.txt
+Start time: 2026-11-19 01:03:49
+Related algorithm: SEA
+================== lb: 84 ub: 210 ================== at time: 0ms
+================== lb: 84 ub: 208 ================== at time: 0ms
+================== lb: 84 ub: 207 ================== at time: 0ms
+================== lb: 84 ub: 206 ================== at time: 0ms
+================== lb: 84 ub: 205 ================== at time: 0ms
+================== lb: 84 ub: 204 ================== at time: 0ms
+================== lb: 84 ub: 203 ================== at time: 0ms
+================== lb: 84 ub: 202 ================== at time: 0ms
+================== lb: 84 ub: 201 ================== at time: 0ms
+================== lb: 84 ub: 200 ================== at time: 0ms
+================== lb: 84 ub: 199 ================== at time: 0ms
+Final lower bound: 84
+Final upper bound: 199
+Status: completed
+Upper-bound calls: 2163
+Vertex eliminations: 10
+Execute time: : 

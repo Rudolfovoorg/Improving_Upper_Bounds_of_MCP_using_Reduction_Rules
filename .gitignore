@@ -23,6 +23,10 @@
 *.dll
 *.so.*
 
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
 
 # Fortran module files
 *.mod
@@ -47,7 +51,6 @@ build-*/
 CMakeFiles/
 CMakeCache.txt
 cmake_install.cmake
-Makefile
 install_manifest.txt
 compile_commands.json
 
@@ -71,3 +74,6 @@ Testing/
 .vscode/
 .agents/
 .codex/
+
+# Other
+v1.0.0-alpha.1.zip

@@ -1,0 +1,20 @@
+******************** Computing graph: gen200-p0-9-55.txt
+Start time: 2026-11-19 01:04:40
+Related algorithm: SEA
+================== lb: 55 ub: 71 ================== at time: 0ms
+================== lb: 55 ub: 70 ================== at time: 301ms
+================== lb: 55 ub: 68 ================== at time: 489ms
+================== lb: 55 ub: 67 ================== at time: 1504ms
+================== lb: 55 ub: 66 ================== at time: 1589ms
+================== lb: 55 ub: 65 ================== at time: 2265ms
+================== lb: 55 ub: 64 ================== at time: 2744ms
+================== lb: 55 ub: 63 ================== at time: 3186ms
+================== lb: 55 ub: 62 ================== at time: 3365ms
+================== lb: 55 ub: 61 ================== at time: 3593ms
+================== lb: 55 ub: 60 ================== at time: 3758ms
+Final lower bound: 55
+Final upper bound: 60
+Status: completed
+Upper-bound calls: 7842
+Vertex eliminations: 50
+Execute time: : 3s 758ms

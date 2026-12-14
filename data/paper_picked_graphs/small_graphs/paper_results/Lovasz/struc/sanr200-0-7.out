@@ -1,0 +1,7 @@
+******************** Computing graph: sanr200-0-7.txt
+Start time: 2026-11-13 21:58:38
+================== lb: 18 ub: 23 ================== at time: 13s 532ms
+[struction:start] n=200 m=13868 clique_reduced=0 lb=18 ub=23
+Start time: 2026-11-13 21:59:05
+[struction:end] n=674 m=52817 clique_reduced=1 time_s=0.188
+================== lb: 18 ub: 23 ================== at time: 27s 240ms

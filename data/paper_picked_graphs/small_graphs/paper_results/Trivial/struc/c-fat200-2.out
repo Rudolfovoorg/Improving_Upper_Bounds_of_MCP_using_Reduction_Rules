@@ -1,0 +1,20 @@
+******************** Computing graph: c-fat200-2.txt
+Start time: 2026-11-06 22:57:18
+================== lb: 24 ub: 200 ================== at time: 
+[struction:start] n=200 m=3235 clique_reduced=0 lb=24 ub=200
+Start time: 2026-11-06 22:57:18
+[struction:end] n=2553 m=21109 clique_reduced=1 time_s=0.05
+================== lb: 24 ub: 200 ================== at time: 50ms
+[struction:start] n=2553 m=21109 clique_reduced=1 lb=24 ub=200
+Start time: 2026-11-06 22:57:18
+[struction:end] n=19448 m=102311 clique_reduced=2 time_s=2.469
+================== lb: 24 ub: 200 ================== at time: 2s 519ms
+[struction:start] n=19448 m=102311 clique_reduced=2 lb=24 ub=200
+Start time: 2026-11-06 22:57:20
+[struction:end] n=98152 m=370624 clique_reduced=3 time_s=140.223
+================== lb: 24 ub: 200 ================== at time: 2m 22s 742ms
+[struction:start] n=98152 m=370624 clique_reduced=3 lb=24 ub=200
+Start time: 2026-11-06 22:59:41
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-11-06 23:22:18

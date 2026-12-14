@@ -1,0 +1,60 @@
+******************** Computing graph: hamming6-2.txt
+Start time: 2026-11-06 22:07:18
+================== lb: 32 ub: 64 ================== at time: 
+[struction:start] n=64 m=1824 clique_reduced=0 lb=32 ub=64
+Start time: 2026-11-06 22:07:18
+[struction:end] n=72 m=2180 clique_reduced=1 time_s=0
+================== lb: 32 ub: 64 ================== at time: 1ms
+[struction:start] n=72 m=2180 clique_reduced=1 lb=32 ub=64
+Start time: 2026-11-06 22:07:18
+[struction:end] n=80 m=2531 clique_reduced=2 time_s=0.001
+================== lb: 32 ub: 64 ================== at time: 2ms
+[struction:start] n=80 m=2531 clique_reduced=2 lb=32 ub=64
+Start time: 2026-11-06 22:07:18
+[struction:end] n=88 m=2946 clique_reduced=3 time_s=0.002
+================== lb: 32 ub: 64 ================== at time: 4ms
+[struction:start] n=88 m=2946 clique_reduced=3 lb=32 ub=64
+Start time: 2026-11-06 22:07:18
+[struction:end] n=96 m=3356 clique_reduced=4 time_s=0.003
+================== lb: 32 ub: 64 ================== at time: 7ms
+[struction:start] n=96 m=3356 clique_reduced=4 lb=32 ub=64
+Start time: 2026-11-06 22:07:18
+[struction:end] n=104 m=3830 clique_reduced=5 time_s=0.004
+================== lb: 32 ub: 64 ================== at time: 12ms
+[struction:start] n=104 m=3830 clique_reduced=5 lb=32 ub=64
+Start time: 2026-11-06 22:07:18
+[struction:end] n=112 m=4299 clique_reduced=6 time_s=0.005
+================== lb: 32 ub: 64 ================== at time: 18ms
+[struction:start] n=112 m=4299 clique_reduced=6 lb=32 ub=64
+Start time: 2026-11-06 22:07:18
+[struction:end] n=120 m=4832 clique_reduced=7 time_s=0.007
+================== lb: 32 ub: 64 ================== at time: 25ms
+[struction:start] n=120 m=4832 clique_reduced=7 lb=32 ub=64
+Start time: 2026-11-06 22:07:18
+[struction:end] n=128 m=5360 clique_reduced=8 time_s=0.008
+================== lb: 32 ub: 64 ================== at time: 33ms
+[struction:start] n=128 m=5360 clique_reduced=8 lb=32 ub=64
+Start time: 2026-11-06 22:07:18
+[struction:end] n=355 m=15250 clique_reduced=9 time_s=0.025
+================== lb: 32 ub: 64 ================== at time: 58ms
+[struction:start] n=355 m=15250 clique_reduced=9 lb=32 ub=64
+Start time: 2026-11-06 22:07:18
+[struction:end] n=585 m=25360 clique_reduced=10 time_s=0.283
+================== lb: 32 ub: 64 ================== at time: 342ms
+[struction:start] n=585 m=25360 clique_reduced=10 lb=32 ub=64
+Start time: 2026-11-06 22:07:18
+[struction:end] n=2548 m=72609 clique_reduced=11 time_s=1.87
+================== lb: 32 ub: 64 ================== at time: 2s 212ms
+[struction:start] n=2548 m=72609 clique_reduced=11 lb=32 ub=64
+Start time: 2026-11-06 22:07:20
+[struction:end] n=4571 m=114786 clique_reduced=12 time_s=23.449
+================== lb: 32 ub: 64 ================== at time: 25s 662ms
+[struction:start] n=4571 m=114786 clique_reduced=12 lb=32 ub=64
+Start time: 2026-11-06 22:07:43
+[struction:end] n=22318 m=288107 clique_reduced=13 time_s=168.062
+================== lb: 32 ub: 64 ================== at time: 3m 13s 725ms
+[struction:start] n=22318 m=288107 clique_reduced=13 lb=32 ub=64
+Start time: 2026-11-06 22:10:31
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-11-06 22:32:18

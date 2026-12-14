@@ -1,0 +1,32 @@
+******************** Computing graph: evil-N120-p98-chv12x10.txt
+Start time: 2026-11-18 19:02:49
+Related algorithm: R-SEA
+================== lb: 20 ub: 120 ================== at time: 0ms
+[related:phase] save closed neighborhoods until the residual graph is a clique
+================== lb: 20 ub: 113 ================== at time: 0ms
+================== lb: 20 ub: 112 ================== at time: 0ms
+================== lb: 20 ub: 111 ================== at time: 0ms
+================== lb: 20 ub: 110 ================== at time: 0ms
+================== lb: 20 ub: 109 ================== at time: 0ms
+================== lb: 20 ub: 108 ================== at time: 0ms
+================== lb: 20 ub: 107 ================== at time: 0ms
+================== lb: 20 ub: 106 ================== at time: 0ms
+[related:phase] apply SEA to saved subgraphs in nonincreasing bound order
+================== lb: 20 ub: 105 ================== at time: 0ms
+================== lb: 20 ub: 104 ================== at time: 0ms
+================== lb: 20 ub: 103 ================== at time: 0ms
+================== lb: 20 ub: 102 ================== at time: 0ms
+================== lb: 20 ub: 101 ================== at time: 0ms
+================== lb: 20 ub: 100 ================== at time: 0ms
+================== lb: 20 ub: 99 ================== at time: 0ms
+================== lb: 20 ub: 98 ================== at time: 0ms
+================== lb: 20 ub: 97 ================== at time: 1ms
+================== lb: 20 ub: 96 ================== at time: 1ms
+================== lb: 20 ub: 95 ================== at time: 1ms
+================== lb: 20 ub: 94 ================== at time: 1ms
+Final lower bound: 20
+Final upper bound: 94
+Status: completed
+Upper-bound calls: 22727
+Vertex eliminations: 269
+Execute time: : 1ms

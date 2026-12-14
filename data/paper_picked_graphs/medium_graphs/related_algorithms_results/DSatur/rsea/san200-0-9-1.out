@@ -1,0 +1,15 @@
+******************** Computing graph: san200-0-9-1.txt
+Start time: 2026-11-19 01:11:27
+Related algorithm: R-SEA
+================== lb: 70 ub: 73 ================== at time: 1ms
+[related:phase] save closed neighborhoods until the residual graph is a clique
+================== lb: 70 ub: 72 ================== at time: 2326ms
+================== lb: 70 ub: 71 ================== at time: 2812ms
+================== lb: 70 ub: 70 ================== at time: 3002ms
+Final lower bound: 70
+Final upper bound: 70
+Status: optimal
+Clique number: 70
+Upper-bound calls: 5820
+Vertex eliminations: 36
+Execute time: : 3s 2ms

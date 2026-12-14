@@ -1,37 +1,37 @@
 ******************** Computing graph: evil-N180-p98-chv12x15.txt
-Start time: 2026-05-31 14:33:26
+Start time: 2026-11-14 14:49:28
 ================== lb: 30 ub: 36 ================== at time: 189ms
 [struction:start] n=180 m=15166 clique_reduced=0 lb=30 ub=36
-Start time: 2026-05-31 14:33:26
-Start time: 2026-05-31 14:33:26
-Start time: 2026-05-31 14:33:26
-Start time: 2026-05-31 14:33:26
-Start time: 2026-05-31 14:33:26
-Start time: 2026-05-31 14:33:26
-Start time: 2026-05-31 14:33:26
-Start time: 2026-05-31 14:33:26
-[struction:end] n=182 m=14845 clique_reduced=7 time_s=0.104
+Start time: 2026-11-14 14:49:28
+Start time: 2026-11-14 14:49:28
+Start time: 2026-11-14 14:49:28
+Start time: 2026-11-14 14:49:28
+Start time: 2026-11-14 14:49:28
+Start time: 2026-11-14 14:49:28
+Start time: 2026-11-14 14:49:29
+Start time: 2026-11-14 14:49:29
+[struction:end] n=182 m=14845 clique_reduced=7 time_s=0.105
 
 ================== lb: 30 ub: 36 ================== at time: 294ms
-Start time: 2026-05-31 14:33:26
+Start time: 2026-11-14 14:49:29
 Vertex queue/removed:   0/182 - Edge queue/removed:     0/14845
-Execute time: : 7s 354ms
+Execute time: : 7s 377ms
 [truss] d=0 n=0 m=0
 
-================== lb: 30 ub: 35 ================== at time: 7s 648ms
-Start time: 2026-05-31 14:33:34
+================== lb: 30 ub: 35 ================== at time: 7s 671ms
+Start time: 2026-11-14 14:49:36
 Vertex queue/removed:   0/182 - Edge queue/removed:     0/14845
-Execute time: : 7s 362ms
+Execute time: : 7s 346ms
 [truss] d=0 n=0 m=0
 
-================== lb: 30 ub: 34 ================== at time: 15s 10ms
-Start time: 2026-05-31 14:33:41
+================== lb: 30 ub: 34 ================== at time: 15s 17ms
+Start time: 2026-11-14 14:49:43
 Vertex queue/removed:   0/182 - Edge queue/removed:     0/14845
-Execute time: : 10s 312ms
+Execute time: : 10s 280ms
 [truss] d=0 n=0 m=0
 
-================== lb: 30 ub: 33 ================== at time: 25s 323ms
-Start time: 2026-05-31 14:33:51
+================== lb: 30 ub: 33 ================== at time: 25s 298ms
+Start time: 2026-11-14 14:49:54
 
 [timeout] Terminated because time limit of 1500s was exceeded.
-Timestamp: 2026-05-31 14:58:26
+Timestamp: 2026-11-14 15:14:28

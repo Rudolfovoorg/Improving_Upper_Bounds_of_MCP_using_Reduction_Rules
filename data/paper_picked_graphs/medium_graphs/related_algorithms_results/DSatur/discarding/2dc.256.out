@@ -1,0 +1,14 @@
+******************** Computing graph: 2dc.256.txt
+Start time: 2026-11-17 20:35:47
+Related algorithm: DISCARDING
+================== lb: 7 ub: 10 ================== at time: 0ms
+================== lb: 7 ub: 9 ================== at time: 45ms
+================== lb: 7 ub: 8 ================== at time: 89ms
+================== lb: 7 ub: 7 ================== at time: 89ms
+Final lower bound: 7
+Final upper bound: 7
+Status: optimal
+Clique number: 7
+Upper-bound calls: 563
+Vertex eliminations: 254
+Execute time: : 89ms

@@ -1,0 +1,12 @@
+******************** Computing graph: c-fat200-5.txt
+Start time: 2026-11-18 19:14:38
+Related algorithm: SEA
+================== lb: 58 ub: 60 ================== at time: 17761ms
+================== lb: 58 ub: 58 ================== at time: 28992ms
+Final lower bound: 58
+Final upper bound: 58
+Status: optimal
+Clique number: 58
+Upper-bound calls: 201
+Vertex eliminations: 0
+Execute time: : 28s 992ms

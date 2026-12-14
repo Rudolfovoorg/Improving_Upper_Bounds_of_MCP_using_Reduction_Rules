@@ -1,0 +1,11 @@
+******************** Computing graph: hamming8-2.txt
+Start time: 2026-11-17 20:36:06
+Related algorithm: DISCARDING
+================== lb: 128 ub: 128 ================== at time: 1ms
+Final lower bound: 128
+Final upper bound: 128
+Status: optimal
+Clique number: 128
+Upper-bound calls: 1
+Vertex eliminations: 0
+Execute time: : 1ms

@@ -1,0 +1,9 @@
+******************** Computing graph: evil-N253-p98-myc11x23.txt
+Start time: 2026-11-19 14:12:24
+Related algorithm: R-SEA
+================== lb: 46 ub: 55 ================== at time: 606ms
+[related:phase] save closed neighborhoods until the residual graph is a clique
+================== lb: 46 ub: 54 ================== at time: 133502ms
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-11-19 14:37:24

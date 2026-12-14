@@ -1,0 +1,21 @@
+******************** Computing graph: hamming8-2.txt
+Start time: 2026-11-19 01:03:51
+Related algorithm: R-SEA
+================== lb: 128 ub: 256 ================== at time: 0ms
+[related:phase] save closed neighborhoods until the residual graph is a clique
+================== lb: 128 ub: 248 ================== at time: 0ms
+[related:phase] apply SEA to saved subgraphs in nonincreasing bound order
+================== lb: 128 ub: 247 ================== at time: 1ms
+================== lb: 128 ub: 246 ================== at time: 1ms
+================== lb: 128 ub: 245 ================== at time: 1ms
+================== lb: 128 ub: 244 ================== at time: 1ms
+================== lb: 128 ub: 243 ================== at time: 1ms
+================== lb: 128 ub: 242 ================== at time: 1ms
+================== lb: 128 ub: 241 ================== at time: 1ms
+================== lb: 128 ub: 240 ================== at time: 1ms
+Final lower bound: 128
+Final upper bound: 240
+Status: completed
+Upper-bound calls: 40429
+Vertex eliminations: 192
+Execute time: : 2ms

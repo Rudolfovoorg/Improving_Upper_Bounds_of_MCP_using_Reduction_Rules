@@ -1,0 +1,44 @@
+******************** Computing graph: C125-9.txt
+Start time: 2026-11-13 06:01:26
+================== lb: 34 ub: 37 ================== at time: 111ms
+[struction:start] n=125 m=6963 clique_reduced=0 lb=34 ub=37
+Start time: 2026-11-13 06:01:27
+[struction:end] n=129 m=7258 clique_reduced=1 time_s=0.006
+================== lb: 34 ub: 37 ================== at time: 220ms
+[struction:start] n=129 m=7258 clique_reduced=1 lb=34 ub=37
+Start time: 2026-11-13 06:01:27
+[struction:end] n=133 m=7564 clique_reduced=2 time_s=0.007
+================== lb: 34 ub: 37 ================== at time: 391ms
+[struction:start] n=133 m=7564 clique_reduced=2 lb=34 ub=37
+Start time: 2026-11-13 06:01:27
+[struction:end] n=137 m=7891 clique_reduced=3 time_s=0.008
+================== lb: 34 ub: 37 ================== at time: 636ms
+[struction:start] n=137 m=7891 clique_reduced=3 lb=34 ub=37
+Start time: 2026-11-13 06:01:27
+[struction:end] n=147 m=8769 clique_reduced=4 time_s=0.01
+================== lb: 34 ub: 37 ================== at time: 1s 4ms
+[struction:start] n=147 m=8769 clique_reduced=4 lb=34 ub=37
+Start time: 2026-11-13 06:01:28
+[struction:end] n=158 m=9730 clique_reduced=5 time_s=0.013
+================== lb: 34 ub: 37 ================== at time: 1s 803ms
+[struction:start] n=158 m=9730 clique_reduced=5 lb=34 ub=37
+Start time: 2026-11-13 06:01:30
+[struction:end] n=182 m=11840 clique_reduced=6 time_s=0.018
+================== lb: 34 ub: 37 ================== at time: 3s 402ms
+================== lb: 34 ub: 36 ================== at time: 10s 521ms
+[struction:start] n=182 m=11840 clique_reduced=6 lb=34 ub=36
+Start time: 2026-11-13 06:01:37
+[struction:end] n=211 m=14584 clique_reduced=7 time_s=0.031
+================== lb: 34 ub: 36 ================== at time: 10s 552ms
+[struction:start] n=211 m=14584 clique_reduced=7 lb=34 ub=36
+Start time: 2026-11-13 06:02:05
+[struction:end] n=260 m=19546 clique_reduced=8 time_s=0.054
+================== lb: 34 ub: 36 ================== at time: 38s 802ms
+[struction:start] n=260 m=19546 clique_reduced=8 lb=34 ub=36
+Start time: 2026-11-13 06:05:13
+[struction:end] n=332 m=26776 clique_reduced=9 time_s=0.116
+================== lb: 34 ub: 36 ================== at time: 3m 46s 542ms
+[struction:start] n=332 m=26776 clique_reduced=9 lb=34 ub=36
+Start time: 2026-11-13 06:23:08
+[struction:end] n=475 m=41011 clique_reduced=10 time_s=0.255
+================== lb: 34 ub: 36 ================== at time: 21m 41s 485ms

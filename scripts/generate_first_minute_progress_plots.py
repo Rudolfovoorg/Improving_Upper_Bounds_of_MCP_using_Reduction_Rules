@@ -15,6 +15,7 @@ from generate_paper_table import (
     load_graphs,
     parse_duration_seconds,
     parse_out_file,
+    result_path,
 )
 
 
@@ -25,6 +26,7 @@ Y_MAX_STEP = 50
 Y_MAX_HEADROOM = 1.05
 ALGORITHMS = (
     ("tc", "tc", "solid"),
+    ("struc", "rs", "dotted"),
     ("tc_struc", "tc+rs", "dashed"),
 )
 RE_TC_UB_WITH_D = re.compile(
@@ -60,10 +62,10 @@ class PlotPanel:
 
 
 PANEL_SPECS = (
-    ("small", "Trivial", "Small: Trivial", "blue"),
-    ("small", "Degree", "Small: Degree+Edge density", "red"),
-    ("medium", "Trivial", "Medium: Trivial", "blue"),
-    ("medium", "Degree", "Medium: Degree+Edge density", "red"),
+    ("small", "Trivial", r"Small: \texttt{trivial}", "blue"),
+    ("small", "Degree", r"Small: \texttt{degree+density}", "red"),
+    ("medium", "Trivial", r"Medium: \texttt{trivial}", "blue"),
+    ("medium", "Degree", r"Medium: \texttt{degree+density}", "red"),
 )
 
 
@@ -131,8 +133,8 @@ def load_samples(size: str, method: str, algorithm: str) -> list[RunSample]:
         if graph.omega is None or graph.omega <= 0:
             continue
 
-        path = results_dir / method / algorithm / f"{graph.name}.out"
-        run = parse_out_file(path)
+        path = result_path(results_dir, method, algorithm, graph.name)
+        run = parse_out_file(path, graph.omega)
         if run.initial_bound is None:
             continue
 
@@ -264,11 +266,13 @@ def legend_table() -> list[str]:
     lines: list[str] = []
     lines.append(r"    {\scriptsize")
     lines.append(r"        \setlength{\tabcolsep}{5pt}")
-    lines.append(r"        \begin{tabular}{c c}")
-    lines.append(r"            tc & tc+rs \\")
+    lines.append(r"        \begin{tabular}{c c c}")
+    lines.append(r"            \texttt{tc} & \texttt{rs} & \texttt{tc+rs} \\")
     lines.append(
         "            "
         + legend_sample("solid")
+        + " & "
+        + legend_sample("dotted")
         + " & "
         + legend_sample("dashed")
         + r" \\"
@@ -285,13 +289,13 @@ def build_tex(panels: list[PlotPanel]) -> str:
     lines.append(r"% Requires in the LaTeX preamble:")
     lines.append(r"% \usepackage{pgfplots}")
     lines.append(r"% \usepgfplotslibrary{groupplots}")
-    lines.append(r"\begin{figure}[ht]")
+    lines.append(r"\begin{figure}[!htbp]")
     lines.append(r"    \centering")
     lines.extend(legend_table())
     lines.append(r"    \begin{tikzpicture}")
     lines.append(r"        \begin{groupplot}[")
     lines.append(
-        r"            group style={group size=2 by 2, horizontal sep=1.0cm, vertical sep=1.45cm},"
+        r"            group style={group size=2 by 2, horizontal sep=1.0cm, vertical sep=1.85cm},"
     )
     lines.append(r"            width=0.47\textwidth,")
     lines.append(r"            height=0.31\textwidth,")
@@ -316,12 +320,13 @@ def build_tex(panels: list[PlotPanel]) -> str:
         r"        \path (group c1r1.north west) -- node[pos=0.5, xshift=-1.0cm, rotate=90, anchor=center] {Average gap above optimum (\%)} (group c1r2.south west);"
     )
     lines.append(
-        r"        \path (group c1r2.south west) -- node[pos=0.5, below=1.05cm, anchor=north] {Time (s); lower row: average $d$} (group c2r2.south east);"
+        r"        \path (group c1r2.south west) -- node[pos=0.5, below=1.05cm, anchor=north] {Time (s); lower row: average \(d\) for \texttt{tc}} (group c2r2.south east);"
     )
     lines.append(r"    \end{tikzpicture}")
     lines.append(
-        r"    \caption{Average upper-bound gap during the first minute for small and medium instances. Solid lines show tc, while dashed lines show tc+rs. Dots at time 0 mark the initial average gap. In each x-axis tick, the upper entry gives time in seconds and the lower entry gives the average current $d$ for tc.}"
+        r"    \caption{Average upper-bound gap during the first minute for \texttt{trivial} and \texttt{degree+density} on small and medium instances. At each \(x\)-axis tick, the upper entry gives time in seconds and the lower entry gives the average current \(d\) for \texttt{tc}.}"
     )
+    lines.append(r"    \label{plot:minute_progress}")
     lines.append(r"\end{figure}")
     lines.append("")
     return "\n".join(lines)

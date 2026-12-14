@@ -1,0 +1,10 @@
+******************** Computing graph: keller4.txt
+Start time: 2026-11-13 06:49:19
+================== lb: 11 ub: 14 ================== at time: 7s 671ms
+[struction:start] n=171 m=9435 clique_reduced=0 lb=11 ub=14
+Start time: 2026-11-13 06:49:34
+[struction:end] n=603 m=34803 clique_reduced=1 time_s=0.083
+================== lb: 11 ub: 14 ================== at time: 15s 393ms
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-11-13 07:14:19

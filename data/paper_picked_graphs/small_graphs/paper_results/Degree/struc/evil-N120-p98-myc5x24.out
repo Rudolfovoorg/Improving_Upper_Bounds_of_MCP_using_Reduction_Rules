@@ -1,0 +1,56 @@
+******************** Computing graph: evil-N120-p98-myc5x24.txt
+Start time: 2026-11-07 08:59:05
+================== lb: 48 ub: 118 ================== at time: 
+[struction:start] n=120 m=6904 clique_reduced=0 lb=48 ub=118
+Start time: 2026-11-07 08:59:05
+Start time: 2026-11-07 08:59:05
+Start time: 2026-11-07 08:59:05
+Start time: 2026-11-07 08:59:05
+Start time: 2026-11-07 08:59:05
+Start time: 2026-11-07 08:59:05
+Start time: 2026-11-07 08:59:06
+Start time: 2026-11-07 08:59:06
+Start time: 2026-11-07 08:59:06
+Start time: 2026-11-07 08:59:06
+Start time: 2026-11-07 08:59:06
+Start time: 2026-11-07 08:59:06
+Start time: 2026-11-07 08:59:06
+Start time: 2026-11-07 08:59:06
+Start time: 2026-11-07 08:59:06
+Start time: 2026-11-07 08:59:06
+Start time: 2026-11-07 08:59:06
+Start time: 2026-11-07 08:59:06
+Start time: 2026-11-07 08:59:06
+Start time: 2026-11-07 08:59:06
+Start time: 2026-11-07 08:59:06
+Start time: 2026-11-07 08:59:06
+Start time: 2026-11-07 08:59:06
+Start time: 2026-11-07 08:59:06
+Start time: 2026-11-07 08:59:06
+Start time: 2026-11-07 08:59:06
+Start time: 2026-11-07 08:59:06
+Start time: 2026-11-07 08:59:06
+Start time: 2026-11-07 08:59:06
+Start time: 2026-11-07 08:59:06
+Start time: 2026-11-07 08:59:06
+Start time: 2026-11-07 08:59:06
+Start time: 2026-11-07 08:59:06
+Start time: 2026-11-07 08:59:06
+Start time: 2026-11-07 08:59:06
+Start time: 2026-11-07 08:59:06
+Start time: 2026-11-07 08:59:06
+Start time: 2026-11-07 08:59:06
+Start time: 2026-11-07 08:59:06
+Start time: 2026-11-07 08:59:06
+Start time: 2026-11-07 08:59:06
+Start time: 2026-11-07 08:59:06
+Start time: 2026-11-07 08:59:06
+Start time: 2026-11-07 08:59:06
+Start time: 2026-11-07 08:59:06
+Start time: 2026-11-07 08:59:06
+Start time: 2026-11-07 08:59:06
+[struction:end] n=3 m=0 clique_reduced=47 time_s=0.116
+================== lb: 48 ub: 118 ================== at time: 116ms
+Clique number: 48
+Clique vertices (starting with 1): [48, 32, 16, 104, 89, 101, 88, 100, 64, 4, 108, 76, 92, 34, 59, 111, 56, 85, 36, 5, 44, 103, 18, 30, 118, 120, 25, 94, 102, 73, 116, 81, 75, 29, 47, 98, 41, 37, 24, 46, 23, 21, 14, 39, 6, 3, 7, 1]
+Execute time: : 116ms

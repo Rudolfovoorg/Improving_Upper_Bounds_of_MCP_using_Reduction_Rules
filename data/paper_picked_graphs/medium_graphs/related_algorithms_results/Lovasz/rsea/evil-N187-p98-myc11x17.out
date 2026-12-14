@@ -1,0 +1,10 @@
+******************** Computing graph: evil-N187-p98-myc11x17.txt
+Start time: 2026-11-19 09:04:03
+Related algorithm: R-SEA
+================== lb: 34 ub: 40 ================== at time: 204ms
+[related:phase] save closed neighborhoods until the residual graph is a clique
+================== lb: 34 ub: 39 ================== at time: 252149ms
+[related:phase] apply SEA to saved subgraphs in nonincreasing bound order
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-11-19 09:29:03

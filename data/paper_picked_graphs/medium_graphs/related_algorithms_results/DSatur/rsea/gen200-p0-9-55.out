@@ -1,0 +1,26 @@
+******************** Computing graph: gen200-p0-9-55.txt
+Start time: 2026-11-19 01:10:33
+Related algorithm: R-SEA
+================== lb: 55 ub: 71 ================== at time: 1ms
+[related:phase] save closed neighborhoods until the residual graph is a clique
+================== lb: 55 ub: 70 ================== at time: 302ms
+================== lb: 55 ub: 68 ================== at time: 491ms
+================== lb: 55 ub: 67 ================== at time: 1509ms
+================== lb: 55 ub: 66 ================== at time: 1594ms
+================== lb: 55 ub: 65 ================== at time: 2270ms
+================== lb: 55 ub: 64 ================== at time: 2749ms
+================== lb: 55 ub: 63 ================== at time: 3192ms
+================== lb: 55 ub: 62 ================== at time: 3370ms
+================== lb: 55 ub: 61 ================== at time: 3599ms
+================== lb: 55 ub: 60 ================== at time: 3764ms
+[related:phase] apply SEA to saved subgraphs in nonincreasing bound order
+================== lb: 55 ub: 59 ================== at time: 7154ms
+================== lb: 55 ub: 58 ================== at time: 27354ms
+================== lb: 55 ub: 57 ================== at time: 40028ms
+================== lb: 55 ub: 56 ================== at time: 52784ms
+Final lower bound: 55
+Final upper bound: 56
+Status: completed
+Upper-bound calls: 145345
+Vertex eliminations: 1191
+Execute time: : 53s 590ms

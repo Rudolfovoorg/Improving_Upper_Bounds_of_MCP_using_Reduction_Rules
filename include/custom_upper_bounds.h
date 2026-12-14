@@ -20,7 +20,7 @@ struct DSaturUpperBound : public CliqueUpperBound {
     int compute_impl(const Graph& G, const dbs_t& vertices) override;
 };
 
-// Lovasz theta upper bound via MOSEK SDP.
+// Lovasz theta upper bound via MOSEK SDP, verified after early termination.
 struct MosekThetaUpperBound : public CliqueUpperBound {
     // Optional solver knobs. Zero means to use the project default.
     int num_threads = 0;         // 0 = use MOSEK_THREAD_LIMIT
@@ -30,7 +30,7 @@ struct MosekThetaUpperBound : public CliqueUpperBound {
     virtual ~MosekThetaUpperBound() = default;
 };
 
-// Strict vector-coloring upper bound via MOSEK SDP.
+// Strict vector-coloring upper bound via MOSEK SDP, verified after termination.
 struct MosekVectorColorUpperBound : public CliqueUpperBound {
     int num_threads = 0;         // 0 = use MOSEK_THREAD_LIMIT
     int max_iters   = 0;         // 0 = no explicit limit

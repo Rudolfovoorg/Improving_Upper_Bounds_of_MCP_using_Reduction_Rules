@@ -1,0 +1,20 @@
+******************** Computing graph: p-hat300-1.txt
+Start time: 2026-11-18 19:04:36
+Related algorithm: R-SEA
+================== lb: 8 ub: 22 ================== at time: 0ms
+[related:phase] save closed neighborhoods until the residual graph is a clique
+================== lb: 8 ub: 14 ================== at time: 31ms
+================== lb: 8 ub: 13 ================== at time: 48ms
+================== lb: 8 ub: 12 ================== at time: 737ms
+================== lb: 8 ub: 11 ================== at time: 840ms
+================== lb: 8 ub: 10 ================== at time: 906ms
+================== lb: 8 ub: 9 ================== at time: 911ms
+[related:phase] apply SEA to saved subgraphs in nonincreasing bound order
+================== lb: 8 ub: 8 ================== at time: 1550ms
+Final lower bound: 8
+Final upper bound: 8
+Status: optimal
+Clique number: 8
+Upper-bound calls: 49327
+Vertex eliminations: 3227
+Execute time: : 1s 550ms

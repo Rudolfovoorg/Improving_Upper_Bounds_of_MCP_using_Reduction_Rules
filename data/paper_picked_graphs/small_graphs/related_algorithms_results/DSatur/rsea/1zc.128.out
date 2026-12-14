@@ -1,0 +1,16 @@
+******************** Computing graph: 1zc.128.txt
+Start time: 2026-11-18 19:03:49
+Related algorithm: R-SEA
+================== lb: 18 ub: 28 ================== at time: 0ms
+[related:phase] save closed neighborhoods until the residual graph is a clique
+================== lb: 18 ub: 27 ================== at time: 358ms
+================== lb: 18 ub: 26 ================== at time: 463ms
+================== lb: 18 ub: 25 ================== at time: 516ms
+[related:phase] apply SEA to saved subgraphs in nonincreasing bound order
+================== lb: 18 ub: 24 ================== at time: 2297ms
+Final lower bound: 18
+Final upper bound: 24
+Status: completed
+Upper-bound calls: 17295
+Vertex eliminations: 250
+Execute time: : 2s 315ms

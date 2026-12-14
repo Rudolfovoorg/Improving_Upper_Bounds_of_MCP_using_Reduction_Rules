@@ -1,29 +1,29 @@
 ******************** Computing graph: evil-N125-p98-s3m25x5.txt
-Start time: 2026-05-31 22:07:06
--------------->Current upperbound is: 25 at d: 0 (lowerbound: 20) at time: 110ms
-Start time: 2026-05-31 22:07:07
+Start time: 2026-11-13 02:18:38
+-------------->Current upperbound is: 25 at d: 0 (lowerbound: 20) at time: 111ms
+Start time: 2026-11-13 02:18:38
 Vertex queue/removed:   0/125 - Edge queue/removed:    0/6877
-Execute time: : 1s 987ms
--------------->Current upperbound is: 24 at d: 0 (lowerbound: 20) at time: 2s 98ms
-Start time: 2026-05-31 22:07:09
+Execute time: : 1s 980ms
+-------------->Current upperbound is: 24 at d: 0 (lowerbound: 20) at time: 2s 92ms
+Start time: 2026-11-13 02:18:40
 Vertex queue/removed:   0/125 - Edge queue/removed:    0/6877
-Execute time: : 1s 989ms
--------------->Current upperbound is: 23 at d: 0 (lowerbound: 20) at time: 4s 88ms
-Start time: 2026-05-31 22:07:11
+Execute time: : 1s 980ms
+-------------->Current upperbound is: 23 at d: 0 (lowerbound: 20) at time: 4s 72ms
+Start time: 2026-11-13 02:18:42
 Vertex queue/removed:   0/125 - Edge queue/removed:    0/6877
-Execute time: : 42s 30ms
--------------->Current upperbound is: 22 at d: 0 (lowerbound: 20) at time: 46s 119ms
-Start time: 2026-05-31 22:07:53
+Execute time: : 41s 846ms
+-------------->Current upperbound is: 22 at d: 0 (lowerbound: 20) at time: 45s 919ms
+Start time: 2026-11-13 02:19:24
 Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
-Execute time: : 5m 11s 708ms
+Execute time: : 5m 10s 877ms
 ==============> Incrementing d to 1
--------------->Current upperbound is: 22 at d: 1 (lowerbound: 20) at time: 5m 57s 928ms
-Start time: 2026-05-31 22:13:04
+-------------->Current upperbound is: 22 at d: 1 (lowerbound: 20) at time: 5m 56s 897ms
+Start time: 2026-11-13 02:24:35
 Vertex queue/removed:   0/  0 - Edge queue/removed:    0/   0
-Execute time: : 8m 31s 431ms
+Execute time: : 8m 29s 392ms
 ==============> Incrementing d to 2
--------------->Current upperbound is: 22 at d: 2 (lowerbound: 20) at time: 14m 29s 460ms
-Start time: 2026-05-31 22:21:36
+-------------->Current upperbound is: 22 at d: 2 (lowerbound: 20) at time: 14m 26s 390ms
+Start time: 2026-11-13 02:33:04
 
 [timeout] Terminated because time limit of 1500s was exceeded.
-Timestamp: 2026-05-31 22:32:06
+Timestamp: 2026-11-13 02:43:38

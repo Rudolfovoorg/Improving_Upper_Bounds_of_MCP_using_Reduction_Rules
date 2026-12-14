@@ -1,0 +1,23 @@
+******************** Computing graph: evil-N150-p98-s3m25x6.txt
+Start time: 2026-11-18 19:04:18
+Related algorithm: R-SEA
+================== lb: 24 ub: 50 ================== at time: 0ms
+[related:phase] save closed neighborhoods until the residual graph is a clique
+================== lb: 24 ub: 49 ================== at time: 46ms
+================== lb: 24 ub: 48 ================== at time: 85ms
+================== lb: 24 ub: 47 ================== at time: 162ms
+================== lb: 24 ub: 46 ================== at time: 307ms
+================== lb: 24 ub: 45 ================== at time: 412ms
+================== lb: 24 ub: 43 ================== at time: 642ms
+[related:phase] apply SEA to saved subgraphs in nonincreasing bound order
+================== lb: 24 ub: 42 ================== at time: 2117ms
+================== lb: 24 ub: 41 ================== at time: 3242ms
+================== lb: 24 ub: 40 ================== at time: 6212ms
+================== lb: 24 ub: 39 ================== at time: 7095ms
+================== lb: 24 ub: 38 ================== at time: 9442ms
+Final lower bound: 24
+Final upper bound: 38
+Status: completed
+Upper-bound calls: 43950
+Vertex eliminations: 454
+Execute time: : 9s 628ms

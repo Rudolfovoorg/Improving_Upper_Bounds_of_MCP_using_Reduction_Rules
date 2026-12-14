@@ -1,0 +1,9 @@
+******************** Computing graph: sanr200-0-7.txt
+Start time: 2026-11-19 00:13:22
+Related algorithm: R-SEA
+================== lb: 18 ub: 23 ================== at time: 13626ms
+[related:phase] save closed neighborhoods until the residual graph is a clique
+================== lb: 18 ub: 21 ================== at time: 368346ms
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-11-19 00:38:22

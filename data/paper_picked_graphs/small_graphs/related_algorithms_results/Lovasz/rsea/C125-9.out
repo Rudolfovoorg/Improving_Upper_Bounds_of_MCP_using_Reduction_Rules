@@ -1,0 +1,16 @@
+******************** Computing graph: C125-9.txt
+Start time: 2026-11-18 21:52:22
+Related algorithm: R-SEA
+================== lb: 34 ub: 37 ================== at time: 112ms
+[related:phase] save closed neighborhoods until the residual graph is a clique
+================== lb: 34 ub: 36 ================== at time: 75804ms
+================== lb: 34 ub: 35 ================== at time: 119697ms
+[related:phase] apply SEA to saved subgraphs in nonincreasing bound order
+================== lb: 34 ub: 34 ================== at time: 198266ms
+Final lower bound: 34
+Final upper bound: 34
+Status: optimal
+Clique number: 34
+Upper-bound calls: 7647
+Vertex eliminations: 118
+Execute time: : 3m 18s 266ms

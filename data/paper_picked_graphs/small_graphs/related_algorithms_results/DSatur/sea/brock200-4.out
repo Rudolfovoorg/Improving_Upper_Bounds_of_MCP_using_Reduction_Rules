@@ -1,0 +1,20 @@
+******************** Computing graph: brock200-4.txt
+Start time: 2026-11-18 19:03:10
+Related algorithm: SEA
+================== lb: 17 ub: 43 ================== at time: 0ms
+================== lb: 17 ub: 37 ================== at time: 60ms
+================== lb: 17 ub: 36 ================== at time: 97ms
+================== lb: 17 ub: 35 ================== at time: 130ms
+================== lb: 17 ub: 34 ================== at time: 475ms
+================== lb: 17 ub: 33 ================== at time: 755ms
+================== lb: 17 ub: 32 ================== at time: 1257ms
+================== lb: 17 ub: 31 ================== at time: 1496ms
+================== lb: 17 ub: 30 ================== at time: 1607ms
+================== lb: 17 ub: 29 ================== at time: 1801ms
+================== lb: 17 ub: 28 ================== at time: 1953ms
+Final lower bound: 17
+Final upper bound: 28
+Status: completed
+Upper-bound calls: 7688
+Vertex eliminations: 73
+Execute time: : 1s 953ms

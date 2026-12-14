@@ -1,0 +1,40 @@
+******************** Computing graph: sanr200-0-9.txt
+Start time: 2026-11-08 22:08:16
+================== lb: 42 ub: 189 ================== at time: 
+[struction:start] n=200 m=17863 clique_reduced=0 lb=42 ub=189
+Start time: 2026-11-08 22:08:16
+[struction:end] n=231 m=22396 clique_reduced=1 time_s=0.032
+================== lb: 42 ub: 189 ================== at time: 32ms
+[struction:start] n=231 m=22396 clique_reduced=1 lb=42 ub=189
+Start time: 2026-11-08 22:08:16
+[struction:end] n=267 m=28003 clique_reduced=2 time_s=0.054
+================== lb: 42 ub: 189 ================== at time: 87ms
+[struction:start] n=267 m=28003 clique_reduced=2 lb=42 ub=189
+Start time: 2026-11-08 22:08:16
+[struction:end] n=307 m=35288 clique_reduced=3 time_s=0.098
+================== lb: 42 ub: 189 ================== at time: 186ms
+[struction:start] n=307 m=35288 clique_reduced=3 lb=42 ub=189
+Start time: 2026-11-08 22:08:16
+[struction:end] n=385 m=51238 clique_reduced=4 time_s=0.181
+================== lb: 42 ub: 189 ================== at time: 367ms
+[struction:start] n=385 m=51238 clique_reduced=4 lb=42 ub=189
+Start time: 2026-11-08 22:08:16
+[struction:end] n=568 m=90654 clique_reduced=5 time_s=0.42
+================== lb: 42 ub: 189 ================== at time: 788ms
+[struction:start] n=568 m=90654 clique_reduced=5 lb=42 ub=189
+Start time: 2026-11-08 22:08:17
+[struction:end] n=1191 m=203916 clique_reduced=6 time_s=1.776
+================== lb: 42 ub: 189 ================== at time: 2s 564ms
+[struction:start] n=1191 m=203916 clique_reduced=6 lb=42 ub=189
+Start time: 2026-11-08 22:08:18
+[struction:end] n=2817 m=485981 clique_reduced=7 time_s=17.398
+================== lb: 42 ub: 189 ================== at time: 19s 963ms
+[struction:start] n=2817 m=485981 clique_reduced=7 lb=42 ub=189
+Start time: 2026-11-08 22:08:36
+[struction:end] n=7847 m=1410764 clique_reduced=8 time_s=204.686
+================== lb: 42 ub: 189 ================== at time: 3m 44s 650ms
+[struction:start] n=7847 m=1410764 clique_reduced=8 lb=42 ub=189
+Start time: 2026-11-08 22:12:00
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-11-08 22:33:16

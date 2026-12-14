@@ -1,0 +1,13 @@
+******************** Computing graph: sanr400-0-5.txt
+Start time: 2026-11-09 19:09:54
+================== lb: 13 ub: 56 ================== at time: 1ms
+[struction:start] n=400 m=39984 clique_reduced=0 lb=13 ub=56
+Start time: 2026-11-09 19:09:54
+[struction:end] n=7124 m=507126 clique_reduced=1 time_s=6.237
+================== lb: 13 ub: 56 ================== at time: 6s 240ms
+================== lb: 13 ub: 38 ================== at time: 6s 282ms
+[struction:start] n=7124 m=507126 clique_reduced=1 lb=13 ub=38
+Start time: 2026-11-09 19:10:00
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-11-09 19:34:54

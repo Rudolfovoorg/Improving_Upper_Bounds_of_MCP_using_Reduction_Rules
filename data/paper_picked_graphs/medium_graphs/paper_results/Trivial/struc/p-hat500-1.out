@@ -1,0 +1,12 @@
+******************** Computing graph: p-hat500-1.txt
+Start time: 2026-11-08 18:36:42
+================== lb: 9 ub: 500 ================== at time: 
+[struction:start] n=500 m=31569 clique_reduced=0 lb=9 ub=500
+Start time: 2026-11-08 18:36:42
+[struction:end] n=10410 m=242804 clique_reduced=1 time_s=4.803
+================== lb: 9 ub: 500 ================== at time: 4s 803ms
+[struction:start] n=10410 m=242804 clique_reduced=1 lb=9 ub=500
+Start time: 2026-11-08 18:36:47
+
+[timeout] Terminated because time limit of 1500s was exceeded.
+Timestamp: 2026-11-08 19:01:42

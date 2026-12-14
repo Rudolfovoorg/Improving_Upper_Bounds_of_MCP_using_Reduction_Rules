@@ -1,0 +1,35 @@
+******************** Computing graph: evil-N154-p98-myc11x14.txt
+Start time: 2026-11-18 19:02:55
+Related algorithm: R-SEA
+================== lb: 28 ub: 149 ================== at time: 0ms
+[related:phase] save closed neighborhoods until the residual graph is a clique
+================== lb: 28 ub: 144 ================== at time: 0ms
+================== lb: 28 ub: 143 ================== at time: 1ms
+================== lb: 28 ub: 142 ================== at time: 2ms
+================== lb: 28 ub: 141 ================== at time: 2ms
+================== lb: 28 ub: 140 ================== at time: 3ms
+================== lb: 28 ub: 139 ================== at time: 3ms
+================== lb: 28 ub: 138 ================== at time: 4ms
+================== lb: 28 ub: 137 ================== at time: 5ms
+================== lb: 28 ub: 136 ================== at time: 6ms
+================== lb: 28 ub: 135 ================== at time: 7ms
+================== lb: 28 ub: 134 ================== at time: 8ms
+[related:phase] apply SEA to saved subgraphs in nonincreasing bound order
+================== lb: 28 ub: 133 ================== at time: 36ms
+================== lb: 28 ub: 132 ================== at time: 50ms
+================== lb: 28 ub: 131 ================== at time: 69ms
+================== lb: 28 ub: 130 ================== at time: 81ms
+================== lb: 28 ub: 129 ================== at time: 93ms
+================== lb: 28 ub: 128 ================== at time: 98ms
+================== lb: 28 ub: 127 ================== at time: 104ms
+================== lb: 28 ub: 126 ================== at time: 110ms
+================== lb: 28 ub: 125 ================== at time: 120ms
+================== lb: 28 ub: 124 ================== at time: 125ms
+================== lb: 28 ub: 123 ================== at time: 130ms
+================== lb: 28 ub: 122 ================== at time: 135ms
+Final lower bound: 28
+Final upper bound: 122
+Status: completed
+Upper-bound calls: 37384
+Vertex eliminations: 347
+Execute time: : 139ms

@@ -12,7 +12,7 @@ from pathlib import Path
 SCRIPT_DIR = Path(__file__).resolve().parent
 REPO_ROOT = SCRIPT_DIR.parent
 OUTPUT_DIR = SCRIPT_DIR / "generated"
-DEFAULT_OUTPUT = OUTPUT_DIR / "dsatur_lovasz_density_heatmap.tex"
+DEFAULT_OUTPUT = OUTPUT_DIR / "heatmap_comparison.tex"
 DEFAULT_BUCKET_COUNT = 10
 TIME_LIMIT_SECONDS = 1500.0
 MIN_REPORTED_SECONDS = 0.001
@@ -445,7 +445,7 @@ def bucket_label(index: int, bucket_count: int) -> str:
     lower = index / bucket_count
     upper = (index + 1) / bucket_count
     right = "]" if index == bucket_count - 1 else ")"
-    return rf"$[{lower:.1f},{upper:.1f}{right}$"
+    return rf"\([{lower:.1f},{upper:.1f}{right}\)"
 
 
 def cell_fill(count: BucketCount) -> str:
@@ -475,8 +475,8 @@ def format_ratio(stats: RatioStats) -> str:
         integer_part, dot, decimal_part = value.partition(".")
         value = f"{int(integer_part):,}{dot}{decimal_part}"
 
-    prefix = r"$>$" if stats.lower_bound_count else ""
-    return f"{prefix}{value}x"
+    prefix = r"\(>\)" if stats.lower_bound_count else ""
+    return rf"{prefix}{value}\(\times\)"
 
 
 def build_tex(data: HeatmapData, bucket_count: int) -> str:
@@ -490,14 +490,15 @@ def build_tex(data: HeatmapData, bucket_count: int) -> str:
     row_order = ("Small", "Medium", "Combined")
     ratio_rows = (
         ("Avg. speedup", data.speedups),
-        ("Avg. slowup", data.slowups),
+        ("Avg. slowdown", data.slowups),
     )
 
     lines: list[str] = []
     lines.append(r"% Requires in the LaTeX preamble:")
     lines.append(r"% \usepackage{tikz}")
-    lines.append(r"\begin{figure}[ht]")
+    lines.append(r"\begin{figure}[!htbp]")
     lines.append(r"    \centering")
+    lines.append(r"    \begin{adjustbox}{max width=\textwidth}")
     lines.append(r"    \begin{tikzpicture}[")
     lines.append(r"        celltext/.style={font=\scriptsize, text=black, fill=white, fill opacity=0.86, text opacity=1, inner sep=1.1pt},")
     lines.append(r"        rowlabel/.style={font=\small, anchor=east},")
@@ -563,11 +564,18 @@ def build_tex(data: HeatmapData, bucket_count: int) -> str:
         r"{larger fraction of wins};"
     )
     lines.append(r"    \end{tikzpicture}")
+    lines.append(r"    \end{adjustbox}")
     lines.append(
-        r"    \caption{DSatur tc+rs wins over Lovasz initial-bound computation by edge-density bucket. The bottom rows give arithmetic mean speedup and slowup factors over the combined data. A leading \textgreater{} indicates a lower bound: for speedups, the Lovasz run did not produce an initial bound; for slowups, the DSatur tc+rs run did not reach the target bound.}"
+        r"    \caption{Comparison between \texttt{dsatur} with \texttt{tc+rs} and direct computation of the initial \texttt{sdp} bound, grouped by edge-density bucket. The bottom rows report mean speedup and slowdown factors. For speedups, a leading \textgreater{} means that the \texttt{sdp} run did not finish within the time limit, so the reported speedup is only a lower bound. For slowdowns, the same leading symbol means that \texttt{dsatur} with \texttt{tc+rs} did not reach the target bound within the time limit, so the reported slowdown is only a lower bound.}"
     )
     lines.append(r"    \label{plot:heatmap}")
     lines.append(r"\end{figure}")
+    lines.append("")
+    lines.append("")
+    lines.append("")
+    lines.append(
+        r"%Comparison of \texttt{dsatur} with \texttt{tc+rs} against the direct computation of the initial \texttt{sdp} bound, grouped by edge-density bucket. The bottom rows report the arithmetic mean speedup and slowdown factors over the combined data. Speedups exclude instances for which no initial \texttt{sdp} bound was obtained. A leading \textgreater{} indicates a lower bound caused by a \texttt{dsatur} with \texttt{tc+rs} run that did not reach the target bound."
+    )
     return "\n".join(lines) + "\n"
 
 

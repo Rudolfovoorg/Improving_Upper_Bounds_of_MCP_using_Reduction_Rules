@@ -1,0 +1,61 @@
+******************** Computing graph: evil-N180-p98-myc5x36.txt
+Start time: 2026-11-14 08:19:32
+================== lb: 72 ub: 77 ================== at time: 138ms
+[struction:start] n=180 m=15671 clique_reduced=0 lb=72 ub=77
+Start time: 2026-11-14 08:19:32
+Start time: 2026-11-14 08:19:32
+Start time: 2026-11-14 08:19:32
+Start time: 2026-11-14 08:19:32
+Start time: 2026-11-14 08:19:32
+Start time: 2026-11-14 08:19:32
+Start time: 2026-11-14 08:19:32
+Start time: 2026-11-14 08:19:32
+Start time: 2026-11-14 08:19:32
+Start time: 2026-11-14 08:19:32
+Start time: 2026-11-14 08:19:32
+Start time: 2026-11-14 08:19:32
+Start time: 2026-11-14 08:19:32
+Start time: 2026-11-14 08:19:32
+Start time: 2026-11-14 08:19:32
+Start time: 2026-11-14 08:19:32
+Start time: 2026-11-14 08:19:32
+Start time: 2026-11-14 08:19:32
+Start time: 2026-11-14 08:19:32
+Start time: 2026-11-14 08:19:32
+Start time: 2026-11-14 08:19:32
+Start time: 2026-11-14 08:19:32
+Start time: 2026-11-14 08:19:32
+Start time: 2026-11-14 08:19:32
+Start time: 2026-11-14 08:19:32
+Start time: 2026-11-14 08:19:32
+Start time: 2026-11-14 08:19:32
+Start time: 2026-11-14 08:19:32
+Start time: 2026-11-14 08:19:32
+Start time: 2026-11-14 08:19:32
+Start time: 2026-11-14 08:19:32
+Start time: 2026-11-14 08:19:32
+Start time: 2026-11-14 08:19:32
+Start time: 2026-11-14 08:19:32
+Start time: 2026-11-14 08:19:32
+Start time: 2026-11-14 08:19:32
+Start time: 2026-11-14 08:19:32
+Start time: 2026-11-14 08:19:32
+Start time: 2026-11-14 08:19:32
+Start time: 2026-11-14 08:19:32
+Start time: 2026-11-14 08:19:32
+Start time: 2026-11-14 08:19:32
+Start time: 2026-11-14 08:19:32
+Start time: 2026-11-14 08:19:32
+Start time: 2026-11-14 08:19:32
+Start time: 2026-11-14 08:19:32
+Start time: 2026-11-14 08:19:32
+Start time: 2026-11-14 08:19:32
+Start time: 2026-11-14 08:19:32
+Start time: 2026-11-14 08:19:32
+Start time: 2026-11-14 08:19:33
+[struction:end] n=254 m=14368 clique_reduced=50 time_s=0.519
+================== lb: 72 ub: 77 ================== at time: 787ms
+================== lb: 72 ub: 72 ================== at time: 3m 12s 789ms
+Clique number: 72
+Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Execute time: : 3m 12s 789ms

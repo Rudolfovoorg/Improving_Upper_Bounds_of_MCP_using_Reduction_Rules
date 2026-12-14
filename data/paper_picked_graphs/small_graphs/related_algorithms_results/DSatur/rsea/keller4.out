@@ -1,0 +1,23 @@
+******************** Computing graph: keller4.txt
+Start time: 2026-11-18 19:04:01
+Related algorithm: R-SEA
+================== lb: 11 ub: 24 ================== at time: 0ms
+[related:phase] save closed neighborhoods until the residual graph is a clique
+================== lb: 11 ub: 22 ================== at time: 32ms
+================== lb: 11 ub: 21 ================== at time: 171ms
+================== lb: 11 ub: 20 ================== at time: 209ms
+================== lb: 11 ub: 19 ================== at time: 647ms
+================== lb: 11 ub: 18 ================== at time: 754ms
+================== lb: 11 ub: 17 ================== at time: 928ms
+================== lb: 11 ub: 16 ================== at time: 1005ms
+[related:phase] apply SEA to saved subgraphs in nonincreasing bound order
+================== lb: 11 ub: 15 ================== at time: 3845ms
+================== lb: 11 ub: 14 ================== at time: 8521ms
+================== lb: 11 ub: 13 ================== at time: 10570ms
+================== lb: 11 ub: 12 ================== at time: 11401ms
+Final lower bound: 11
+Final upper bound: 12
+Status: completed
+Upper-bound calls: 177951
+Vertex eliminations: 4587
+Execute time: : 11s 417ms

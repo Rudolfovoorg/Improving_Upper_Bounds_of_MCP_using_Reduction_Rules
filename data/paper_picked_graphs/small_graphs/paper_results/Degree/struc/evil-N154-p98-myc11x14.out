@@ -1,0 +1,36 @@
+******************** Computing graph: evil-N154-p98-myc11x14.txt
+Start time: 2026-11-07 12:19:07
+================== lb: 28 ub: 149 ================== at time: 
+[struction:start] n=154 m=11080 clique_reduced=0 lb=28 ub=149
+Start time: 2026-11-07 12:19:07
+Start time: 2026-11-07 12:19:07
+Start time: 2026-11-07 12:19:07
+Start time: 2026-11-07 12:19:07
+Start time: 2026-11-07 12:19:07
+Start time: 2026-11-07 12:19:07
+Start time: 2026-11-07 12:19:07
+Start time: 2026-11-07 12:19:07
+Start time: 2026-11-07 12:19:07
+Start time: 2026-11-07 12:19:07
+Start time: 2026-11-07 12:19:07
+Start time: 2026-11-07 12:19:07
+Start time: 2026-11-07 12:19:07
+Start time: 2026-11-07 12:19:07
+Start time: 2026-11-07 12:19:07
+Start time: 2026-11-07 12:19:07
+Start time: 2026-11-07 12:19:07
+Start time: 2026-11-07 12:19:07
+Start time: 2026-11-07 12:19:07
+Start time: 2026-11-07 12:19:07
+Start time: 2026-11-07 12:19:07
+Start time: 2026-11-07 12:19:07
+Start time: 2026-11-07 12:19:07
+Start time: 2026-11-07 12:19:07
+Start time: 2026-11-07 12:19:07
+Start time: 2026-11-07 12:19:07
+Start time: 2026-11-07 12:19:07
+[struction:end] n=10 m=0 clique_reduced=27 time_s=0.161
+================== lb: 28 ub: 149 ================== at time: 161ms
+Clique number: 28
+Clique vertices (starting with 1): [48, 40, 76, 134, 52, 95, 120, 63, 72, 83, 11, 25, 24, 89, 36, 71, 22, 135, 3, 87, 130, 118, 58, 57, 146, 14, 66, 79]
+Execute time: : 161ms

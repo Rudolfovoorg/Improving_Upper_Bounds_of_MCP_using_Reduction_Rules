@@ -1,0 +1,11 @@
+******************** Computing graph: hamming6-2.txt
+Start time: 2026-11-18 19:02:47
+Related algorithm: SEA
+================== lb: 32 ub: 64 ================== at time: 0ms
+================== lb: 32 ub: 58 ================== at time: 0ms
+Final lower bound: 32
+Final upper bound: 58
+Status: completed
+Upper-bound calls: 65
+Vertex eliminations: 0
+Execute time: : 

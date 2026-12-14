@@ -1,19 +1,19 @@
 % Requires in the LaTeX preamble:
 % \usepackage{pgfplots}
 % \usepgfplotslibrary{groupplots}
-\begin{figure}[ht]
+\begin{figure}[!htbp]
     \centering
     {\scriptsize
         \setlength{\tabcolsep}{5pt}
-        \begin{tabular}{c c}
-            tc & tc+rs \\
-            \tikz[baseline=-0.5ex]\draw[black, solid, line width=0.8pt] (0,0) -- (0.55cm,0); & \tikz[baseline=-0.5ex]\draw[black, dashed, line width=0.8pt] (0,0) -- (0.55cm,0); \\
+        \begin{tabular}{c c c}
+            \texttt{tc} & \texttt{rs} & \texttt{tc+rs} \\
+            \tikz[baseline=-0.5ex]\draw[black, solid, line width=0.8pt] (0,0) -- (0.55cm,0); & \tikz[baseline=-0.5ex]\draw[black, dotted, line width=0.8pt] (0,0) -- (0.55cm,0); & \tikz[baseline=-0.5ex]\draw[black, dashed, line width=0.8pt] (0,0) -- (0.55cm,0); \\
         \end{tabular}
         \par\vspace{0.4em}
     }
     \begin{tikzpicture}
         \begin{groupplot}[
-            group style={group size=2 by 2, horizontal sep=1.0cm, vertical sep=1.45cm},
+            group style={group size=2 by 2, horizontal sep=1.0cm, vertical sep=1.85cm},
             width=0.47\textwidth,
             height=0.31\textwidth,
             xmin=0, xmax=60,
@@ -28,7 +28,7 @@
             title style={font=\small},
         ]
             \nextgroupplot[
-                title={Small: Trivial},
+                title={Small: \texttt{trivial}},
                 xticklabels={{\shortstack{0\\{\tiny 0}}},{\shortstack{5\\{\tiny 4.1}}},{\shortstack{10\\{\tiny 4.6}}},{\shortstack{15\\{\tiny 4.8}}},{\shortstack{20\\{\tiny 5}}},{\shortstack{25\\{\tiny 5.1}}},{\shortstack{30\\{\tiny 5.2}}},{\shortstack{35\\{\tiny 5.2}}},{\shortstack{40\\{\tiny 5.4}}},{\shortstack{45\\{\tiny 5.5}}},{\shortstack{50\\{\tiny 5.5}}},{\shortstack{55\\{\tiny 5.5}}},{\shortstack{60\\{\tiny 5.5}}}},
             ]
                 \addplot[color=blue, solid, mark=none, line width=0.8pt] coordinates {
@@ -93,6 +93,72 @@
                     (58,86.5)
                     (59,86.5)
                     (60,86.2)
+                };
+                \addplot[color=blue, only marks, mark=*, mark size=1.7pt, mark options={fill=blue, draw=blue}] coordinates {
+                    (0,856.45)
+                };
+                \addplot[color=blue, dotted, mark=none, line width=0.8pt] coordinates {
+                    (0,856.45)
+                    (1,617.81)
+                    (2,617.81)
+                    (3,617.81)
+                    (4,617.81)
+                    (5,617.81)
+                    (6,617.81)
+                    (7,617.81)
+                    (8,617.81)
+                    (9,617.81)
+                    (10,604.69)
+                    (11,604.69)
+                    (12,604.69)
+                    (13,604.69)
+                    (14,604.69)
+                    (15,604.69)
+                    (16,604.69)
+                    (17,604.69)
+                    (18,604.69)
+                    (19,604.69)
+                    (20,604.69)
+                    (21,604.69)
+                    (22,604.69)
+                    (23,604.69)
+                    (24,604.69)
+                    (25,604.69)
+                    (26,604.69)
+                    (27,604.69)
+                    (28,604.69)
+                    (29,604.69)
+                    (30,604.69)
+                    (31,604.69)
+                    (32,604.69)
+                    (33,604.69)
+                    (34,604.69)
+                    (35,604.69)
+                    (36,604.69)
+                    (37,604.69)
+                    (38,604.69)
+                    (39,604.69)
+                    (40,604.69)
+                    (41,604.69)
+                    (42,604.69)
+                    (43,604.69)
+                    (44,604.69)
+                    (45,604.69)
+                    (46,604.69)
+                    (47,604.69)
+                    (48,604.69)
+                    (49,604.69)
+                    (50,604.69)
+                    (51,604.69)
+                    (52,604.69)
+                    (53,604.69)
+                    (54,604.69)
+                    (55,604.69)
+                    (56,604.69)
+                    (57,604.69)
+                    (58,604.69)
+                    (59,604.69)
+                    (60,604.69)
                 };
                 \addplot[color=blue, only marks, mark=*, mark size=1.7pt, mark options={fill=blue, draw=blue}] coordinates {
                     (0,856.45)
@@ -165,7 +231,7 @@
                 };
 
             \nextgroupplot[
-                title={Small: Degree+Edge density},
+                title={Small: \texttt{degree+density}},
                 xticklabels={{\shortstack{0\\{\tiny 0}}},{\shortstack{5\\{\tiny 2.5}}},{\shortstack{10\\{\tiny 3}}},{\shortstack{15\\{\tiny 3.2}}},{\shortstack{20\\{\tiny 3.3}}},{\shortstack{25\\{\tiny 3.5}}},{\shortstack{30\\{\tiny 3.6}}},{\shortstack{35\\{\tiny 3.7}}},{\shortstack{40\\{\tiny 3.7}}},{\shortstack{45\\{\tiny 3.7}}},{\shortstack{50\\{\tiny 3.8}}},{\shortstack{55\\{\tiny 3.9}}},{\shortstack{60\\{\tiny 3.9}}}},
             ]
                 \addplot[color=red, solid, mark=none, line width=0.8pt] coordinates {
@@ -230,6 +296,72 @@
                     (58,97.58)
                     (59,97.43)
                     (60,97.29)
+                };
+                \addplot[color=red, only marks, mark=*, mark size=1.7pt, mark options={fill=red, draw=red}] coordinates {
+                    (0,461.23)
+                };
+                \addplot[color=red, dotted, mark=none, line width=0.8pt] coordinates {
+                    (0,461.23)
+                    (1,291.84)
+                    (2,291.84)
+                    (3,291.84)
+                    (4,291.84)
+                    (5,291.84)
+                    (6,291.84)
+                    (7,291.84)
+                    (8,291.84)
+                    (9,291.84)
+                    (10,280.21)
+                    (11,280.21)
+                    (12,280.21)
+                    (13,280.21)
+                    (14,280.21)
+                    (15,280.21)
+                    (16,280.21)
+                    (17,280.21)
+                    (18,280.21)
+                    (19,280.21)
+                    (20,280.21)
+                    (21,280.21)
+                    (22,280.21)
+                    (23,280.21)
+                    (24,280.21)
+                    (25,280.21)
+                    (26,280.21)
+                    (27,280.21)
+                    (28,280.21)
+                    (29,280.21)
+                    (30,280.21)
+                    (31,280.21)
+                    (32,280.21)
+                    (33,280.21)
+                    (34,280.21)
+                    (35,280.21)
+                    (36,280.21)
+                    (37,280.21)
+                    (38,280.21)
+                    (39,280.21)
+                    (40,280.21)
+                    (41,280.21)
+                    (42,280.21)
+                    (43,280.21)
+                    (44,280.21)
+                    (45,280.21)
+                    (46,280.21)
+                    (47,280.21)
+                    (48,280.21)
+                    (49,280.21)
+                    (50,280.21)
+                    (51,280.21)
+                    (52,280.21)
+                    (53,280.21)
+                    (54,280.21)
+                    (55,280.21)
+                    (56,280.21)
+                    (57,280.21)
+                    (58,280.21)
+                    (59,280.21)
+                    (60,280.21)
                 };
                 \addplot[color=red, only marks, mark=*, mark size=1.7pt, mark options={fill=red, draw=red}] coordinates {
                     (0,461.23)
@@ -302,7 +434,7 @@
                 };
 
             \nextgroupplot[
-                title={Medium: Trivial},
+                title={Medium: \texttt{trivial}},
                 xticklabels={{\shortstack{0\\{\tiny 0}}},{\shortstack{5\\{\tiny 0.6}}},{\shortstack{10\\{\tiny 1.8}}},{\shortstack{15\\{\tiny 2.5}}},{\shortstack{20\\{\tiny 3.2}}},{\shortstack{25\\{\tiny 3.6}}},{\shortstack{30\\{\tiny 4}}},{\shortstack{35\\{\tiny 4.2}}},{\shortstack{40\\{\tiny 4.4}}},{\shortstack{45\\{\tiny 4.5}}},{\shortstack{50\\{\tiny 4.6}}},{\shortstack{55\\{\tiny 4.7}}},{\shortstack{60\\{\tiny 4.8}}}},
             ]
                 \addplot[color=blue, solid, mark=none, line width=0.8pt] coordinates {
@@ -367,6 +499,72 @@
                     (58,223.94)
                     (59,223.94)
                     (60,223.83)
+                };
+                \addplot[color=blue, only marks, mark=*, mark size=1.7pt, mark options={fill=blue, draw=blue}] coordinates {
+                    (0,893.94)
+                };
+                \addplot[color=blue, dotted, mark=none, line width=0.8pt] coordinates {
+                    (0,893.94)
+                    (1,762.73)
+                    (2,730.91)
+                    (3,730.91)
+                    (4,730.91)
+                    (5,730.91)
+                    (6,730.91)
+                    (7,730.91)
+                    (8,730.91)
+                    (9,730.91)
+                    (10,730.91)
+                    (11,730.91)
+                    (12,730.91)
+                    (13,730.91)
+                    (14,730.91)
+                    (15,730.91)
+                    (16,730.91)
+                    (17,730.91)
+                    (18,730.91)
+                    (19,730.91)
+                    (20,730.91)
+                    (21,730.91)
+                    (22,730.91)
+                    (23,730.91)
+                    (24,730.91)
+                    (25,730.91)
+                    (26,730.91)
+                    (27,730.91)
+                    (28,730.91)
+                    (29,730.91)
+                    (30,730.91)
+                    (31,730.91)
+                    (32,730.91)
+                    (33,730.91)
+                    (34,730.91)
+                    (35,730.91)
+                    (36,730.91)
+                    (37,730.91)
+                    (38,730.91)
+                    (39,730.91)
+                    (40,730.91)
+                    (41,730.91)
+                    (42,730.91)
+                    (43,730.91)
+                    (44,730.91)
+                    (45,730.91)
+                    (46,730.91)
+                    (47,730.91)
+                    (48,730.91)
+                    (49,730.91)
+                    (50,730.91)
+                    (51,730.91)
+                    (52,730.91)
+                    (53,730.91)
+                    (54,730.91)
+                    (55,730.91)
+                    (56,730.91)
+                    (57,730.91)
+                    (58,730.91)
+                    (59,730.91)
+                    (60,730.91)
                 };
                 \addplot[color=blue, only marks, mark=*, mark size=1.7pt, mark options={fill=blue, draw=blue}] coordinates {
                     (0,893.94)
@@ -439,7 +637,7 @@
                 };
 
             \nextgroupplot[
-                title={Medium: Degree+Edge density},
+                title={Medium: \texttt{degree+density}},
                 xticklabels={{\shortstack{0\\{\tiny 0}}},{\shortstack{5\\{\tiny 0.3}}},{\shortstack{10\\{\tiny 1}}},{\shortstack{15\\{\tiny 1.4}}},{\shortstack{20\\{\tiny 1.6}}},{\shortstack{25\\{\tiny 1.8}}},{\shortstack{30\\{\tiny 1.9}}},{\shortstack{35\\{\tiny 2.1}}},{\shortstack{40\\{\tiny 2.2}}},{\shortstack{45\\{\tiny 2.2}}},{\shortstack{50\\{\tiny 2.3}}},{\shortstack{55\\{\tiny 2.4}}},{\shortstack{60\\{\tiny 2.5}}}},
             ]
                 \addplot[color=red, solid, mark=none, line width=0.8pt] coordinates {
@@ -504,6 +702,72 @@
                     (58,236.89)
                     (59,236.6)
                     (60,236.27)
+                };
+                \addplot[color=red, only marks, mark=*, mark size=1.7pt, mark options={fill=red, draw=red}] coordinates {
+                    (0,611.99)
+                };
+                \addplot[color=red, dotted, mark=none, line width=0.8pt] coordinates {
+                    (0,611.99)
+                    (1,515.32)
+                    (2,485.58)
+                    (3,485.58)
+                    (4,485.58)
+                    (5,485.58)
+                    (6,485.58)
+                    (7,485.58)
+                    (8,485.58)
+                    (9,485.58)
+                    (10,485.58)
+                    (11,485.58)
+                    (12,485.58)
+                    (13,485.58)
+                    (14,485.58)
+                    (15,485.58)
+                    (16,485.58)
+                    (17,485.58)
+                    (18,485.58)
+                    (19,485.58)
+                    (20,485.58)
+                    (21,485.58)
+                    (22,485.58)
+                    (23,485.58)
+                    (24,485.58)
+                    (25,485.58)
+                    (26,485.58)
+                    (27,485.58)
+                    (28,485.58)
+                    (29,485.58)
+                    (30,485.58)
+                    (31,485.58)
+                    (32,485.58)
+                    (33,485.58)
+                    (34,485.58)
+                    (35,485.58)
+                    (36,485.58)
+                    (37,485.58)
+                    (38,485.58)
+                    (39,485.58)
+                    (40,485.58)
+                    (41,485.58)
+                    (42,485.58)
+                    (43,485.58)
+                    (44,485.58)
+                    (45,485.58)
+                    (46,485.58)
+                    (47,485.58)
+                    (48,485.58)
+                    (49,485.58)
+                    (50,485.58)
+                    (51,485.58)
+                    (52,485.58)
+                    (53,485.58)
+                    (54,485.58)
+                    (55,485.58)
+                    (56,485.58)
+                    (57,485.58)
+                    (58,485.58)
+                    (59,485.58)
+                    (60,485.58)
                 };
                 \addplot[color=red, only marks, mark=*, mark size=1.7pt, mark options={fill=red, draw=red}] coordinates {
                     (0,611.99)
@@ -577,7 +841,8 @@
 
         \end{groupplot}
         \path (group c1r1.north west) -- node[pos=0.5, xshift=-1.0cm, rotate=90, anchor=center] {Average gap above optimum (\%)} (group c1r2.south west);
-        \path (group c1r2.south west) -- node[pos=0.5, below=1.05cm, anchor=north] {Time (s); lower row: average $d$} (group c2r2.south east);
+        \path (group c1r2.south west) -- node[pos=0.5, below=1.05cm, anchor=north] {Time (s); lower row: average \(d\) for \texttt{tc}} (group c2r2.south east);
     \end{tikzpicture}
-    \caption{Average upper-bound gap during the first minute for small and medium instances. Solid lines show tc, while dashed lines show tc+rs. Dots at time 0 mark the initial average gap. In each x-axis tick, the upper entry gives time in seconds and the lower entry gives the average current $d$ for tc.}
+    \caption{Average upper-bound gap during the first minute for \texttt{trivial} and \texttt{degree+density} on small and medium instances. At each \(x\)-axis tick, the upper entry gives time in seconds and the lower entry gives the average current \(d\) for \texttt{tc}.}
+    \label{plot:minute_progress}
 \end{figure}

@@ -1,0 +1,14 @@
+******************** Computing graph: 2dc.256.txt
+Start time: 2026-11-19 01:04:25
+Related algorithm: SEA
+================== lb: 7 ub: 10 ================== at time: 0ms
+================== lb: 7 ub: 9 ================== at time: 51ms
+================== lb: 7 ub: 8 ================== at time: 1974ms
+================== lb: 7 ub: 7 ================== at time: 2116ms
+Final lower bound: 7
+Final upper bound: 7
+Status: optimal
+Clique number: 7
+Upper-bound calls: 15397
+Vertex eliminations: 222
+Execute time: : 2s 116ms

@@ -1,0 +1,14 @@
+******************** Computing graph: MANN-a9.txt
+Start time: 2026-11-18 21:32:47
+Related algorithm: R-SEA
+================== lb: 16 ub: 17 ================== at time: 11ms
+[related:phase] save closed neighborhoods until the residual graph is a clique
+[related:phase] apply SEA to saved subgraphs in nonincreasing bound order
+================== lb: 16 ub: 16 ================== at time: 2166ms
+Final lower bound: 16
+Final upper bound: 16
+Status: optimal
+Clique number: 16
+Upper-bound calls: 1041
+Vertex eliminations: 45
+Execute time: : 2s 166ms

@@ -1,0 +1,12 @@
+******************** Computing graph: hamming6-4.txt
+Start time: 2026-11-17 19:32:23
+Related algorithm: DISCARDING
+================== lb: 4 ub: 5 ================== at time: 43ms
+================== lb: 4 ub: 4 ================== at time: 98ms
+Final lower bound: 4
+Final upper bound: 4
+Status: optimal
+Clique number: 4
+Upper-bound calls: 65
+Vertex eliminations: 0
+Execute time: : 98ms

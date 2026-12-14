@@ -1,0 +1,17 @@
+******************** Computing graph: evil-N187-p98-myc11x17.txt
+Start time: 2026-11-19 01:04:29
+Related algorithm: SEA
+================== lb: 34 ub: 63 ================== at time: 0ms
+================== lb: 34 ub: 62 ================== at time: 263ms
+================== lb: 34 ub: 61 ================== at time: 347ms
+================== lb: 34 ub: 60 ================== at time: 593ms
+================== lb: 34 ub: 59 ================== at time: 1058ms
+================== lb: 34 ub: 58 ================== at time: 1205ms
+================== lb: 34 ub: 57 ================== at time: 1697ms
+================== lb: 34 ub: 56 ================== at time: 1896ms
+Final lower bound: 34
+Final upper bound: 56
+Status: completed
+Upper-bound calls: 4100
+Vertex eliminations: 24
+Execute time: : 1s 896ms

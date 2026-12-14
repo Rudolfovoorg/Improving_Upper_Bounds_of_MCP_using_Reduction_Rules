@@ -1,0 +1,36 @@
+******************** Computing graph: 1et.128.txt
+Start time: 2026-11-13 06:48:08
+================== lb: 28 ub: 29 ================== at time: 98ms
+[struction:start] n=128 m=7456 clique_reduced=0 lb=28 ub=29
+Start time: 2026-11-13 06:48:08
+Start time: 2026-11-13 06:48:08
+Start time: 2026-11-13 06:48:08
+Start time: 2026-11-13 06:48:08
+Start time: 2026-11-13 06:48:08
+Start time: 2026-11-13 06:48:08
+Start time: 2026-11-13 06:48:08
+Start time: 2026-11-13 06:48:08
+Start time: 2026-11-13 06:48:08
+Start time: 2026-11-13 06:48:08
+Start time: 2026-11-13 06:48:08
+Start time: 2026-11-13 06:48:08
+Start time: 2026-11-13 06:48:08
+Start time: 2026-11-13 06:48:08
+Start time: 2026-11-13 06:48:08
+Start time: 2026-11-13 06:48:08
+Start time: 2026-11-13 06:48:08
+Start time: 2026-11-13 06:48:08
+Start time: 2026-11-13 06:48:08
+Start time: 2026-11-13 06:48:08
+Start time: 2026-11-13 06:48:08
+Start time: 2026-11-13 06:48:08
+Start time: 2026-11-13 06:48:08
+Start time: 2026-11-13 06:48:08
+Start time: 2026-11-13 06:48:08
+Start time: 2026-11-13 06:48:08
+Start time: 2026-11-13 06:48:08
+[struction:end] n=11 m=0 clique_reduced=27 time_s=0.051
+================== lb: 28 ub: 29 ================== at time: 237ms
+Clique number: 28
+Clique vertices (starting with 1): [108, 95, 125, 80, 25, 34, 11, 4, 54, 114, 100, 72, 61, 31, 16, 42, 98, 68, 57, 29, 15, 8, 128, 1, 120, 64, 9, 2]
+Execute time: : 237ms

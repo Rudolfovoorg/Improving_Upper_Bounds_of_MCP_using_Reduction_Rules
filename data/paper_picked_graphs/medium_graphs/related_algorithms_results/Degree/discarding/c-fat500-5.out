@@ -1,0 +1,12 @@
+******************** Computing graph: c-fat500-5.txt
+Start time: 2026-11-17 20:35:45
+Related algorithm: DISCARDING
+================== lb: 64 ub: 96 ================== at time: 0ms
+================== lb: 64 ub: 84 ================== at time: 2ms
+================== lb: 64 ub: 81 ================== at time: 2ms
+Final lower bound: 64
+Final upper bound: 81
+Status: completed
+Upper-bound calls: 691
+Vertex eliminations: 500
+Execute time: : 2ms

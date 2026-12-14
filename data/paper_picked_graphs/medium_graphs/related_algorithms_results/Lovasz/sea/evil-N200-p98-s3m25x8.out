@@ -1,0 +1,12 @@
+******************** Computing graph: evil-N200-p98-s3m25x8.txt
+Start time: 2026-11-19 02:29:50
+Related algorithm: SEA
+================== lb: 32 ub: 40 ================== at time: 414ms
+================== lb: 32 ub: 39 ================== at time: 60878ms
+================== lb: 32 ub: 38 ================== at time: 323802ms
+Final lower bound: 32
+Final upper bound: 38
+Status: completed
+Upper-bound calls: 1115
+Vertex eliminations: 5
+Execute time: : 5m 23s 802ms

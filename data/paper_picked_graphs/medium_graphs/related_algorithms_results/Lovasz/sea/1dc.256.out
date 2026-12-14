@@ -1,0 +1,11 @@
+******************** Computing graph: 1dc.256.txt
+Start time: 2026-11-19 04:34:44
+Related algorithm: SEA
+================== lb: 30 ub: 30 ================== at time: 4524ms
+Final lower bound: 30
+Final upper bound: 30
+Status: optimal
+Clique number: 30
+Upper-bound calls: 1
+Vertex eliminations: 0
+Execute time: : 4s 524ms

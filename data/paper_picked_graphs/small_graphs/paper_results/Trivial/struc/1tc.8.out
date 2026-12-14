@@ -1,0 +1,12 @@
+******************** Computing graph: 1tc.8.txt
+Start time: 2026-11-06 22:05:53
+================== lb: 4 ub: 8 ================== at time: 
+[struction:start] n=8 m=22 clique_reduced=0 lb=4 ub=8
+Start time: 2026-11-06 22:05:53
+Start time: 2026-11-06 22:05:53
+Start time: 2026-11-06 22:05:53
+[struction:end] n=1 m=0 clique_reduced=3 time_s=0
+================== lb: 4 ub: 8 ================== at time: 
+Clique number: 4
+Clique vertices (starting with 1): [8, 1, 4, 2]
+Execute time: : 

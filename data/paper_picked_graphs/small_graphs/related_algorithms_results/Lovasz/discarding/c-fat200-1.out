@@ -1,0 +1,11 @@
+******************** Computing graph: c-fat200-1.txt
+Start time: 2026-11-17 19:32:23
+Related algorithm: DISCARDING
+================== lb: 12 ub: 12 ================== at time: 468ms
+Final lower bound: 12
+Final upper bound: 12
+Status: optimal
+Clique number: 12
+Upper-bound calls: 1
+Vertex eliminations: 0
+Execute time: : 468ms

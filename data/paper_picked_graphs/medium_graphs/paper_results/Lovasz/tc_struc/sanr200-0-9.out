@@ -1,53 +1,53 @@
 ******************** Computing graph: sanr200-0-9.txt
-Start time: 2026-05-31 15:28:05
-================== lb: 42 ub: 49 ================== at time: 863ms
+Start time: 2026-11-14 15:44:06
+================== lb: 42 ub: 49 ================== at time: 867ms
 [struction:start] n=200 m=17863 clique_reduced=0 lb=42 ub=49
-Start time: 2026-05-31 15:28:06
+Start time: 2026-11-14 15:44:07
 [struction:end] n=200 m=17863 clique_reduced=0 time_s=0.021
 
-================== lb: 42 ub: 49 ================== at time: 884ms
-Start time: 2026-05-31 15:28:06
+================== lb: 42 ub: 49 ================== at time: 889ms
+Start time: 2026-11-14 15:44:07
 Vertex queue/removed:   0/200 - Edge queue/removed:     0/17863
-Execute time: : 14s 382ms
+Execute time: : 14s 426ms
 [truss] d=0 n=0 m=0
 
-================== lb: 42 ub: 48 ================== at time: 15s 266ms
-Start time: 2026-05-31 15:28:21
+================== lb: 42 ub: 48 ================== at time: 15s 315ms
+Start time: 2026-11-14 15:44:21
 Vertex queue/removed:   0/200 - Edge queue/removed:     0/17863
-Execute time: : 14s 380ms
+Execute time: : 14s 403ms
 [truss] d=0 n=0 m=0
 
-================== lb: 42 ub: 47 ================== at time: 29s 647ms
-Start time: 2026-05-31 15:28:35
+================== lb: 42 ub: 47 ================== at time: 29s 719ms
+Start time: 2026-11-14 15:44:35
 Vertex queue/removed:   0/200 - Edge queue/removed:     0/17863
-Execute time: : 14s 377ms
+Execute time: : 14s 393ms
 [truss] d=0 n=0 m=0
 
-================== lb: 42 ub: 46 ================== at time: 44s 24ms
-Start time: 2026-05-31 15:28:49
+================== lb: 42 ub: 46 ================== at time: 44s 113ms
+Start time: 2026-11-14 15:44:50
 Vertex queue/removed:   0/200 - Edge queue/removed:     0/17863
-Execute time: : 16s 403ms
+Execute time: : 16s 426ms
 [truss] d=0 n=0 m=0
 
-================== lb: 42 ub: 45 ================== at time: 1m 428ms
-Start time: 2026-05-31 15:29:06
+================== lb: 42 ub: 45 ================== at time: 1m 540ms
+Start time: 2026-11-14 15:45:06
 Vertex queue/removed:   0/200 - Edge queue/removed:     0/17863
-Execute time: : 6m 38s 764ms
+Execute time: : 6m 37s 633ms
 [truss] d=0 n=0 m=0
 
-================== lb: 42 ub: 44 ================== at time: 7m 39s 194ms
-Start time: 2026-05-31 15:35:45
+================== lb: 42 ub: 44 ================== at time: 7m 38s 174ms
+Start time: 2026-11-14 15:51:44
 Vertex queue/removed:   0/200 - Edge queue/removed:     0/17863
-Execute time: : 6m 39s 448ms
+Execute time: : 6m 38s 493ms
 [truss] d=0 n=0 m=0
 
-================== lb: 42 ub: 43 ================== at time: 14m 18s 643ms
-Start time: 2026-05-31 15:42:24
+================== lb: 42 ub: 43 ================== at time: 14m 16s 668ms
+Start time: 2026-11-14 15:58:22
 Vertex queue/removed:   0/200 - Edge queue/removed:     0/17863
-Execute time: : 9m 17s 482ms
+Execute time: : 9m 15s 159ms
 [truss] d=0 n=0 m=0
 
-================== lb: 42 ub: 42 ================== at time: 23m 36s 127ms
+================== lb: 42 ub: 42 ================== at time: 23m 31s 828ms
 Clique number: 42
 Clique vertices (starting with 1): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
-Execute time: : 23m 36s 127ms
+Execute time: : 23m 31s 828ms

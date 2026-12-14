@@ -1,0 +1,13 @@
+******************** Computing graph: 1tc.64.txt
+Start time: 2026-11-17 19:32:13
+Related algorithm: DISCARDING
+================== lb: 20 ub: 64 ================== at time: 0ms
+================== lb: 20 ub: 62 ================== at time: 0ms
+================== lb: 20 ub: 60 ================== at time: 0ms
+================== lb: 20 ub: 53 ================== at time: 0ms
+Final lower bound: 20
+Final upper bound: 53
+Status: completed
+Upper-bound calls: 223
+Vertex eliminations: 64
+Execute time: : 

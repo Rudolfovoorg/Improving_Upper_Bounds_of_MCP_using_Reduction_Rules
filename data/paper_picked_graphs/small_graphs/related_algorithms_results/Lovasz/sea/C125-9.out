@@ -1,0 +1,12 @@
+******************** Computing graph: C125-9.txt
+Start time: 2026-11-18 19:08:55
+Related algorithm: SEA
+================== lb: 34 ub: 37 ================== at time: 115ms
+================== lb: 34 ub: 36 ================== at time: 75625ms
+================== lb: 34 ub: 35 ================== at time: 119544ms
+Final lower bound: 34
+Final upper bound: 35
+Status: completed
+Upper-bound calls: 2558
+Vertex eliminations: 25
+Execute time: : 1m 59s 544ms

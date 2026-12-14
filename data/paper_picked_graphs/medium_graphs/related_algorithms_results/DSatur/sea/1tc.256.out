@@ -1,0 +1,14 @@
+******************** Computing graph: 1tc.256.txt
+Start time: 2026-11-19 01:06:09
+Related algorithm: SEA
+================== lb: 63 ub: 69 ================== at time: 1ms
+================== lb: 63 ub: 68 ================== at time: 3295ms
+================== lb: 63 ub: 67 ================== at time: 4525ms
+================== lb: 63 ub: 66 ================== at time: 6161ms
+================== lb: 63 ub: 65 ================== at time: 11315ms
+Final lower bound: 63
+Final upper bound: 65
+Status: completed
+Upper-bound calls: 15488
+Vertex eliminations: 73
+Execute time: : 11s 315ms

@@ -1,0 +1,35 @@
+******************** Computing graph: evil-N180-p98-chv12x15.txt
+Start time: 2026-11-19 01:03:55
+Related algorithm: R-SEA
+================== lb: 30 ub: 173 ================== at time: 0ms
+[related:phase] save closed neighborhoods until the residual graph is a clique
+================== lb: 30 ub: 167 ================== at time: 1ms
+================== lb: 30 ub: 166 ================== at time: 1ms
+================== lb: 30 ub: 165 ================== at time: 2ms
+================== lb: 30 ub: 164 ================== at time: 4ms
+================== lb: 30 ub: 163 ================== at time: 5ms
+================== lb: 30 ub: 162 ================== at time: 6ms
+================== lb: 30 ub: 161 ================== at time: 7ms
+================== lb: 30 ub: 160 ================== at time: 8ms
+================== lb: 30 ub: 159 ================== at time: 9ms
+[related:phase] apply SEA to saved subgraphs in nonincreasing bound order
+================== lb: 30 ub: 158 ================== at time: 69ms
+================== lb: 30 ub: 157 ================== at time: 89ms
+================== lb: 30 ub: 156 ================== at time: 99ms
+================== lb: 30 ub: 155 ================== at time: 109ms
+================== lb: 30 ub: 154 ================== at time: 119ms
+================== lb: 30 ub: 153 ================== at time: 138ms
+================== lb: 30 ub: 152 ================== at time: 148ms
+================== lb: 30 ub: 151 ================== at time: 158ms
+================== lb: 30 ub: 150 ================== at time: 166ms
+================== lb: 30 ub: 149 ================== at time: 175ms
+================== lb: 30 ub: 148 ================== at time: 193ms
+================== lb: 30 ub: 147 ================== at time: 201ms
+================== lb: 30 ub: 146 ================== at time: 209ms
+================== lb: 30 ub: 145 ================== at time: 216ms
+Final lower bound: 30
+Final upper bound: 145
+Status: completed
+Upper-bound calls: 51640
+Vertex eliminations: 417
+Execute time: : 223ms

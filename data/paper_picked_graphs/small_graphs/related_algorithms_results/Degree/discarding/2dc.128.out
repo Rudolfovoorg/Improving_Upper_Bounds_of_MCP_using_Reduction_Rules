@@ -1,0 +1,22 @@
+******************** Computing graph: 2dc.128.txt
+Start time: 2026-11-17 19:32:15
+Related algorithm: DISCARDING
+================== lb: 5 ub: 77 ================== at time: 0ms
+================== lb: 5 ub: 52 ================== at time: 0ms
+================== lb: 5 ub: 51 ================== at time: 0ms
+================== lb: 5 ub: 49 ================== at time: 0ms
+================== lb: 5 ub: 44 ================== at time: 0ms
+================== lb: 5 ub: 41 ================== at time: 0ms
+================== lb: 5 ub: 40 ================== at time: 0ms
+================== lb: 5 ub: 39 ================== at time: 0ms
+================== lb: 5 ub: 38 ================== at time: 0ms
+================== lb: 5 ub: 36 ================== at time: 0ms
+================== lb: 5 ub: 33 ================== at time: 1ms
+================== lb: 5 ub: 26 ================== at time: 1ms
+================== lb: 5 ub: 18 ================== at time: 1ms
+Final lower bound: 5
+Final upper bound: 18
+Status: completed
+Upper-bound calls: 853
+Vertex eliminations: 128
+Execute time: : 1ms

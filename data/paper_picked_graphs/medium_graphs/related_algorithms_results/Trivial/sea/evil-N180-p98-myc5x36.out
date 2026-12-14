@@ -1,0 +1,19 @@
+******************** Computing graph: evil-N180-p98-myc5x36.txt
+Start time: 2026-11-19 01:03:49
+Related algorithm: SEA
+================== lb: 72 ub: 180 ================== at time: 0ms
+================== lb: 72 ub: 178 ================== at time: 0ms
+================== lb: 72 ub: 177 ================== at time: 0ms
+================== lb: 72 ub: 176 ================== at time: 0ms
+================== lb: 72 ub: 175 ================== at time: 0ms
+================== lb: 72 ub: 174 ================== at time: 0ms
+================== lb: 72 ub: 173 ================== at time: 0ms
+================== lb: 72 ub: 172 ================== at time: 0ms
+================== lb: 72 ub: 171 ================== at time: 0ms
+================== lb: 72 ub: 170 ================== at time: 0ms
+Final lower bound: 72
+Final upper bound: 170
+Status: completed
+Upper-bound calls: 1675
+Vertex eliminations: 9
+Execute time: : 

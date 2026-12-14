@@ -1,0 +1,13 @@
+******************** Computing graph: evil-N120-p98-chv12x10.txt
+Start time: 2026-11-18 19:02:59
+Related algorithm: SEA
+================== lb: 20 ub: 35 ================== at time: 0ms
+================== lb: 20 ub: 34 ================== at time: 132ms
+================== lb: 20 ub: 33 ================== at time: 172ms
+================== lb: 20 ub: 32 ================== at time: 370ms
+Final lower bound: 20
+Final upper bound: 32
+Status: completed
+Upper-bound calls: 1941
+Vertex eliminations: 18
+Execute time: : 370ms

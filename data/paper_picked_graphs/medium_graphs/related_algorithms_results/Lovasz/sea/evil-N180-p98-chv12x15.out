@@ -1,0 +1,11 @@
+******************** Computing graph: evil-N180-p98-chv12x15.txt
+Start time: 2026-11-19 01:47:37
+Related algorithm: SEA
+================== lb: 30 ub: 36 ================== at time: 188ms
+================== lb: 30 ub: 35 ================== at time: 193888ms
+Final lower bound: 30
+Final upper bound: 35
+Status: completed
+Upper-bound calls: 1339
+Vertex eliminations: 7
+Execute time: : 3m 13s 888ms

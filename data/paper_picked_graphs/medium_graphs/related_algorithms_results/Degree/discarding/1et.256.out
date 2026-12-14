@@ -1,0 +1,13 @@
+******************** Computing graph: 1et.256.txt
+Start time: 2026-11-17 20:35:46
+Related algorithm: DISCARDING
+================== lb: 50 ub: 249 ================== at time: 0ms
+================== lb: 50 ub: 247 ================== at time: 3ms
+================== lb: 50 ub: 232 ================== at time: 5ms
+================== lb: 50 ub: 227 ================== at time: 5ms
+Final lower bound: 50
+Final upper bound: 227
+Status: completed
+Upper-bound calls: 755
+Vertex eliminations: 256
+Execute time: : 5ms

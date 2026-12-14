@@ -1,0 +1,13 @@
+******************** Computing graph: 1et.128.txt
+Start time: 2026-11-18 22:00:49
+Related algorithm: R-SEA
+================== lb: 28 ub: 29 ================== at time: 95ms
+[related:phase] save closed neighborhoods until the residual graph is a clique
+================== lb: 28 ub: 28 ================== at time: 38101ms
+Final lower bound: 28
+Final upper bound: 28
+Status: optimal
+Clique number: 28
+Upper-bound calls: 600
+Vertex eliminations: 4
+Execute time: : 38s 101ms

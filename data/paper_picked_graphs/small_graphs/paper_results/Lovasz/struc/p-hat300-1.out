@@ -1,0 +1,7 @@
+******************** Computing graph: p-hat300-1.txt
+Start time: 2026-11-13 21:54:35
+================== lb: 8 ub: 10 ================== at time: 1m 15s 305ms
+[struction:start] n=300 m=10933 clique_reduced=0 lb=8 ub=10
+Start time: 2026-11-13 21:57:04
+[struction:end] n=3250 m=45253 clique_reduced=1 time_s=0.602
+================== lb: 8 ub: 10 ================== at time: 2m 30s 25ms

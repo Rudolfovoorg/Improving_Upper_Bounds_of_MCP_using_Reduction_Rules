@@ -1,0 +1,17 @@
+******************** Computing graph: evil-N120-p98-myc5x24.txt
+Start time: 2026-11-18 19:02:47
+Related algorithm: SEA
+================== lb: 48 ub: 120 ================== at time: 0ms
+================== lb: 48 ub: 118 ================== at time: 0ms
+================== lb: 48 ub: 117 ================== at time: 0ms
+================== lb: 48 ub: 116 ================== at time: 0ms
+================== lb: 48 ub: 115 ================== at time: 0ms
+================== lb: 48 ub: 114 ================== at time: 0ms
+================== lb: 48 ub: 113 ================== at time: 0ms
+================== lb: 48 ub: 112 ================== at time: 0ms
+Final lower bound: 48
+Final upper bound: 112
+Status: completed
+Upper-bound calls: 886
+Vertex eliminations: 7
+Execute time: : 

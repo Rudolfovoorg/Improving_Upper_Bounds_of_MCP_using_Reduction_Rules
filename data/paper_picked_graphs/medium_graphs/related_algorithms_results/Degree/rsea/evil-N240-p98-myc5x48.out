@@ -1,0 +1,36 @@
+******************** Computing graph: evil-N240-p98-myc5x48.txt
+Start time: 2026-11-19 01:04:04
+Related algorithm: R-SEA
+================== lb: 96 ub: 236 ================== at time: 0ms
+[related:phase] save closed neighborhoods until the residual graph is a clique
+================== lb: 96 ub: 235 ================== at time: 1ms
+================== lb: 96 ub: 234 ================== at time: 3ms
+================== lb: 96 ub: 233 ================== at time: 5ms
+================== lb: 96 ub: 232 ================== at time: 7ms
+================== lb: 96 ub: 231 ================== at time: 9ms
+================== lb: 96 ub: 230 ================== at time: 10ms
+================== lb: 96 ub: 229 ================== at time: 14ms
+================== lb: 96 ub: 228 ================== at time: 15ms
+================== lb: 96 ub: 227 ================== at time: 17ms
+================== lb: 96 ub: 226 ================== at time: 19ms
+================== lb: 96 ub: 225 ================== at time: 20ms
+================== lb: 96 ub: 224 ================== at time: 22ms
+[related:phase] apply SEA to saved subgraphs in nonincreasing bound order
+================== lb: 96 ub: 223 ================== at time: 173ms
+================== lb: 96 ub: 222 ================== at time: 193ms
+================== lb: 96 ub: 221 ================== at time: 230ms
+================== lb: 96 ub: 220 ================== at time: 265ms
+================== lb: 96 ub: 219 ================== at time: 282ms
+================== lb: 96 ub: 218 ================== at time: 298ms
+================== lb: 96 ub: 217 ================== at time: 314ms
+================== lb: 96 ub: 216 ================== at time: 331ms
+================== lb: 96 ub: 215 ================== at time: 347ms
+================== lb: 96 ub: 214 ================== at time: 378ms
+================== lb: 96 ub: 213 ================== at time: 393ms
+================== lb: 96 ub: 212 ================== at time: 407ms
+Final lower bound: 96
+Final upper bound: 212
+Status: completed
+Upper-bound calls: 65544
+Vertex eliminations: 398
+Execute time: : 419ms
